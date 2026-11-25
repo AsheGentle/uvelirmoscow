@@ -32,6 +32,12 @@
                             <div class="inner-extra__description">
                                 <div class="inner-extra__sup">Телефон:</div>
                                 <?php if ($header_contacts_phone) { ?><div class="h3"><a href="<?php echo htmlspecialchars($header_contacts_phone_href, ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($header_contacts_phone, ENT_QUOTES, 'UTF-8'); ?></a></div><?php } ?>
+                                <div class="inner-extra__sup">Персональный менеджер:</div>
+								<div class="h3">
+									<a href="tel:+79264080071">+7 (926) 408-00-71 (Виктория)</a><br>
+									<a href="tel:+79267393154">+7 (926) 739-31-54 (Светлана)</a><br>
+									<a href="tel:+79152580925">+7 (915) 258-09-25 (Оксана)</a>
+								</div>
                             </div>
                         </div>
                         <div class="inner-extra">
@@ -76,12 +82,20 @@
                     </div>
                 </div>
                 <div class="buttons">
-                    <a href="" class="btn btn--big">Заказать звонок</a>
+                    <button type="button" data-modal="#modal-1" class="btn btn--big">Заказать звонок</button>
                 </div>
             </section>
 
             <section class="contacts-map-section">
-                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A6f7ce23971ee56e1fa1aef8eda263835efd7cd5166a010141cc41b247884f650&amp;width=100%25&amp;height=100%25&amp;lang=ru_RU&amp;scroll=false"></script>
+                <iframe 
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.123!2d37.624392!3d55.762174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z0JzQvtGB0LrQstCwLCDQmtGD0LfQvdC10YbQutC40Lkg0LzQvtGB0YIsIDfRgTd!5e0!3m2!1sru!2sru!4v1610000000000!5m2!1sru!2sru&z=17" 
+					width="100%" 
+					height="100%" 
+					style="border:0;" 
+					allowfullscreen="" 
+					loading="lazy" 
+					referrerpolicy="no-referrer-when-downgrade">
+				</iframe>
                 <div class="contacts-map">
                     <h3>Адрес:</h3>
                     <div class="contacts-map__item">
@@ -94,8 +108,7 @@
                     </div>
                     <div class="contacts-map__item">
                         <span>Время работы:<br>
-                            <?php echo htmlspecialchars(trim(strip_tags($header_contacts_work_weekdays)), ENT_QUOTES, 'UTF-8'); ?><br>
-                            <?php echo htmlspecialchars(trim(strip_tags($header_contacts_work_weekend)), ENT_QUOTES, 'UTF-8'); ?></span>
+                            <?php echo htmlspecialchars(trim(strip_tags($header_contacts_work_weekdays)), ENT_QUOTES, 'UTF-8'); ?>, <?php echo htmlspecialchars(trim(strip_tags($header_contacts_work_weekend)), ENT_QUOTES, 'UTF-8'); ?></span>
                     </div>
                 </div>
             </section>
@@ -109,7 +122,7 @@
                         </picture>
                     </a>
                     <div class="contacts-find__description">
-                        <p>Здание напротив центрального входа в&nbsp;ЦУМ, вход в&nbsp;арку с&nbsp;улицы Неглинная.</p>
+                        <p>Здание напротив центрального входа в&nbsp;ЦУМ, вход в&nbsp;арку с&nbsp;улицы Неглинная 9.</p>
                         <p>Зайдите в&nbsp;арку, поверните направо. Зайдите в&nbsp;деревянную дверь и&nbsp;поднимайтесь на&nbsp;второй этаж.</p>
                     </div>
                 </div>
@@ -121,35 +134,37 @@
                         <h2>Напишите нам</h2>
                         <div class="text">Наши специалисты свяжутся с&nbsp;вами в&nbsp;течение 2&nbsp;часов и&nbsp;ответят на&nbsp;все ваши вопросы.</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
-                            </label>
-                            <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Email*" required>
-                            </label>
-                        </div>
-                        <div class="form__row">
-                            <label class="form__element">
-                                <textarea class="inputbox" placeholder="Сообщение"></textarea>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
-                            <button type="submit" class="btn btn--medium">Отправить сообщение</button>
+                            <label class="form__element">
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
+                            </label>
+                        </div>
+                        <div class="form__row">
+                            <button type="submit" class="btn btn--medium">Оставить заявку</button>
                         </div>
                         <div class="form__row form__checkbox">
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>            

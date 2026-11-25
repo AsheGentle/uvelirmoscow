@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление бодичейна, чем купить готовый?</h2>
-                <div class="why__title">Готовые бодичейны из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто бодичейны не&nbsp;подходят по&nbsp;длине, имеют неудобную застёжку или неправильно драпируются на&nbsp;теле. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете бодичейн с&nbsp;идеальной посадкой, комфортным замком и&nbsp;дизайном, который красиво ляжет на&nbsp;вашу фигуру и&nbsp;подчеркнёт её&nbsp;достоинства.</div>
+                <h2>Почему стоит заказать изготовление бодичейна, а&nbsp;не&nbsp;покупать готовый?</h2>
+                <div class="why__title">Бодичейн по&nbsp;вашим меркам: точная посадка, регулировка длины и&nbsp;комфорт при движении</div>
+                <div class="why__text">Готовый бодичейн часто не&nbsp;подходит по&nbsp;длине и&nbsp;некрасиво драпируется. Индивидуальный заказ&nbsp;&mdash; это мерки по&nbsp;вашей фигуре и&nbsp;посадка, при которой украшение лежит ровно, не&nbsp;сползает и&nbsp;не&nbsp;давит. Мы&nbsp;изготовим бодичейн вручную, по&nbsp;Вашим размерам и&nbsp;с&nbsp;выбором плетения, в&nbsp;том числе редкого. Такое изделие прослужит долгие годы.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление бодичейнов из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность вашего бодичейна . Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">Поскольку бодичейн плотно контактирует с&nbsp;кожей, главным критерием выбора металла становится комфорт и&nbsp;отсутствие раздражения. Золото 585 и&nbsp;платина являются гипоаллергенными и&nbsp;безопасны для чувствительной кожи. Для лёгких моделей можно использовать серебро. Если вы&nbsp;планируете носить тяжёлые подвески, лучше выбрать золото 750.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки бодичейнов из&nbsp;разных материалов</h3>
-                        <p>Для бодичейна, который вы&nbsp;надеваете под одежду как талисман или ежедневное украшение, лучше выбрать износостойкое красное золото или классическое белое золото&nbsp;&mdash; они сохранят безупречный вид на&nbsp;долгие годы. Для эффектного вечернего бодичейна, который становится главным акцентом образа, идеально подойдет благородная платина или романтичное розовое золото, подчеркивающее нежность и&nbsp;женственность. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит украшению максимальный срок службы.</p>
+                        <p>Гипоаллергенные свойства золота 585 и&nbsp;платины дополняются их&nbsp;благородными оттенками&nbsp;&mdash; тёплым и&nbsp;холодным соответственно. Серебро придаёт лёгким моделям современный вид. Золото 750 имеет более насыщенный цвет и&nbsp;отлично держит форму тяжёлых подвесок.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -179,7 +179,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим бодичейн из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современный бодичейн, который вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современный стильный бодичейн, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;него вплавлена. Особенно выгодно делать свадебный бодичейн из&nbsp;золота родителей.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -403,7 +403,10 @@
 
             <section class="surfaces-section">
                 <h2>Финишная обработка металлических элементов бодичейна</h2>
-                <div class="text">Для золотых и&nbsp;серебряных бодичейнов важна приятная на&nbsp;ощупь поверхность&nbsp;&mdash; украшение контактирует с&nbsp;кожей.</div>
+                <div class="text">
+					<p>Для золотых и&nbsp;серебряных бодичейнов важна приятная на&nbsp;ощупь поверхность&nbsp;&mdash; украшение контактирует с&nbsp;кожей.</p>
+					<p>Полированная&nbsp;&mdash; для всех типов, комфорт. Матовая&nbsp;&mdash; для повседневных. Родированная&nbsp;&mdash; для серебряных. Чернение&nbsp;&mdash; для контрастных. Комбинированная&nbsp;&mdash; для премиальных.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -476,7 +479,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление бодичейнов с&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт бодичейну цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">Для бодичейна, который плотно прилегает к&nbsp;телу, важно подобрать легкий камень, чтобы не&nbsp;утяжелять конструкцию. Классическим и&nbsp;комфортным выбором является жемчуг. Для вечерних образов можно использовать кристаллы, стразы или фианиты, которые создадут эффектное сияние. Романтичный образ помогут создать лунный камень или аметист.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -549,7 +552,7 @@
                         <div class="swiper-button-next"></div>
                     </div>
                 </div>
-                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивое, но&nbsp;и&nbsp;юридически подтверждённое украшение. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашем бодичейне по-новому.</div>
+                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивый, но&nbsp;и&nbsp;юридически подтверждённый бодичейн. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашем бодичейне по-новому.</div>
                 <div class="buttons">
                     <button type="button" class="btn btn--big" data-modal="#modal-1" data-modal-title="Получить консультацию">Получить консультацию</button>
                 </div>
@@ -756,6 +759,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -771,7 +778,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/bodichejny" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -796,7 +803,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-bodichejny" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

@@ -243,16 +243,16 @@ $(function(){
                 type: 'fraction'
             },
             breakpoints: {
-                600: {
+                500: {
                     slidesPerView: 3,
                     spaceBetween: 10
                 },
                 837: {
-                    slidesPerView: 3,
+                    slidesPerView: 4,
                     spaceBetween: 20
                 },
                 1351: {
-                    slidesPerView: 3,
+                    slidesPerView: 4,
                     spaceBetween: 30
                 }
             }
@@ -490,8 +490,8 @@ $(function(){
 //        });
 //    }
 
-    if ($(".inner-slider").length > 0) {
-        let swiperInner = new Swiper(".inner-slider", {
+    if ($(".inner-slider.swiper").length > 0) {
+        let swiperInner = new Swiper(".inner-slider.swiper", {
             slidesPerView: 1,
             navigation: {
                 enabled: true,
@@ -519,7 +519,7 @@ $(function(){
             }
         });
     }
-    
+
     if ($(".order-ways__list").length > 0) {
         let swiperServices = new Swiper(".order-ways__list", {
             slidesPerView: 1,
@@ -1069,6 +1069,24 @@ $(function(){
         }
     });
 
+    let initLinks3 = responsiveSwiper({
+        selector: ".inner-links-3",
+        breakpoint: 837,
+        options: {
+            slidesPerView: "auto",
+            spaceBetween: 20,
+            navigation: {
+                enabled: true,
+                nextEl: '.swiper-button-next',
+                prevEl: '.swiper-button-prev'
+            },
+            pagination: {
+                el: '.swiper-pagination',
+                type: 'fraction'
+            }
+        }
+    });
+
     let initServices = responsiveSwiper({
         selector: ".services-grid",
         breakpoint: 837,
@@ -1097,8 +1115,10 @@ $(function(){
     });
 
     $(".footer-menu__title").on("click", function(e){
-        e.preventDefault();
-        $(this).parents(".footer-menu__item").toggleClass("open");
+        if (isMobileMenu()) {
+            e.preventDefault();
+            $(this).parents(".footer-menu__item").toggleClass("open");
+        }
     });
 
     var mobileMenuMq = window.matchMedia("(max-width: 836px)");
@@ -1203,6 +1223,7 @@ $(function(){
         var $header = $(this).closest("header");
         var $topSubmenu = $item.children(".top-submenu");
         var title = $(this).html();
+        var titleHref = $(this).attr("href");
 
         $(".has-submenu").not($item).removeClass("active");
         $item.addClass("active");
@@ -1212,17 +1233,25 @@ $(function(){
 
         if ($topSubmenu.length) {
             $topSubmenu.prepend(
-                    $("<li>", {"class": "submenu__description-title"}).html(title)
+                    $("<li>", {"class": "submenu__description-title"}).html(title + '<span class="submenu__description-back">Перейти в раздел</span>')
                     );
         } else {
-            $item.find(".submenu__description > .submenu__description-title").html(title);
+            $item.find(".submenu__description > .submenu__description-title")
+                    .html(title + '<span class="submenu__description-back">Перейти в раздел</span>')
+                    .attr("href", titleHref);
         }
     });
 
-    $(document).on("click", ".submenu__description-title", function(){
+    $(document).on("click", ".submenu__description-title", function(e){
         if (!isMobileMenu()) {
             return;
         }
+
+        if ($(e.target).closest(".submenu__description-back").length) {
+            return;
+        }
+
+        e.preventDefault();
 
         var $title = $(this);
         var $header = $title.closest("header");
@@ -1300,7 +1329,10 @@ $(function(){
         }
 
         $list.prepend(
-                $("<div>", {"class": "submenu__description-title"}).html($category.html())
+                $("<a>", {
+                    "class": "submenu__description-title",
+                    "href": $category.attr("href")
+                }).html($category.html() + '<span class="submenu__description-back">Перейти в раздел</span>')
                 );
         $category.closest("header").addClass("open-thirdmenu");
     });
@@ -1615,7 +1647,7 @@ $(function(){
     });
 
     $(document).on("click", function(e){
-        if ($("body").hasClass("open-filter") && !$(e.target).closest(".filter").length) {
+        if ($("body").hasClass("open-filter") && !$(e.target).closest(".fv-container").length) {
             $("body").removeClass("open-filter");
         }
     });
@@ -1702,5 +1734,21 @@ $(function(){
     $(".favorites-popup__close").on("click", function(e){
         $(".favorites-popup").removeClass("show");
     });
+
+    var $videoContainer = $('.inner-video');
+    var $videoPreview   = $videoContainer.find('.inner-video__preview');
+    var $videoIframe    = $videoContainer.find('.inner-video__frame');
+
+    if ($videoPreview.length && $videoIframe.length) {
+        $videoPreview.on('click', function () {
+            var videoUrl = $videoIframe.attr('data-src');
+
+            // Добавляем autoplay=1 (и на всякий случай mute=1 для мобильных)
+            videoUrl += (videoUrl.indexOf('?') === -1 ? '?' : '&') + 'autoplay=1';
+
+            $videoIframe.attr('src', videoUrl);
+            $videoContainer.addClass('is-playing');
+        });
+    }
 
 });

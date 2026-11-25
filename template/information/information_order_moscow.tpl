@@ -110,7 +110,7 @@
                                     <h3>Работаем с&nbsp;материалами заказчика</h3>
                                     <p>Изготовим изделие с&nbsp;использованием ваших материалов: платина, золото, драгоценные камни.</p>
                                 </div>
-                                <a href="" class="btn">Подробнее</a>
+                                <a href="/uslugi/izgotovlenie-iz-vashih-materialov" class="btn">Подробнее</a>
                             </div>
                             <div class="inner-extra swiper-slide">
                                 <img class="inner-extra__icon" src="<?php echo $asset; ?>images/icons/icon-making.svg" alt="" width="48" height="48" loading="lazy">
@@ -118,7 +118,7 @@
                                     <h3>Как мы&nbsp;изготавливаем изделия</h3>
                                     <p>Ваше изделие проходит 8&nbsp;этапов от&nbsp;идеи до&nbsp;воплощения в&nbsp;жизнь. Каждый этап мы&nbsp;согласовываем с&nbsp;вами.</p>
                                 </div>
-                                <a href="" class="btn">Подробнее</a>
+                                <a href="/o-studii/stati/etapy-izgotovleniya" class="btn">Подробнее</a>
                             </div>
                             <div class="inner-extra swiper-slide">
                                 <img class="inner-extra__icon" src="<?php echo $asset; ?>images/icons/icon-list-star.svg" alt="" width="48" height="48" loading="lazy">
@@ -126,7 +126,7 @@
                                     <h3>Гарантии на&nbsp;наши изделия</h3>
                                     <p>На&nbsp;все украшения действует пожизненная гарантия и&nbsp;бесплатное сервисное обслуживание.</p>
                                 </div>
-                                <a href="" class="btn">Подробнее</a>
+                                <a href="/pokupatelyam/garantii" class="btn">Подробнее</a>
                             </div>
                         </div>
                         <div class="swiper-buttons show-on-tab">
@@ -139,7 +139,15 @@
             </section>
 
             <section class="contacts-map-section">
-                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A6f7ce23971ee56e1fa1aef8eda263835efd7cd5166a010141cc41b247884f650&amp;width=100%25&amp;height=100%25&amp;lang=ru_RU&amp;scroll=false"></script>
+				<iframe 
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.123!2d37.624392!3d55.762174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z0JzQvtGB0LrQstCwLCDQmtGD0LfQvdC10YbQutC40Lkg0LzQvtGB0YIsIDfRgTd!5e0!3m2!1sru!2sru!4v1610000000000!5m2!1sru!2sru&z=17" 
+					width="100%" 
+					height="100%" 
+					style="border:0;" 
+					allowfullscreen="" 
+					loading="lazy" 
+					referrerpolicy="no-referrer-when-downgrade">
+				</iframe>
                 <div class="contacts-map">
                     <h3>Адрес и&nbsp;режим работы студии</h3>
                     <div class="contacts-map__item">
@@ -148,7 +156,7 @@
                     </div>
                     <div class="contacts-map__item">
                         <img src="<?php echo $asset; ?>images/icons/icon-alarm.svg" alt="" width="48" height="48" loading="lazy">
-                        <span><?php echo htmlspecialchars(trim(strip_tags($header_contacts_work_weekdays)), ENT_QUOTES, 'UTF-8'); ?><br><?php echo htmlspecialchars(trim(strip_tags($header_contacts_work_weekend)), ENT_QUOTES, 'UTF-8'); ?></span>
+                        <span><?php echo htmlspecialchars(trim(strip_tags($header_contacts_work_weekdays)), ENT_QUOTES, 'UTF-8'); ?>, <?php echo htmlspecialchars(trim(strip_tags($header_contacts_work_weekend)), ENT_QUOTES, 'UTF-8'); ?></span>
                     </div>
                     <div class="contacts-map__item">
                         <img src="<?php echo $asset; ?>images/icons/icon-phone.svg" alt="" width="48" height="48" loading="lazy">
@@ -170,15 +178,18 @@
                         <h2>Заявка на&nbsp;консультацию</h2>
                         <div class="text">Мы&nbsp;свяжемся с&nbsp;вами и&nbsp;ответим на&nbsp;все интересующие вопросы</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox inputbox-phone" placeholder="+7 (___)___-__-__*" required>
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
@@ -186,16 +197,18 @@
                         </div>
                         <div class="form__row form__checkbox">
                             <label class="checkbox">
-                                <input type="checkbox">
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox">
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>

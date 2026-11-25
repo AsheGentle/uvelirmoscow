@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление запонок, чем купить готовые?</h2>
-                <div class="why__title">Готовые запонки из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто запонки не&nbsp;подходят по&nbsp;размеру, имеют неудобную застёжку или не&nbsp;сочетаются с&nbsp;вашим стилем. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете запонки с&nbsp;идеальным размером, надёжным механизмом и&nbsp;дизайном, который подчеркнёт ваш статус и&nbsp;дополнит деловой или вечерний образ.</div>
+                <h2>Почему стоит заказать изготовление запонок, а&nbsp;не&nbsp;покупать готовые?</h2>
+                <div class="why__title">Запонки с&nbsp;надёжным механизмом, идеальной парностью и&nbsp;персональным дизайном</div>
+                <div class="why__text">Многие модели, в&nbsp;том числе из&nbsp;коллекций известных брендов, больше не&nbsp;производятся&nbsp;&mdash; их&nbsp;можно только заказать. Мы&nbsp;изготовим запонки в&nbsp;любом цвете золота или в&nbsp;платине, тогда как в&nbsp;магазине модель часто есть только в&nbsp;одном цвете (да&nbsp;и&nbsp;вообще запонки интересных моделей в&nbsp;магазинах довольно редко появляются). Любая персонализация, камни и&nbsp;формы&nbsp;&mdash; доступны при изготовлении на&nbsp;заказ.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление запонок из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность ваших запонок. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">В&nbsp;запонках на&nbsp;первый план выходит твёрдость металла, так как они постоянно контактируют с&nbsp;тканью и&nbsp;пуговицами. Красное золото 585 устойчиво к&nbsp;царапинам и&nbsp;отлично сохраняет вид. Для статусных моделей с&nbsp;бриллиантами мы&nbsp;рекомендуем платину&nbsp;&mdash; она невероятно прочна. Если вы&nbsp;ищете бюджетный, но&nbsp;стильный вариант, обратите внимание на&nbsp;серебро.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки запонок из&nbsp;разных материалов</h3>
-                        <p>Для ежедневного использования в&nbsp;офисе лучше выбрать износостойкое красное золото или классическое белое золото&nbsp;&mdash; они сохранят безупречный вид на&nbsp;долгие годы. Для торжественных мероприятий, где запонки становятся ключевым аксессуаром, идеально подойдет благородная платина или эффектное сочетание двух цветов золота, которые подчеркнут ваш статус и&nbsp;стиль. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит запонкам максимальный срок службы.</p>
+                        <p>Тёплый оттенок красного золота 585 придаёт запонкам классический статус и&nbsp;устойчивость к&nbsp;царапинам. Холодный блеск платины идеально дополняет дорогие модели с&nbsp;бриллиантами. Серебро предлагает стильный серебристый оттенок по&nbsp;доступной цене.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -179,7 +179,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим запонки из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современные запонки, которые вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современные стильные запонки, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;них вплавлена. Отличный вариант&nbsp;&mdash; сделать запонки в&nbsp;подарок мужу или отцу из&nbsp;семейного золота.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -340,7 +340,10 @@
 
             <section class="surfaces-section">
                 <h2>Какая обработка подойдет запонкам&nbsp;&mdash; добавляем стиль вашему образу</h2>
-                <div class="text">Запонки&nbsp;&mdash; маленький аксессуар, который работает на&nbsp;контрасте с&nbsp;тканью манжета. Выбирайте обработку, которая подчеркнет ваш образ.</div>
+                <div class="text">
+					<p>Запонки&nbsp;&mdash; маленький аксессуар, который работает на&nbsp;контрасте с&nbsp;тканью манжета. Выбирайте обработку, которая подчеркнет ваш образ.</p>
+					<p>Полированная&nbsp;&mdash; для деловых. Матовая&nbsp;&mdash; для строгих, офисных. Рифленая&nbsp;&mdash; для спортивных и&nbsp;твидовых. Плетеная&nbsp;&mdash; для неформальных. Алмазная огранка&nbsp;&mdash; для смокинга. Родированная&nbsp;&mdash; для серебряных. Чернение&nbsp;&mdash; для винтажных. Эмаль&nbsp;&mdash; для клубных. Комбинированная&nbsp;&mdash; для статусных.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -350,7 +353,7 @@
                                     <div class="surface__text">
                                         <p>Зеркальный блеск. Классика.</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Блестящая точка на&nbsp;ткани. Самый популярный выбор</p>
-                                        <p><strong>Для каких запонок:</strong> Все типы, особенно деловые</p>
+                                        <p><strong>Подходит для:</strong> Все типы, особенно деловые</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -365,7 +368,7 @@
                                     <div class="surface__text">
                                         <p>Бархатистая, без бликов</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Сдержанно, по-мужски. Не&nbsp;привлекает лишнего внимания</p>
-                                        <p><strong>Для каких запонок:</strong> Для строгих костюмов, офис</p>
+                                        <p><strong>Подходит для:</strong> Для строгих костюмов, офис</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -380,7 +383,7 @@
                                     <div class="surface__text">
                                         <p>Фактурная, с&nbsp;рисунком</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Читается на&nbsp;расстоянии. Хорошо сочетается с&nbsp;фактурной тканью</p>
-                                        <p><strong>Для каких запонок:</strong> Спортивные костюмы, твид</p>
+                                        <p><strong>Подходит для:</strong> Спортивные костюмы, твид</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -395,7 +398,7 @@
                                     <div class="surface__text">
                                         <p>Эффект переплетения нитей</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Оригинально. Подходит под галстук с&nbsp;узором</p>
-                                        <p><strong>Для каких запонок:</strong> Неформальные встречи</p>
+                                        <p><strong>Подходит для:</strong> Неформальные встречи</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -410,7 +413,7 @@
                                     <div class="surface__text">
                                         <p>Граненая поверхность</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Мерцает даже при слабом свете. Вечерний вариант</p>
-                                        <p><strong>Для каких запонок:</strong> Смокинг, выход в&nbsp;свет</p>
+                                        <p><strong>Подходит для:</strong> Смокинг, выход в&nbsp;свет</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -425,7 +428,7 @@
                                     <div class="surface__text">
                                         <p>Белое покрытие. Защита от&nbsp;царапин.</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Особенность&nbsp;&mdash; только если основа из&nbsp;серебра</p>
-                                        <p><strong>Для каких запонок:</strong> Серебряные запонки</p>
+                                        <p><strong>Подходит для:</strong> Серебряные запонки</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -440,7 +443,7 @@
                                     <div class="surface__text">
                                         <p>Темный рисунок на&nbsp;лицевой части</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Винтажный, старинный стиль</p>
-                                        <p><strong>Для каких запонок:</strong> Под старину, на&nbsp;заказ</p>
+                                        <p><strong>Подходит для:</strong> Под старину, на&nbsp;заказ</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -455,7 +458,7 @@
                                     <div class="surface__text">
                                         <p>Цветное покрытие</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Яркий акцент. Хорошо с&nbsp;однотонными рубашками</p>
-                                        <p><strong>Для каких запонок:</strong> Клубные, подарочные</p>
+                                        <p><strong>Подходит для:</strong> Клубные, подарочные</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -470,7 +473,7 @@
                                     <div class="surface__text">
                                         <p>Матовая основа + полированные грани или вставки</p>
                                         <p><strong>Эффект на&nbsp;манжете:</strong> Премиально, дорого. Привлекает взгляд</p>
-                                        <p><strong>Для каких запонок:</strong> Статусные, люкс</p>
+                                        <p><strong>Подходит для:</strong> Статусные, люкс</p>
                                     </div>
                                 </div>
                                 <picture class="surface__image">
@@ -493,7 +496,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление запонок с&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт запонкам цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">Запонки контактируют с&nbsp;тканью манжеты и&nbsp;пуговицами, поэтому камень должен быть устойчив к&nbsp;трению. Классический выбор для делового стиля&nbsp;&mdash; оникс: его твёрдость (6,5&ndash;7 по&nbsp;Моосу) позволяет сохранять полировку без царапин. Для торжественных выходов подойдут бриллианты, а&nbsp;эмаль станет ярким цветовым акцентом в&nbsp;клубных или подарочных моделях.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -566,7 +569,7 @@
                         <div class="swiper-button-next"></div>
                     </div>
                 </div>
-                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивое, но&nbsp;и&nbsp;юридически подтверждённое украшение. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;ваших запонках по-новому.</div>
+                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивые, но&nbsp;и&nbsp;юридически подтверждённые запонки. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;ваших запонках по-новому.</div>
                 <div class="buttons">
                     <button type="button" class="btn btn--big" data-modal="#modal-1" data-modal-title="Получить консультацию">Получить консультацию</button>
                 </div>
@@ -777,6 +780,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -792,7 +799,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/zaponki" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -817,7 +824,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-zaponki" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

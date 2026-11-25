@@ -90,6 +90,10 @@
         font-size: 20px;
     }
 
+    li {
+        line-height: 1.75;
+    }
+
     a:not([class]) {
         color: currentColor;
         text-decoration: underline;
@@ -102,6 +106,7 @@
 
 @media all and (max-width: @bp-1590) {
     .text-section {padding-left: ~'calc(var(--padding-horizontal) + 110px)'; padding-right: ~'calc(var(--padding-horizontal) + 110px)';}
+    .text-section.big {font-size: 14px;}
     .text-section blockquote {background-size: 80px auto; min-height: 46px; max-width: 850px; padding-left: 110px;}
     .text-section blockquote cite {margin-top: 4px;}
     .text-section blockquote cite img {width: 80px;}

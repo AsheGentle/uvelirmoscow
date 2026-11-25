@@ -3,6 +3,7 @@
     <div id="product-viewed-<?php echo $module; ?>" class="catalog-slider swiper">
         <div class="swiper-wrapper"></div>
         <div class="swiper-buttons">
+            <a class="btn btn--big btn--border btn--dark" href="/prosmotrennye-tovary">Смотреть все</a>
             <div class="swiper-button-prev"></div>
             <div class="swiper-pagination"></div>
             <div class="swiper-button-next"></div>

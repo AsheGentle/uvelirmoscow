@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление браслета, чем купить готовый?</h2>
-                <div class="why__title">Готовые браслеты из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто браслеты не&nbsp;подходят по&nbsp;длине, имеют неудобный замок или болтаются на&nbsp;руке. Индивидуальное изготовление решает все эти проблемы: вы&nbsp;получаете браслет, идеально сидящий на&nbsp;запястье, с&nbsp;комфортной застёжкой и&nbsp;дизайном, который подчеркнёт ваш стиль и&nbsp;не&nbsp;будет сдавливать или спадать.</div>
+                <h2>Почему стоит заказать изготовление браслета, а&nbsp;не&nbsp;покупать готовый?</h2>
+                <div class="why__title">Браслет ручной вязки: цельные звенья, точная длина и&nbsp;плетение, которого нет в&nbsp;магазинах</div>
+                <div class="why__text">Магазинные браслеты обычно автоматного плетения и&nbsp;часто сделаны из&nbsp;тонкостенной полой заготовки: производители экономят на&nbsp;весе золота. Такие браслеты недолговечны и&nbsp;чаще попадают в&nbsp;ремонт, чем изготовленные на&nbsp;заказ. Цепные браслеты&nbsp;&mdash; мужские и&nbsp;женские&nbsp;&mdash; мы&nbsp;рекомендуем делать вручную: доступно множество вязок, включая редкие, которыми владеют немногие мастера. Мы&nbsp;также изготавливаем литые браслеты&nbsp;&mdash; жёсткие и&nbsp;звеньевые&nbsp;&mdash; любой ширины, веса и&nbsp;длины, тогда как в&nbsp;магазинах размеры стандартные. Браслеты выполняем в&nbsp;любом цвете золота и&nbsp;гарантируем их&nbsp;долговечность&nbsp;&mdash; не&nbsp;менее 10&ndash;15 лет непрерывной носки. Такой браслет может стоить дороже магазинного, но&nbsp;прослужит много лет и&nbsp;не&nbsp;потеряется.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление браслетов из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность вашего, браслета. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">При выборе браслета на&nbsp;первый план выходят прочность замка и&nbsp;звеньев. Для создания надёжных повседневных цепочек оптимально подходит красное золото 585. Если вы&nbsp;выбираете тяжёлые манжеты или теннисные браслеты с&nbsp;камнями, лучше отдать предпочтение платине. Для лёгких дизайнерских моделей прекрасно подойдёт серебро.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки браслетов из&nbsp;разных материалов</h3>
-                        <p>Для браслета, который вы&nbsp;носите ежедневно, не&nbsp;снимая (особенно если это жесткая модель), лучше выбрать износостойкое красное золото или платину. Для тонкого, изящного браслета-цепочки, который надевается по&nbsp;особым случаям,&nbsp;&mdash; элегантное белое или розовое золото, которое подчеркнет нежность дизайна. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит браслету максимальный срок службы.</p>
+                        <p>Тёплый оттенок красного золота 585 делает повседневные цепочки практичными и&nbsp;стильными. Платина своим холодным блеском подчёркивает статусность тяжёлых манжет с&nbsp;камнями. Серебро придаёт дизайнерским моделям лёгкость и&nbsp;современный вид.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -179,7 +179,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим браслет из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современный браслет, который вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современный стильный браслет, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;него вплавлена. Из&nbsp;старого золота часто делают парные браслеты&nbsp;&mdash; для себя и&nbsp;близких.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -475,7 +475,10 @@
 
             <section class="surfaces-section">
                 <h2>Какая обработка подойдет вашему браслету&nbsp;&mdash; выбираем финиш под стиль и&nbsp;комфорт</h2>
-                <div class="text">Финишная обработка определяет, как браслет будет выглядеть на&nbsp;руке и&nbsp;ощущаться при носке. От&nbsp;зеркального блеска до&nbsp;бархатистой матовости.</div>
+                <div class="text">
+					<p>Финишная обработка определяет, как браслет будет выглядеть на&nbsp;руке и&nbsp;ощущаться при носке. От&nbsp;зеркального блеска до&nbsp;бархатистой матовости.</p>
+					<p>Полированная&nbsp;&mdash; для теннисных и&nbsp;женских. Матовая&nbsp;&mdash; для мужских. Рифленая&nbsp;&mdash; для активных. Плетеная&nbsp;&mdash; для бисмарк и&nbsp;косы. Алмазная огранка&nbsp;&mdash; для вечерних. Родированная&nbsp;&mdash; для серебряных. Чернение&nbsp;&mdash; для именных. Эмаль&nbsp;&mdash; для молодежных. Комбинированная&nbsp;&mdash; для премиальных.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -619,7 +622,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление браслетов с&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт браслету цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">При выборе камня для браслета мы&nbsp;отталкиваемся от&nbsp;его стиля и&nbsp;назначения. Для изящных теннисных моделей идеальны мелкие бриллианты, создающие эффект непрерывного сияния. Для массивных манжет подойдут крупные камни: оникс, малахит или тигровый глаз. А&nbsp;для повседневных украшений практичнее выбрать жемчуг или гранат&nbsp;&mdash; они красивы и&nbsp;устойчивы к&nbsp;внешним воздействиям.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -692,7 +695,7 @@
                         <div class="swiper-button-next"></div>
                     </div>
                 </div>
-                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивые, но&nbsp;и&nbsp;юридически подтверждённые серьги. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;ваших серьгах по-новому.</div>
+                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивый, но&nbsp;и&nbsp;юридически подтверждённый браслет. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашем браслете по-новому.</div>
                 <div class="buttons">
                     <button type="button" class="btn btn--big" data-modal="#modal-1" data-modal-title="Получить консультацию">Получить консультацию</button>
                 </div>
@@ -910,6 +913,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -925,7 +932,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/braslety" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -950,7 +957,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-braslety" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

@@ -53,6 +53,20 @@
                     </div>
                     <picture class="catalog-showcase__image"><img src="<?php echo $asset; ?>images/content/idea-1.webp" alt="" width="125" height="125" loading="lazy"></picture>
                 </div>
+                <div class="catalog-showcase">
+                    <div class="catalog-showcase__description">
+                        <div class="catalog-showcase__title">Изготовление из&nbsp;ваших материалов</div>
+                        <a href="/uslugi/izgotovlenie-iz-vashih-materialov" class="btn btn--more btn--fill"><svg role="img" aria-label="Подробнее"><use href="<?php echo $asset; ?>images/icons/icons.svg#arrow-long"></use></svg></a>
+                    </div>
+                    <picture class="catalog-showcase__image"><img src="<?php echo $asset; ?>images/content/service-5.webp" alt="" width="125" height="125" loading="lazy"></picture>
+                </div>
+                <div class="catalog-showcase">
+                    <div class="catalog-showcase__description">
+                        <div class="catalog-showcase__title">Подарочные карты и&nbsp;сертификаты</div>
+                        <a href="/uslugi/sertifikaty-i-podarochnye-karty" class="btn btn--more btn--fill"><svg role="img" aria-label="Подробнее"><use href="<?php echo $asset; ?>images/icons/icons.svg#arrow-long"></use></svg></a>
+                    </div>
+                    <picture class="catalog-showcase__image"><img src="<?php echo $asset; ?>images/content/service-6.webp" alt="" width="125" height="125" loading="lazy"></picture>
+                </div>
             </div>
         </div>
         <div class="inner-block">

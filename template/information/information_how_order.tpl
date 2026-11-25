@@ -34,7 +34,7 @@
 								<div class="order-way__description">
 									<div class="order-way__title">Заказ в&nbsp;Москве</div>
 									<div class="order-way__text">Приём заказа офлайн&nbsp;&mdash; самый удобный формат для начала сотрудничества. Посетите нашу студию в&nbsp;центре Москвы.</div>
-									<a href="" class="btn">Подробнее</a>
+									<a href="/pokupatelyam/kak-zakazat/zakaz-v-moskve" class="btn">Подробнее</a>
 								</div>
 							</div>
 							<div class="order-way swiper-slide">
@@ -44,7 +44,7 @@
 								<div class="order-way__description">
 									<div class="order-way__title">Заказ онлайн</div>
 									<div class="order-way__text">Вы&nbsp;можете заказать украшение дистанционно из&nbsp;любой точки мира. Обсуждаем детали, утверждаем дизайн и&nbsp;отправляем готовое изделие.</div>
-									<a href="" class="btn">Подробнее</a>
+									<a href="/pokupatelyam/kak-zakazat/zakaz-onlajn-s-dostavkoj" class="btn">Подробнее</a>
 								</div>
 							</div>
 							<div class="order-way swiper-slide">
@@ -54,9 +54,14 @@
 								<div class="order-way__description">
 									<div class="order-way__title">Срочный заказ</div>
 									<div class="order-way__text">Поджимают сроки&nbsp;&mdash; не&nbsp;проблема! Выполним заказ в&nbsp;кратчайшие сроки без потери качества.</div>
-									<a href="" class="btn">Подробнее</a>
+									<a href="/pokupatelyam/kak-zakazat/srochnyj-zakaz" class="btn">Подробнее</a>
 								</div>
 							</div>
+                        </div>
+                        <div class="swiper-buttons">
+                            <div class="swiper-button-prev"></div>
+                            <div class="swiper-pagination"></div>
+                            <div class="swiper-button-next"></div>
                         </div>
                     </div>
                 </div>
@@ -65,7 +70,19 @@
                     <h2>Видео-инструкция: как заказать украшение</h2>
                     <div class="text">Посмотрите нашу видео-инструкцию, и&nbsp;вам станут понятны все условия. Всего 5&nbsp;минут.</div>
                     <div class="inner-video">
-						<iframe class="inner-video__frame" src="https://vkvideo.ru/video_ext.php?oid=-46483382&id=456239595&hash=ba39fafc6b325c87&hd=2" width="853" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen></iframe>
+						<div class="inner-video__preview">
+							<img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/static/preview-how-order.webp" alt="">						
+							<button type="button" class="inner-video__play" aria-label="Смотреть видео">
+								<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" viewBox="0 0 40 40"><path fill="#fff" d="M13.332 8.333v23.333L31.665 20z"/></svg>
+							</button>
+						</div>
+						<iframe class="inner-video__frame"
+								data-src="https://vkvideo.ru/video_ext.php?oid=-46483382&id=456239595&hash=ba39fafc6b325c87&hd=2" 
+								src="" 
+								allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" 
+								frameborder="0" 
+								allowfullscreen>
+						</iframe>
                     </div>
                 </div>
 
@@ -79,7 +96,7 @@
                                     <h3>Работаем с&nbsp;материалами заказчика</h3>
                                     <p>Изготовим изделие с&nbsp;использованием ваших материалов: платина, золото, драгоценные камни.</p>
                                 </div>
-                                <a href="" class="btn">Подробнее</a>
+                                <a href="/uslugi/izgotovlenie-iz-vashih-materialov" class="btn">Подробнее</a>
                             </div>
                             <div class="inner-extra swiper-slide">
                                 <img class="inner-extra__icon" src="<?php echo $asset; ?>images/icons/icon-gift.svg" alt="" width="48" height="48" loading="lazy">
@@ -87,7 +104,7 @@
                                     <h3>Помощь в&nbsp;выборе подарка</h3>
                                     <p>Наши специалисты окажут квалифицированную консультацию в&nbsp;вопросе выбора украшения в&nbsp;подарок.</p>
                                 </div>
-                                <a href="" class="btn">Подробнее</a>
+                                <button type="button" class="btn" data-modal="#modal-1">Подробнее</button>
                             </div>
                             <div class="inner-extra swiper-slide">
                                 <img class="inner-extra__icon" src="<?php echo $asset; ?>images/icons/icon-list-star.svg" alt="" width="48" height="48" loading="lazy">
@@ -95,7 +112,7 @@
                                     <h3>Гарантии на&nbsp;наши изделия</h3>
                                     <p>На&nbsp;все украшения действует пожизненная гарантия и&nbsp;бесплатное сервисное обслуживание.</p>
                                 </div>
-                                <a href="" class="btn">Подробнее</a>
+                                <a href="/pokupatelyam/garantii" class="btn">Подробнее</a>
                             </div>
                         </div>
                         <div class="swiper-buttons show-on-tab">
@@ -256,9 +273,9 @@
                                     type: 'fraction'
                                 },
                                 breakpoints: {
-                                    600: {slidesPerView: 3, spaceBetween: 10},
-                                    837: {slidesPerView: 3, spaceBetween: 20},
-                                    1351: {slidesPerView: 3, spaceBetween: 30}
+                                    500: {slidesPerView: 3, spaceBetween: 10},
+                                    837: {slidesPerView: 4, spaceBetween: 20},
+                                    1351: {slidesPerView: 5, spaceBetween: 30}
                                 }
                             });
                         }
@@ -273,15 +290,18 @@
                         <h2>Заявка на&nbsp;консультацию</h2>
                         <div class="text">Расскажите, что у&nbsp;вас есть, и&nbsp;мы&nbsp;предложим идеи и&nbsp;стоимость</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox inputbox-phone" placeholder="+7 (___)___-__-__*" required>
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
@@ -289,16 +309,18 @@
                         </div>
                         <div class="form__row form__checkbox">
                             <label class="checkbox">
-                                <input type="checkbox">
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox">
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>

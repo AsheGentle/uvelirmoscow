@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление серёг, чем купить готовые?</h2>
-                <div class="why__title">Готовые серьги из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто серьги не&nbsp;подходят по&nbsp;длине, имеют неудобную застёжку или неподходящий вес, который оттягивает мочку. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете серьги с&nbsp;идеальной посадкой, удобным замком и&nbsp;дизайном, который подчеркнёт вашу индивидуальность и&nbsp;не&nbsp;доставит дискомфорта.</div>
+                <h2>Почему стоит заказать изготовление серёг, а&nbsp;не&nbsp;покупать готовые?</h2>
+                <div class="why__title">Серьги, которые сидят идеально: анатомическая посадка, удобный замок и&nbsp;камни, подобранные в&nbsp;пару</div>
+                <div class="why__text">Готовые серьги почти всегда в&nbsp;чём-то не&nbsp;подходят: они слишком лёгкие или тяжёлые либо имеют неудобную застёжку&nbsp;&mdash; например, французский или галантерейный швенз вместо привычных пусет. Многие популярные модели, в&nbsp;том числе из&nbsp;коллекций известных брендов и&nbsp;сложные классические, больше не&nbsp;производятся&nbsp;&mdash; их&nbsp;можно только заказать. На&nbsp;заказ мы&nbsp;изготовим серьги в&nbsp;любом цвете золота или в&nbsp;платине, тогда как в&nbsp;магазине модель часто есть только в&nbsp;одном цвете. Если купить камни отдельно и&nbsp;заказать оправу, пусеты и&nbsp;другие серьги с&nbsp;драгоценными камнями обойдутся в&nbsp;2&ndash;3 раза дешевле аналогичных из&nbsp;бутика. Мы&nbsp;работаем как ателье: делаем серьги анатомической посадки с&nbsp;учётом формы ушной раковины, толщины мочки и&nbsp;высоты прокола. Пусеты подгоняем по&nbsp;глубине и&nbsp;укорачиваем штифт, чтобы он&nbsp;не&nbsp;раздражал кожу и&nbsp;серьги можно было носить не&nbsp;снимая.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление серег из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность ваших сережек. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">В&nbsp;серьгах первостепенное значение имеет вес металла, так как слишком тяжёлое изделие будет оттягивать мочку. Для крупных моделей мы&nbsp;рекомендуем золото 750: оно прочнее и&nbsp;позволяет сделать конструкцию тоньше без потери надёжности. Для лёгких пусет отлично подойдёт 585&nbsp;проба. Если у&nbsp;вас чувствительная кожа, лучшим решением станет платина.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки серег из&nbsp;разных материалов</h3>
-                        <p>Для повседневных серег, которые вы&nbsp;носите каждый день, лучше выбрать прочное красное золото или износостойкую платину. Для вечерних или праздничных серег с&nbsp;крупными вставками&nbsp;&mdash; элегантное белое золото, которое визуально не&nbsp;перегружает образ и&nbsp;подчеркивает блеск камней. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит серьгам максимальный срок службы.</p>
+                        <p>Для лёгких пусет подойдёт классический оттенок золота 585. Крупные модели из&nbsp;золота 750 выглядят благородно и&nbsp;позволяют создать тонкое, изящное изделие. Платина имеет гипоаллергенный холодный блеск, а&nbsp;белое золото придаст серьгам современный элегантный вид.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -179,7 +179,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим серьги из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современные серьги, которые вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современные стильные серьги, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;них вплавлена. Особенно выгодно переплавлять старые серьги или цепочки&nbsp;&mdash; металла хватает на&nbsp;новую пару.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -397,7 +397,10 @@
 
             <section class="surfaces-section">
                 <h2>При изготовлении делаем обработку поверхности для ваших серег</h2>
-                <div class="text">Финишная обработка определяет, как серьги будут выглядеть, как отразят свет и&nbsp;насколько комфортно будут сидеть в&nbsp;ухе. От&nbsp;зеркального блеска до&nbsp;нежной матовости&nbsp;&mdash; выберите вариант под ваш стиль.</div>
+                <div class="text">
+					<p>Финишная обработка определяет, как серьги будут выглядеть, как отразят свет и&nbsp;насколько комфортно будут сидеть в&nbsp;ухе. От&nbsp;зеркального блеска до&nbsp;нежной матовости&nbsp;&mdash; выберите вариант под ваш стиль.</p>
+					<p>Полированная&nbsp;&mdash; для пусетов и&nbsp;классики. Матовая&nbsp;&mdash; для минималистичных и&nbsp;мужских. Рифленая&nbsp;&mdash; для активных. Плетеная&nbsp;&mdash; для длинных и&nbsp;конго. Алмазная огранка&nbsp;&mdash; для вечерних. Родированная&nbsp;&mdash; для серебряных. Чернение&nbsp;&mdash; для винтажных. Эмаль&nbsp;&mdash; для цветочных. Комбинированная&nbsp;&mdash; для дизайнерских.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -541,7 +544,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление серег с&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт серьгам цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">В&nbsp;серьгах вес камня напрямую влияет на&nbsp;комфорт: тяжёлые камни оттягивают мочку и&nbsp;создают нагрузку при долгой носке. Для пусетов, которые часто носят не&nbsp;снимая, подойдут лёгкие и&nbsp;прочные камни&nbsp;&mdash; бриллианты, изумруды или жемчуг. Для длинных висячих моделей лучше выбрать топаз, аметист или аквамарин, а&nbsp;для вечерних выходов&nbsp;&mdash; сапфиры, рубины или бриллианты, создающие акцент.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -800,6 +803,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -815,7 +822,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/sergi" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -840,7 +847,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-sergi" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

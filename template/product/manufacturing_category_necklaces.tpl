@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление колье, чем купить готовое?</h2>
-                <div class="why__title">Готовые колье из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто колье не&nbsp;подходит по&nbsp;длине, имеет неудобную застёжку или плохо лежит на&nbsp;шее. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете колье с&nbsp;идеальной длиной, комфортным замком и&nbsp;дизайном, который подчеркнёт вашу индивидуальность и&nbsp;будет выгодно смотреться на&nbsp;любом вырезе.</div>
+                <h2>Почему стоит заказать изготовление колье, а&nbsp;не&nbsp;покупать готовое?</h2>
+                <div class="why__title">Колье, которое сидит по&nbsp;шее: индивидуальная посадка, подвижные элементы и&nbsp;уникальный дизайн</div>
+                <div class="why__text">Магазинные колье обычно стандартных размеров, а&nbsp;многие модели брендов и&nbsp;сложные классические изделия больше не&nbsp;производятся. Мы&nbsp;изготовим колье любых параметров по&nbsp;длине и&nbsp;весу, в&nbsp;любом цвете золота или в&nbsp;платине. Если купить камни отдельно и&nbsp;заказать оправу, колье выйдет дешевле аналогичного из&nbsp;бутика.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление колье из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность вашего колье. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">Для колье важно соблюсти баланс веса и&nbsp;гармонично сочетать металл с&nbsp;камнями. Если в&nbsp;изделии есть бриллианты, идеальным выбором станут белое золото или платина&nbsp;&mdash; они обеспечат надёжную закрепку и&nbsp;не&nbsp;будут перегружать образ. Для повседневных и&nbsp;вечерних моделей без камней отлично подойдёт красное золото. Для лёгких колье-чокеров используется серебро.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки колье из&nbsp;разных материалов</h3>
-                        <p>Для колье, которое вы&nbsp;надеваете ежедневно, лучше выбрать износостойкое красное золото или платину&nbsp;&mdash; они сохранят безупречный вид на&nbsp;долгие годы. Для торжественного, вечернего колье с&nbsp;крупными вставками, которое становится центром образа, идеально подойдет благородное белое золото, подчеркивающее блеск бриллиантов, или романтичное розовое золото, придающее украшению особую нежность. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит колье максимальный срок службы.</p>
+                        <p>Тёплый оттенок красного золота делает колье универсальным для любого выхода. Белое золото и&nbsp;платина создают идеальный фон для игры света в&nbsp;бриллиантах. Серебро добавляет лёгким чокерам современный и&nbsp;ненавязчивый штрих.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -179,7 +179,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим колье из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современное колье, которое вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современное стильное колье, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;него вплавлена. Особенно красиво смотрится колье из&nbsp;старого золота с&nbsp;семейными камнями.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -406,7 +406,10 @@
 
             <section class="surfaces-section">
                 <h2>При изготовлении делаем обработку поверхности для вашего колье</h2>
-                <div class="text">Финишная обработка определяет, как колье будет выглядеть и&nbsp;играть на&nbsp;свету. Выберите свой вариант.</div>
+                <div class="text">
+					<p>Финишная обработка определяет, как колье будет выглядеть и&nbsp;играть на&nbsp;свету. Выберите свой вариант.</p>
+					<p>Полированная&nbsp;&mdash; для вечерних и&nbsp;свадебных моделей, максимально раскрывает блеск металла и&nbsp;камней. Матовая&nbsp;&mdash; для повседневных и&nbsp;дизайнерских колье, скрывает следы носки. Плетеная&nbsp;&mdash; для сложных ажурных конструкций. Алмазная огранка&nbsp;&mdash; для статусных украшений с&nbsp;бриллиантами. Родированная&nbsp;&mdash; для серебряных и&nbsp;белого золота. Чернение&nbsp;&mdash; для винтажных и&nbsp;этнических моделей. Эмаль&nbsp;&mdash; для ярких цветовых акцентов. Комбинированная&nbsp;&mdash; для премиальных и&nbsp;многофактурных дизайнов.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -479,7 +482,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление колье с&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт колье цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">В&nbsp;колье камень является главным акцентом, создающим образ. Для вечерних выходов выбирают насыщенные по&nbsp;цвету сапфиры, изумруды или рубины. Свадебные колье традиционно дополняют жемчугом и&nbsp;кристаллами, придающими образу торжественность. Для повседневной носки подойдут топазы, аметисты или цитрины&nbsp;&mdash; они добавят цвета, но&nbsp;не&nbsp;будут выглядеть слишком пафосно.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -552,7 +555,7 @@
                         <div class="swiper-button-next"></div>
                     </div>
                 </div>
-                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивое, но&nbsp;и&nbsp;юридически подтверждённое украшение. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашем колье по-новому.</div>
+                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивое, но&nbsp;и&nbsp;юридически подтверждённое колье. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашем колье по-новому.</div>
                 <div class="buttons">
                     <button type="button" class="btn btn--big" data-modal="#modal-1" data-modal-title="Получить консультацию">Получить консультацию</button>
                 </div>
@@ -822,6 +825,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -837,7 +844,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/kolie" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -862,7 +869,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-kolie" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

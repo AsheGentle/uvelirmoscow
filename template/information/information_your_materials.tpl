@@ -353,53 +353,37 @@
                         <h2>Заявка на&nbsp;изготовление из&nbsp;вашего материала</h2>
                         <div class="text">Расскажите, что у&nbsp;вас есть, и&nbsp;мы&nbsp;предложим идеи и&nbsp;стоимость</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
-                            <label class="form__element error">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
-                                <span class="error__text">Пожалуйста, укажите ваше имя</span>
-                            </label>
                             <label class="form__element">
-                                <input type="text" class="inputbox inputbox-phone" placeholder="+7 (___)___-__-__*" required>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
                             <label class="form__element">
-                                <select class="inputbox">
-                                    <option value="" selected disabled>Тип материала</option>
-                                    <option value="1">Золото</option>
-                                    <option value="2">Серебро</option>
-                                    <option value="3">Платина</option>
-                                    <option value="4">Драгоценные камни</option>
-                                    <option value="5">Полудрагоценные камни</option>
-                                </select>
-                            </label>
-                            <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Вес материала (приблизительно)">
-                            </label>
-                        </div>
-                        <div class="form__row">
-                            <label class="form__element">
-                                <textarea class="inputbox" placeholder="Желаемое изделие"></textarea>
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
                             <button type="submit" class="btn btn--medium">Оставить заявку</button>
                         </div>
                         <div class="form__row form__checkbox">
-                            <label class="checkbox error">
-                                <input type="checkbox" required>
+                            <label class="checkbox">
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
-
-                                <span class="error__text">Пожалуйста, дайте согласие на обработку персональных данных</span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>

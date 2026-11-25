@@ -1,6 +1,6 @@
 <?php echo $header; ?>
         <main>
-            <section class="products-section">
+            <section class="products-section" itemscope itemtype="https://schema.org/CollectionPage">
                 <ul class="breadcrumbs" itemscope itemtype="https://schema.org/BreadcrumbList">
 					<?php $breadcrumb_count = count($breadcrumbs); ?>
 					<?php foreach ($breadcrumbs as $position => $breadcrumb) { ?>
@@ -15,11 +15,12 @@
                 </ul>
 				<h1><?php echo htmlspecialchars($heading_title, ENT_QUOTES, 'UTF-8'); ?></h1>
                 <div class="text">Каталог содержит в&nbsp;себе коллекцию украшений, которые мы&nbsp;создали для наших клиентов. Все представленные модели реально изготовлены в&nbsp;нашей студии. Вы&nbsp;можете ознакомиться с&nbsp;дизайном, материалами и&nbsp;подходящими вставками, а&nbsp;также увидеть ориентировочную стоимость изготовления (цена указана с&nbsp;учётом текущего курса металла и&nbsp;работы мастера). Выбирайте понравившееся изделие или используйте его как референс для собственного заказа&nbsp;&mdash; мы&nbsp;сделаем украшение по&nbsp;вашему размеру, пробе и&nbsp;дизайну.</div>
-                <div class="products">
-                    <?php foreach ($catalog_categories as $category) { ?>
-                    <div class="products__item">
+                <div class="products" itemscope itemtype="https://schema.org/ItemList">
+                    <?php foreach ($catalog_categories as $index => $category) { ?>
+                    <div class="products__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+						<meta itemprop="position" content="<?php echo $index + 1; ?>">
                         <div class="products__description">
-                            <h2><a href="<?php echo htmlspecialchars($category['href'], ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($category['name'], ENT_QUOTES, 'UTF-8'); ?></a></h2>
+                            <h2><a itemprop="item" href="<?php echo htmlspecialchars($category['href'], ENT_QUOTES, 'UTF-8'); ?>"><span itemprop="name"><?php echo htmlspecialchars($category['name'], ENT_QUOTES, 'UTF-8'); ?></span></a></h2>
                             <picture class="products__image">
                                 <img src="<?php echo htmlspecialchars($category['image'], ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($category['name'], ENT_QUOTES, 'UTF-8'); ?>" width="327" height="327" loading="lazy">
                             </picture>

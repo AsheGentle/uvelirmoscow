@@ -90,7 +90,15 @@
             </section>
 
             <section class="contacts-map-section">
-                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A6f7ce23971ee56e1fa1aef8eda263835efd7cd5166a010141cc41b247884f650&amp;width=100%25&amp;height=100%25&amp;lang=ru_RU&amp;scroll=false"></script>
+                <iframe 
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.123!2d37.624392!3d55.762174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z0JzQvtGB0LrQstCwLCDQmtGD0LfQvdC10YbQutC40Lkg0LzQvtGB0YIsIDfRgTd!5e0!3m2!1sru!2sru!4v1610000000000!5m2!1sru!2sru&z=17" 
+					width="100%" 
+					height="100%" 
+					style="border:0;" 
+					allowfullscreen="" 
+					loading="lazy" 
+					referrerpolicy="no-referrer-when-downgrade">
+				</iframe>
                 <div class="contacts-map">
                     <h3>Юридический и&nbsp;фактический адрес</h3>
                     <div class="contacts-map__item">

@@ -46,51 +46,51 @@
                     <div class="variants-4 swiper">
                         <div class="swiper-wrapper">
                             <div class="variant swiper-slide">
-                                <div class="variant__inner">
+                                <a href="/uslugi/izgotovlenie/kolca-na-zakaz" class="variant__inner">
                                     <picture class="variant__image">
                                         <img src="<?php echo $asset; ?>images/content/how-order-variant-1.webp" alt="" width="296" height="296" loading="lazy">
                                     </picture>
                                     <div class="variant__title">Кольца</div>
                                     <div class="variant__text">
-                                        <p>Изготовление за&ndash;~&ndash;14&ndash;30 дней</p>
+                                        <p>Изготовление за&nbsp;~&nbsp;14&ndash;30 дней</p>
                                     </div>
-                                </div>
+                                </a>
                             </div>
                             <div class="variant swiper-slide">
-                                <div class="variant__inner">
+                                <a href="/uslugi/izgotovlenie/sergi-na-zakaz" class="variant__inner">
                                     <picture class="variant__image">
                                         <img src="<?php echo $asset; ?>images/content/how-order-variant-2.webp" alt="" width="296" height="296" loading="lazy">
                                     </picture>
                                     <div class="variant__title">Серьги</div>
                                     <div class="variant__text">
-                                        <p>Изготовление за&ndash;~&ndash;10&ndash;21 день</p>
+                                        <p>Изготовление за&nbsp;~&nbsp;10&ndash;21 день</p>
                                     </div>
-                                </div>
+                                </a>
                             </div>
                             <div class="variant swiper-slide">
-                                <div class="variant__inner">
+                                <a href="/uslugi/izgotovlenie/braslety-na-zakaz" class="variant__inner">
                                     <picture class="variant__image">
                                         <img src="<?php echo $asset; ?>images/content/how-order-variant-3.webp" alt="" width="296" height="296" loading="lazy">
                                     </picture>
                                     <div class="variant__title">Браслеты</div>
                                     <div class="variant__text">
-                                        <p>Изготовление за&ndash;~&ndash;21&ndash;30 дней</p>
+                                        <p>Изготовление за&nbsp;~&nbsp;21&ndash;30 дней</p>
                                     </div>
-                                </div>
+                                </a>
                             </div>
                             <div class="variant swiper-slide">
-                                <div class="variant__inner">
+                                <a href="/uslugi/izgotovlenie/podveski-i-kulony-na-zakaz" class="variant__inner">
                                     <picture class="variant__image">
                                         <img src="<?php echo $asset; ?>images/content/how-order-variant-4.webp" alt="" width="296" height="296" loading="lazy">
                                     </picture>
                                     <div class="variant__title">Подвески</div>
                                     <div class="variant__text">
-                                        <p>Изготовление за&ndash;~&ndash;14&ndash;21 день</p>
+                                        <p>Изготовление за&nbsp;~&nbsp;14&ndash;21 день</p>
                                     </div>
-                                </div>
+                                </a>
                             </div>
                         </div>
-                        <div class="swiper-buttons beige">
+                        <div class="swiper-buttons">
                             <div class="swiper-button-prev"></div>
                             <div class="swiper-pagination"></div>
                             <div class="swiper-button-next"></div>
@@ -149,20 +149,20 @@
                     <div class="text">В&nbsp;срочном порядке мы&nbsp;выполняем:</div>
                     <div class="inner-extras swiper dark">
                         <div class="swiper-wrapper">
-                            <div class="inner-extra swiper-slide">
+                            <a href="/uslugi/izgotovlenie" class="inner-extra swiper-slide">
                                 <img class="inner-extra__icon" src="<?php echo $asset; ?>images/icons/icon-materials.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="inner-extra__description">
                                     <h3>Изготовление</h3>
                                     <p>Кольца, серьги, подвески, браслеты, цепочки и&nbsp;другие украшения</p>
                                 </div>
-                            </div>
-                            <div class="inner-extra swiper-slide">
+                            </a>
+                            <a href="/uslugi/remont-yuvelirnyh-izdeliy" class="inner-extra swiper-slide">
                                 <img class="inner-extra__icon" src="<?php echo $asset; ?>images/icons/icon-making.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="inner-extra__description">
                                     <h3>Ремонт</h3>
                                     <p>Ремонт замков, пайка, увеличение/уменьшение размера, замена вставок, полировка</p>
                                 </div>
-                            </div>
+                            </a>
                             <div class="inner-extra swiper-slide">
                                 <img class="inner-extra__icon" src="<?php echo $asset; ?>images/icons/icon-list-star.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="inner-extra__description">
@@ -206,10 +206,10 @@
                     </picture>
                     <div class="inner-picture__info">
                         <ol>
-                            <li>Свяжитесь с&nbsp;нами по&nbsp;телефону&nbsp;<?php echo htmlspecialchars($header_contacts_phone, ENT_QUOTES, 'UTF-8'); ?> или оставьте заявку на&nbsp;сайте</li>
-                            <li>Назовите желаемую дату получения&nbsp;&mdash; мы&nbsp;рассчитаем возможность и&nbsp;стоимость</li>
-                            <li>Утвердите дизайн, материалы и&nbsp;камни (эскиз и&nbsp;3D-модель готовим максимально быстро)</li>
-                            <li>Внесите предоплату&nbsp;&mdash; и&nbsp;мы&nbsp;приступаем к&nbsp;работе немедленно</li>
+                            <li><span>Свяжитесь с&nbsp;нами по&nbsp;телефону&nbsp;<?php if ($header_contacts_phone) { ?><a href="<?php echo htmlspecialchars($header_contacts_phone_href, ENT_QUOTES, 'UTF-8'); ?>"><?php echo htmlspecialchars($header_contacts_phone, ENT_QUOTES, 'UTF-8'); ?></a><?php } ?> или оставьте заявку на&nbsp;сайте</span></li>
+                            <li><span>Назовите желаемую дату получения&nbsp;&mdash; мы&nbsp;рассчитаем возможность и&nbsp;стоимость</span></li>
+                            <li><span>Утвердите дизайн, материалы и&nbsp;камни (эскиз и&nbsp;3D-модель готовим максимально быстро)</span></li>
+                            <li><span>Внесите предоплату&nbsp;&mdash; и&nbsp;мы&nbsp;приступаем к&nbsp;работе немедленно</span></li>
                         </ol>
                     </div>
                 </div>
@@ -221,15 +221,18 @@
                         <h2>Заявка на&nbsp;консультацию</h2>
                         <div class="text">Мы&nbsp;свяжемся с&nbsp;вами и&nbsp;ответим на&nbsp;все интересующие вопросы</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox inputbox-phone" placeholder="+7 (___)___-__-__*" required>
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
@@ -237,16 +240,18 @@
                         </div>
                         <div class="form__row form__checkbox">
                             <label class="checkbox">
-                                <input type="checkbox">
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox">
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>

@@ -209,7 +209,7 @@
                         </picture>
                         <div class="category__buttons">
                             <a href="/uslugi/izgotovlenie/kolie-na-zakaz" class="btn">Изготовление</a>
-                            <a href="/katalog/kole" class="btn btn--border">Каталог</a>
+                            <a href="/katalog/kolie" class="btn btn--border">Каталог</a>
                         </div>
                     </div>
                     <div class="category">

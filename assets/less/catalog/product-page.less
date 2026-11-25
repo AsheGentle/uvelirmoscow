@@ -206,6 +206,9 @@
 }
 
 .product-block__text {
+    &:not(:first-child) {
+        margin-top: 20px;
+    }
     &:not(:last-child) {
         margin-bottom: 30px;
     }
@@ -350,7 +353,6 @@
     .flex-order(1);
     color: #8D796E;
     max-width: 48%;
-    white-space: nowrap;
 }
 
 .product-specs__value {

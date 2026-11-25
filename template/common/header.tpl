@@ -15,28 +15,16 @@
         <link href="catalog/view/theme/uvelirmoscow_new/assets_new/fonts/onest-v9-cyrillic_latin-regular.woff2" rel="preload" as="font" crossorigin>
         <link href="catalog/view/theme/uvelirmoscow_new/assets_new/fonts/onest-v9-cyrillic_latin-600.woff2" rel="preload" as="font" crossorigin>
         <link href="catalog/view/theme/uvelirmoscow_new/assets_new/fonts/onest-v9-cyrillic_latin-700.woff2" rel="preload" as="font" crossorigin>
-        <link rel="stylesheet" href="catalog/view/theme/uvelirmoscow_new/assets_new/css/styles.css?ver=13">
-        <link rel="stylesheet" href="catalog/view/theme/uvelirmoscow_new/custom/css/custom.css?ver=8">
-        <link rel="stylesheet" href="catalog/view/javascript/jivo/jivosite.css">
+        <link rel="stylesheet" href="catalog/view/theme/uvelirmoscow_new/assets_new/css/styles.css?ver=14">
+        <link rel="stylesheet" href="catalog/view/theme/uvelirmoscow_new/custom/css/custom.css?ver=9">
         <?php foreach ($styles as $style) { ?><link href="<?php echo $style['href']; ?>" rel="<?php echo $style['rel']; ?>" media="<?php echo $style['media']; ?>"><?php } ?>
         <script src="catalog/view/theme/uvelirmoscow_new/assets_new/js/jquery.min.js"></script>
         <?php foreach ($scripts as $script) { ?><script src="<?php echo $script; ?>"></script><?php } ?>
         <?php foreach ($analytics as $analytic) { echo $analytic; } ?>
         <meta name="yandex-verification" content="698cb79bf208169a" />
 
-        <!-- Yandex.Metrika counter -->
-        <script type="text/javascript">
-            (function(m,e,t,r,i,k,a){
-                m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
-                m[i].l=1*new Date();
-                for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
-            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
-            })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113878339', 'ym');
-
-            ym(113878339, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
-        </script>
-        <noscript><div><img src="https://mc.yandex.ru/watch/113878339" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
-        <!-- /Yandex.Metrika counter -->
+        <!-- Yandex.Metrika counter --> <script type="text/javascript">     (function(m,e,t,r,i,k,a){         m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};         m[i].l=1*new Date();         for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}         k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)     })(window, document,'script','https://mc.yandex.ru/metrika/tag.js', 'ym');      ym(18227068, 'init', {webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true}); </script> <noscript><div><img src="https://mc.yandex.ru/watch/18227068" style="position:absolute; left:-9999px;" alt="" /></div></noscript> <!-- /Yandex.Metrika counter -->
+        <meta name="google-site-verification" content="ukxN5TOC8WJMToa0o5pDOPeIQTNbMXDv29-BkeQoyhw" />
 
     </head>
     <body>
@@ -86,6 +74,21 @@
                                 <li class="top-submenu__item"><a href="/o-studii/kontakty">Контакты</a></li>
                             </ul>
                         </li>
+                        <li class="top-menu__item top-menu__only-icon<?php echo $wishlist_count > 0 ? ' active' : ''; ?>">
+                            <a href="/izbrannoe" class="top-menu__link">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12.62 20.81c-.34.12-.9.12-1.24 0C8.48 19.82 2 15.69 2 8.69 2 5.6 4.49 3.1 7.56 3.1c1.82 0 3.43.88 4.44 2.24a5.53 5.53 0 0 1 4.44-2.24C19.51 3.1 22 5.6 22 8.69c0 7-6.48 11.13-9.38 12.12"/></svg>
+                                <span>Избранное</span>
+                            </a>
+                        </li>
+                        <li class="top-menu__item top-menu__only-icon<?php echo $viewed_count > 0 ? ' active' : ''; ?>">
+                            <a href="/prosmotrennye-tovary" class="top-menu__link">
+                                <svg aria-hidden="true" viewBox="0 0 24 24">
+									<path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.257 13.038a1.69 1.69 0 0 0 0-2.076C19.764 9.013 16.182 5 12 5s-7.764 4.013-9.257 5.962a1.69 1.69 0 0 0 0 2.076C4.236 14.987 7.818 19 12 19s7.764-4.013 9.257-5.962"/>
+									<path class="eye" stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+								</svg>
+                                <span>Недавно смотрели</span>
+                            </a>
+                        </li>
                     </ul>
                     <button type="button" class="btn btn--small" data-modal="#modal-1">Заказать звонок</button>
                 </div>
@@ -93,6 +96,21 @@
                     <img src="<?php echo htmlspecialchars($header_contacts_header_logo_url, ENT_QUOTES, 'UTF-8'); ?>" alt="Логотип UvelirMoscow Jewellery." width="214" height="58">
                 </a>
                 <div class="header-contacts">
+					<ul class="header-additional">
+                        <li <?php echo $wishlist_count > 0 ? 'class="active"' : ''; ?>>
+                            <a href="/izbrannoe">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12.62 20.81c-.34.12-.9.12-1.24 0C8.48 19.82 2 15.69 2 8.69 2 5.6 4.49 3.1 7.56 3.1c1.82 0 3.43.88 4.44 2.24a5.53 5.53 0 0 1 4.44-2.24C19.51 3.1 22 5.6 22 8.69c0 7-6.48 11.13-9.38 12.12"/></svg>
+                                <span>Избранное</span>
+                            </a>
+                        </li>
+                        <li <?php echo $viewed_count > 0 ? 'class="active"' : ''; ?>>
+                            <a href="/prosmotrennye-tovary">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.257 13.038a1.69 1.69 0 0 0 0-2.076C19.764 9.013 16.182 5 12 5s-7.764 4.013-9.257 5.962a1.69 1.69 0 0 0 0 2.076C4.236 14.987 7.818 19 12 19s7.764-4.013 9.257-5.962"/>
+									<path class="eye" stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/></svg>
+                                <span>Недавно смотрели</span>
+                            </a>
+                        </li>
+                    </ul>
                     <a href="<?php echo htmlspecialchars($header_contacts_phone_href, ENT_QUOTES, 'UTF-8'); ?>" class="header-phone">
                         <svg aria-hidden="true"><use href="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/icons.svg#phone" /></svg>
                         <span><?php echo htmlspecialchars($header_contacts_phone, ENT_QUOTES, 'UTF-8'); ?></span>
@@ -123,7 +141,7 @@
                                 <div class="submenu__wrap">
                                     <?php if ($menu_item['title'] !== '' || $menu_item['text'] !== '') { ?>
                                     <div class="submenu__description">
-                                        <?php if ($menu_item['title'] !== '') { ?><div class="submenu__description-title"><?php echo htmlspecialchars($menu_item['title'], ENT_QUOTES, 'UTF-8'); ?></div><?php } ?>
+                                        <?php if ($menu_item['title'] !== '') { ?><a href="" class="submenu__description-title"><?php echo htmlspecialchars($menu_item['title'], ENT_QUOTES, 'UTF-8'); ?></a><?php } ?>
                                         <?php if ($menu_item['text'] !== '') { ?><div class="submenu__description-text"><?php echo nl2br(htmlspecialchars($menu_item['text'], ENT_QUOTES, 'UTF-8')); ?></div><?php } ?>
                                     </div>
                                     <?php } ?>

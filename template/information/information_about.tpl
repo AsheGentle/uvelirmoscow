@@ -89,9 +89,20 @@
                     <h2>СМИ о&nbsp;нас</h2>
                     <div class="text fix-width">&laquo;Ювелиры Москвы&raquo; становятся всё более популярными среди известных телеканалов. Нас приглашают экспертами в&nbsp;различные передачи. Телеканалы сами приезжают к&nbsp;нам, так что на&nbsp;этих роликах вы&nbsp;можете увидеть не&nbsp;только основателя компании Хомича Олега, но&nbsp;и&nbsp;заглянуть в&nbsp;укромные уголки нашего ювелирного царства.</div>
 
-                    <div class="inner-video">
-						<iframe class="inner-video__frame" src="https://vkvideo.ru/video_ext.php?oid=-46483382&id=456239552&hash=1d9424f3d3c7dc98&hd=1" width="640" height="360" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen></iframe>
-                        <div class="inner-video__caption">&laquo;Наше экспертное мнение на&nbsp;телеканале Москва24&raquo;.</div>
+					<div class="inner-video">
+						<div class="inner-video__preview">
+							<img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/static/preview-about.webp" alt="">						
+							<button type="button" class="inner-video__play" aria-label="Смотреть видео">
+								<svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" fill="none" viewBox="0 0 40 40"><path fill="#fff" d="M13.332 8.333v23.333L31.665 20z"/></svg>
+							</button>
+						</div>
+						<iframe class="inner-video__frame"
+								data-src="https://vkvideo.ru/video_ext.php?oid=-46483382&id=456239552&hash=1d9424f3d3c7dc98&hd=1" 
+								src="" 
+								allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" 
+								frameborder="0" 
+								allowfullscreen>
+						</iframe>
                     </div>
                 </div>
 
@@ -163,42 +174,42 @@
                     <div class="text">Мы&nbsp;собрали в&nbsp;одном месте всё, что поможет вам узнать нас ближе: примеры выполненных работ, отзывы клиентов, публикации в&nbsp;СМИ и&nbsp;полезные статьи. А&nbsp;для партнёров и&nbsp;оптовых клиентов&nbsp;&mdash; отдельные условия сотрудничества.</div>
                     <div class="inner-links swiper">
                         <div class="swiper-wrapper">
-                            <a href="" class="inner-link swiper-slide">
+                            <a href="/o-studii/nashi-raboty" class="inner-link swiper-slide">
                                 <img class="inner-link__icon" src="<?php echo $asset; ?>images/icons/icon-ring.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="h3">Наши работы</div>
                                 <p>Реальные украшения, созданные в&nbsp;нашей студии по&nbsp;индивидуальным эскизам. Оцените уровень исполнения.</p>
                             </a>
-                            <a href="" class="inner-link swiper-slide">
+                            <a href="/o-studii/otzyvy" class="inner-link swiper-slide">
                                 <img class="inner-link__icon" src="<?php echo $asset; ?>images/icons/icon-message-star.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="h3">Отзывы</div>
                                 <p>Истории наших клиентов о&nbsp;том, как мы&nbsp;помогли воплотить их&nbsp;идеи в&nbsp;жизнь.</p>
                             </a>
-                            <a href="" class="inner-link swiper-slide">
+                            <a href="/o-studii/obzory" class="inner-link swiper-slide">
                                 <img class="inner-link__icon" src="<?php echo $asset; ?>images/icons/icon-camera-video.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="h3">Обзоры</div>
                                 <p>Видео и&nbsp;публикации, где мы&nbsp;делимся процессом создания украшений и&nbsp;раскрываем секреты мастерства.</p>
                             </a>
-                            <a href="" class="inner-link swiper-slide">
+                            <a href="/o-studii/stati" class="inner-link swiper-slide">
                                 <img class="inner-link__icon" src="<?php echo $asset; ?>images/icons/icon-newspaper.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="h3">Статьи</div>
                                 <p>Полезные материалы о&nbsp;выборе металла, камней, уходе за&nbsp;украшениями и&nbsp;не&nbsp;только.</p>
                             </a>
-                            <a href="" class="inner-link swiper-slide">
+                            <a href="/o-studii/sotrudnichestvo" class="inner-link swiper-slide">
                                 <img class="inner-link__icon" src="<?php echo $asset; ?>images/icons/icon-handshake.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="h3">Сотрудничество</div>
                                 <p>Предложения для дизайнеров, мастеров и&nbsp;партнёров&nbsp;&mdash; как мы&nbsp;можем работать вместе.</p>
                             </a>
-                            <a href="" class="inner-link swiper-slide">
+                            <a href="/o-studii/optovikam-i-b2b" class="inner-link swiper-slide">
                                 <img class="inner-link__icon" src="<?php echo $asset; ?>images/icons/icon-briefcase.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="h3">Оптовикам и&nbsp;B2B сегменту</div>
                                 <p>Специальные условия для бизнеса: серийное изготовление, работа под маркой заказчика, юридические лица.</p>
                             </a>
-                            <a href="" class="inner-link swiper-slide">
+                            <a href="/o-studii/rekvizity" class="inner-link swiper-slide">
                                 <img class="inner-link__icon" src="<?php echo $asset; ?>images/icons/icon-folder.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="h3">Реквизиты</div>
                                 <p>Юридическая информация о&nbsp;компании&nbsp;&mdash; ИП, ИНН, ОГРН, банковские реквизиты для договоров и&nbsp;оплат.</p>
                             </a>
-                            <a href="" class="inner-link swiper-slide">
+                            <a href="/o-studii/kontakty" class="inner-link swiper-slide">
                                 <img class="inner-link__icon" src="<?php echo $asset; ?>images/icons/icon-map.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="h3">Контакты</div>
                                 <p>Как нас найти в&nbsp;Москве, режим работы, телефон, мессенджеры и&nbsp;форма обратной связи.</p>

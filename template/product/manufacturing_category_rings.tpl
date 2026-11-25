@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление кольца, чем купить готовое?</h2>
-                <div class="why__title">Готовые кольца из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто они не&nbsp;подходят по&nbsp;размеру, имеют усредненный дизайн или стоят неоправданно дорого из-за бренда и&nbsp;массового производства. Индивидуальное изготовление решает все эти проблемы: вы&nbsp;получаете кольцо, идеально сидящее на&nbsp;пальце, выполненное по&nbsp;вашему уникальному эскизу, с&nbsp;тем металлом и&nbsp;камнями, которые выбрали именно&nbsp;вы.</div>
+                <h2>Почему стоит заказать изготовление кольца, а&nbsp;не&nbsp;покупать готовое?</h2>
+                <div class="why__title">Кольцо, созданное под вашу руку: точная посадка, надёжная закрепка и&nbsp;дизайн, которого нет ни&nbsp;у&nbsp;кого</div>
+                <div class="why__text">Готовое кольцо из&nbsp;магазина&nbsp;&mdash; это компромисс: размер &laquo;плюс-минус&raquo;, дизайн усреднённый, а&nbsp;цена включает наценку за&nbsp;бренд. При индивидуальном заказе вы&nbsp;получаете кольцо, которое сидит идеально на&nbsp;вашем пальце&nbsp;&mdash; с&nbsp;учётом полноты, ширины фаланги и&nbsp;даже косточки. Вы&nbsp;сами выбираете металл, камень и&nbsp;дизайн. Вы&nbsp;можете вставить семейный камень или переплавить старое золото. В&nbsp;итоге&nbsp;&mdash; уникальное кольцо под вас, а&nbsp;не&nbsp;под среднестатистического покупателя.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление колец из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид кольца, но&nbsp;и&nbsp;его долговечность, износ и&nbsp;совместимость с&nbsp;камнями. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами&nbsp;&mdash; от&nbsp;классического красного золота до&nbsp;премиальной платины. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам расскажем.</div>
+                <div class="text">Для повседневного кольца на&nbsp;пальце критически важна износостойкость. Чтобы украшение меньше царапалось, лучше всего подходит красное золото 585&nbsp;&mdash; это самый твёрдый сплав. Для владельцев бриллиантов оптимальным выбором станет белое золото с&nbsp;родированием. Тем&nbsp;же, кто планирует носить кольцо десятилетиями и&nbsp;не&nbsp;хочет его часто полировать, стоит обратить внимание на&nbsp;платину.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки колец из&nbsp;разных материалов</h3>
-                        <p>Для обручального кольца, которое носится каждый день, лучше подойдет износостойкое красное золото или платина. Для изящного кольца с&nbsp;крупным камнем&nbsp;&mdash; легкое белое золото, которое эффектно подчеркнёт блеск бриллианта. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит кольцу максимальный срок службы.</p>
+                        <p>Красное золото 585 обладает насыщенным тёплым оттенком и&nbsp;максимальной твёрдостью. Серебристый блеск белого золота с&nbsp;родированием идеально оттеняет сияние бриллиантов. Платина дарит благородный холодный цвет, который не&nbsp;тускнеет со&nbsp;временем.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -178,8 +178,8 @@
             </section>
 
             <section class="own-materials-section">
-                <h2>Изготовим кольцо из&nbsp;вашего материала</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современное кольцо, которое вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <h2>Изготовим кольцо из&nbsp;вашего металла</h2>
+                <div class="text">Так вы&nbsp;получаете современное стильное кольцо, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;него вплавлена. Мы&nbsp;особенно рекомендуем этот вариант для обручальных и&nbsp;помолвочных колец&nbsp;&mdash; металл родителей или бабушек делает кольцо семейной реликвией.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -221,7 +221,7 @@
 
             <section class="constructions-section">
                 <h2>Выберите конструкцию кольца под свой стиль</h2>
-                <div class="text">От&nbsp;солитера с&nbsp;одним крупным камнем до&nbsp;кольца-трансформера с&nbsp;подвижными элементами. Показываем 5&nbsp;основных типов, чтобы вы&nbsp;точно знали, что ищете.</div>
+                <div class="text">От&nbsp;солитера с&nbsp;одним крупным камнем до&nbsp;кольца-трансформера с&nbsp;подвижными элементами. Показываем 4&nbsp;основных типа, чтобы вы&nbsp;точно знали, что ищете.</div>
                 <div class="constructions swiper">
                     <div class="swiper-wrapper">
                         <div class="construction swiper-slide">
@@ -337,7 +337,10 @@
 
             <section class="surfaces-section">
                 <h2>При изготовлении делаем обработку поверхности для вашего кольца</h2>
-                <div class="text">Финишная обработка определяет, как кольцо будет выглядеть и&nbsp;ощущаться на&nbsp;пальце. От&nbsp;зеркального блеска до&nbsp;бархатистой матовости&nbsp;&mdash; выберите тот вариант, который подчеркнет ваш стиль.</div>
+                <div class="text">
+					<p>Финишная обработка определяет, как кольцо будет выглядеть и&nbsp;ощущаться на&nbsp;пальце. От&nbsp;зеркального блеска до&nbsp;бархатистой матовости&nbsp;&mdash; выберите тот вариант, который подчеркнет ваш стиль.</p>
+					<p>Полированная&nbsp;&mdash; для обручальных и&nbsp;помолвочных. Матовая&nbsp;&mdash; для мужских и&nbsp;дизайнерских. Рифленая&nbsp;&mdash; скрывает царапины. Плетеная&nbsp;&mdash; для винтажных. Алмазная огранка&nbsp;&mdash; для статусных. Родированная&nbsp;&mdash; для белого золота. Чернение&nbsp;&mdash; для печаток. Эмаль&nbsp;&mdash; для молодежных. Комбинированная&nbsp;&mdash; для премиальных.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -454,7 +457,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление колец с&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придает кольцу цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">Для кольца, которое носится ежедневно, ключевое значение имеет твёрдость камня. Для помолвочных и&nbsp;обручальных моделей оптимальны бриллианты, сапфиры и&nbsp;рубины&nbsp;&mdash; они устойчивы к&nbsp;царапинам и&nbsp;сохраняют вид на&nbsp;годы. Для повседневных кольец можно выбрать цитрин, аметист или гранат, а&nbsp;для мужских моделей&nbsp;&mdash; оникс, тигровый глаз или гематит, которые придают образу сдержанную выразительность.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -722,6 +725,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -737,7 +744,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/kolca" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -762,7 +769,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-kolca" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

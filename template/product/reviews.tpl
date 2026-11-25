@@ -82,7 +82,6 @@
                                 <img class="reviews-text__photo" src="<?php echo $asset; ?>images/icons/icon-user-photo.svg" alt="" width="48" height="48" loading="lazy">
                                 <div class="reviews-text__info">
                                     <div class="reviews-text__name"><?php echo htmlspecialchars($review['author'], ENT_QUOTES, 'UTF-8'); ?></div>
-                                    <div class="reviews-text__date"><?php echo $review['date_added']; ?></div>
                                 </div>
                             </div>
                             <div class="stars"><div class="stars-fill" style="width: <?php echo $review['rating'] * 20; ?>%"></div></div>
@@ -160,16 +159,6 @@
         </div>
     </section>
 
-    <section class="faq-section">
-        <h2>Часто задаваемые вопросы</h2>
-        <div class="faq-list">
-            <div class="faq-item"><div class="faq-item__question"><h3>Как я&nbsp;могу оставить отзыв о&nbsp;работе студии?</h3></div><div class="faq-item__answer">Вы&nbsp;можете оставить отзыв через форму на&nbsp;этой странице или написать нам в&nbsp;мессенджеры/по электронной почте.</div></div>
-            <div class="faq-item"><div class="faq-item__question"><h3>Публикуете&nbsp;ли вы&nbsp;все отзывы?</h3></div><div class="faq-item__answer"></div></div>
-            <div class="faq-item"><div class="faq-item__question"><h3>Можно&nbsp;ли оставить отзыв анонимно?</h3></div><div class="faq-item__answer"></div></div>
-            <div class="faq-item"><div class="faq-item__question"><h3>Как быстро появляется мой отзыв на&nbsp;сайте?</h3></div><div class="faq-item__answer"></div></div>
-            <div class="faq-item"><div class="faq-item__question"><h3>Могу&nbsp;ли я&nbsp;приложить фото к&nbsp;отзыву?</h3></div><div class="faq-item__answer"></div></div>
-            <div class="faq-item"><div class="faq-item__question"><h3>Что делать, если я&nbsp;хочу оставить отзыв, но&nbsp;не&nbsp;нашёл свою услугу в&nbsp;списке?</h3></div><div class="faq-item__answer"></div></div>
-        </div>
-    </section>
+    <?php echo $reviews_faq_html; ?>
 </main>
 <?php echo $footer; ?>

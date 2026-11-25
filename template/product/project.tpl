@@ -66,14 +66,14 @@
             </div>
             <div class="catalog-showcase">
                 <div class="catalog-showcase__description">
-                    <div class="catalog-showcase__title">Каталог</div>
-                    <div class="catalog-showcase__text">Посмотрите украшения в каталоге</div>
+                    <div class="catalog-showcase__title">Больше изделий с&nbsp;ценами в&nbsp;каталоге</div>
+                    <div class="catalog-showcase__text">Смотреть все модели в&nbsp;каталоге</div>
                     <a href="<?php echo $catalog_href; ?>" class="btn btn--more btn--fill">
                         <svg role="img" aria-label="Подробнее"><use href="<?php echo $asset; ?>images/icons/icons.svg#arrow-long"></use></svg>
                     </a>
                 </div>
                 <picture class="catalog-showcase__image">
-                    <img src="<?php echo $asset; ?>images/content/catalog-showcase-2.webp" alt="" width="125" height="125">
+                    <img src="<?php echo $asset; ?>images/content/catalog-showcase-5.webp" alt="" width="125" height="125">
                 </picture>
             </div>
         </div>

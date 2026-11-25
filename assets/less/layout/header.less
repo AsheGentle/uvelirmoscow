@@ -2,6 +2,7 @@
     .display-flex();
     .align-items-center();
     .justify-content-between();
+    gap: 16px;
     background-color: #222222;
     padding-left: var(--padding-horizontal);
     padding-right: var(--padding-horizontal);
@@ -11,6 +12,7 @@
 
 .top-menu {
     .display-flex();
+    .flex(1,1,auto);
     gap: 48px;
     font-size: 14px;
     line-height: 16px;
@@ -72,6 +74,50 @@
     &:hover {
         color: @dark-beige;
     }
+}
+
+.top-menu__only-icon {
+    margin-left: auto;
+
+    .top-menu__link {
+        padding: 4px 0;
+    }
+
+    svg {
+        .flex(0,0,auto);
+        display: block;
+        fill: none;
+        width: 24px;
+        height: 24px;
+    }
+
+    @media all and (min-width: @bp-837) {
+        span {
+            display: none;
+        }
+        
+        &.active {
+            svg {
+                fill: @dark-beige;
+
+                .eye {
+                    stroke: #222222;
+                    fill: #222222;
+                }
+            }
+        }
+    }
+}
+
+@media all and (min-width: @bp-837) {
+    .top-menu__only-icon + .top-menu__only-icon {
+        margin-left: -32px;
+    }
+}
+
+@media all and (max-width: @bp-1350) and (min-width: @bp-837) {
+    .top-menu__only-icon + .top-menu__only-icon {margin-left: -4px;}
+    .top-menu__only-icon svg {width: 16px; height: 16px;}
 }
 
 .top-submenu {
@@ -332,7 +378,12 @@
 
     .active {
         svg {
-            fill: @dark-beige
+            fill: @dark-beige;
+
+            .eye {
+                stroke: #fff;
+                fill: #fff;
+            }
         }
     }
 }
@@ -450,6 +501,7 @@
     .top-menu {display: block;}
     .top-menu__link {.display-flex(); .align-items-center(); gap: 8px; color: @black; font-size: 14px; font-weight: 400; line-height: 24px; padding: 8px 0;}
     .top-menu__link > img {display: block;}
+    .top-menu__only-icon .top-menu__link {padding: 8px 0;}
     .has-submenu .top-menu__link::after {background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='20' height='20' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%23694f3f' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.25' d='M16.25 7.5 10 13.75 3.75 7.5'/%3E%3C/svg%3E");
            width: 16px; height: 16px; .transform(rotate(-90deg));}
     .header-contacts {text-align: center; width: 100%;}

@@ -59,9 +59,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать подвеску или кулон, чем купить готовые?</h2>
-                <div class="why__title">Готовые подвески из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто подвески не&nbsp;подходят по&nbsp;размеру, имеют усреднённый дизайн или не&nbsp;сочетаются с&nbsp;вашей цепочкой. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете подвеску, идеально дополняющую вашу цепочку, с&nbsp;уникальным дизайном и&nbsp;камнями, которые выбрали именно&nbsp;вы, без компромиссов по&nbsp;качеству.</div>
+                <h2>Почему стоит заказать изготовление подвески, а&nbsp;не&nbsp;покупать готовую?</h2>
+                <div class="why__title">Подвеска с&nbsp;идеальным балансом: ровно лежит на&nbsp;цепочке, не&nbsp;переворачивается и&nbsp;несёт личный смысл</div>
+                <div class="why__text">Готовая подвеска часто не&nbsp;подходит по&nbsp;весу или размеру, а&nbsp;понравившаяся модель бывает только в&nbsp;одном цвете металла. На&nbsp;заказ мы&nbsp;изготовим подвеску в&nbsp;любом цвете золота или в&nbsp;платине. При покупке камня отдельно и&nbsp;заказе оправы подвеска обходится намного выгоднее покупной.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -94,7 +94,7 @@
             </section>
             <section class="materials-section">
                 <h2>Изготовление подвесок и&nbsp;кулонов из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность вашей подвески и&nbsp;кулона. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">Чтобы подвеска не&nbsp;растягивала цепочку, необходимо учитывать вес металла. Универсальным решением для любых дизайнов является красное золото 585. Для кулонов с&nbsp;бриллиантами лучше выбрать белое золото&nbsp;&mdash; оно обеспечит нужную прочность и&nbsp;эстетику. Если вы&nbsp;предпочитаете лёгкие повседневные модели, подойдёт серебро.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -167,7 +167,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки подвесок и&nbsp;кулонов из&nbsp;разных материалов</h3>
-                        <p>Для подвески, которую вы&nbsp;носите ежедневно, лучше выбрать износостойкое красное золото или платину&nbsp;&mdash; они сохранят безупречный вид на&nbsp;долгие годы. Для элегантного кулона с&nbsp;крупной вставкой или изящного дизайна, который надевается по&nbsp;особым случаям, идеально подойдет белое или розовое золото, которое подчеркнет блеск камней и&nbsp;добавит образу нежности. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит украшению максимальный срок службы.</p>
+                        <p>Красное золото 585 обладает универсальным тёплым оттенком, который подходит к&nbsp;любому образу. Белое золото визуально облегчает кулон и&nbsp;подчеркивает чистоту бриллиантов. Серебро&nbsp;&mdash; это доступный и&nbsp;лёгкий оттенок для повседневных моделей.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -177,7 +177,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим подвеску или кулон из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современную подвеску или кулон, которую вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современную стильную подвеску, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;неё вплавлена. Часто из&nbsp;старого металла делают именные кулоны&nbsp;&mdash; с&nbsp;гравировкой для детей или внуков.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -745,7 +745,10 @@
 
             <section class="surfaces-section">
                 <h2>При изготовлении делаем финишную обработку для вашего кулона</h2>
-                <div class="text">Финишная обработка определяет, как кулон будет выглядеть и&nbsp;играть на&nbsp;свету. Выберите вариант под ваш стиль.</div>
+                <div class="text">
+					<p>Финишная обработка определяет, как кулон будет выглядеть и&nbsp;играть на&nbsp;свету. Выберите вариант под ваш стиль.</p>
+					<p>Полированная&nbsp;&mdash; для классических кулонов и&nbsp;моделей с&nbsp;камнями, подчёркивает игру света. Матовая&nbsp;&mdash; для повседневных и&nbsp;мужских подвесок, устойчива к&nbsp;царапинам. Рифленая&nbsp;&mdash; для текстурных и&nbsp;тактильных моделей. Плетеная&nbsp;&mdash; для ажурных и&nbsp;филигранных кулонов. Алмазная огранка&nbsp;&mdash; для акцентных подвесок с&nbsp;бриллиантами. Родированная&nbsp;&mdash; для серебряных изделий и&nbsp;белого золота. Чернение&nbsp;&mdash; для винтажных, славянских и&nbsp;религиозных символов. Эмаль&nbsp;&mdash; для цветных акцентов и&nbsp;глазурованных вставок. Комбинированная&nbsp;&mdash; для сложных многослойных дизайнов.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -867,7 +870,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление подвесок и&nbsp;кулонов с&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт подвеске цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">В&nbsp;подвеске камень несёт не&nbsp;только эстетическую, но&nbsp;и&nbsp;смысловую нагрузку. Для кулонов-сердец традиционно выбирают рубин или розовый кварц, для крестов&nbsp;&mdash; бриллиант или сапфир. Если вы&nbsp;заказываете подвеску со&nbsp;знаком зодиака, мы&nbsp;подберём камень, соответствующий вашему знаку, а&nbsp;для медальонов классическим решением остаются жемчуг или лунный камень.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -940,7 +943,7 @@
                         <div class="swiper-button-next"></div>
                     </div>
                 </div>
-                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивое, но&nbsp;и&nbsp;юридически подтверждённое украшение. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашей подвеске по-новому.</div>
+                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивую, но&nbsp;и&nbsp;юридически подтверждённую подвеску. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашей подвеске по-новому.</div>
                 <div class="buttons">
                     <button type="button" class="btn btn--big" data-modal="#modal-1" data-modal-title="Получить консультацию">Получить консультацию</button>
                 </div>
@@ -1122,6 +1125,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -1137,7 +1144,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/podveski-i-kulony" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -1162,7 +1169,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-podveski-i-kulony" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

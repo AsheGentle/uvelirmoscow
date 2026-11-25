@@ -70,7 +70,8 @@ foreach ($attribute_groups as $attribute_group) {
                         <div class="swiper-wrapper">
                             <?php if ($thumb) { ?>
                             <div class="product-main__item swiper-slide">
-                                <a href="<?php echo $popup; ?>" data-fancybox="product"><img src="<?php echo $thumb; ?>" alt="<?php echo htmlspecialchars($product_name, ENT_QUOTES, 'UTF-8'); ?>" width="600" height="600" itemprop="image"></a>
+                                <a href="<?php echo $popup; ?>" data-fancybox="product"><img src="<?php echo $thumb; ?>" alt="<?php echo htmlspecialchars($product_name, ENT_QUOTES, 'UTF-8'); ?>" width="600" height="600"></a>
+								<meta itemprop="image" content="<?php echo $popup; ?>">
                             </div>
                             <?php } ?>
                             <?php foreach ($images as $image) { ?>
@@ -86,37 +87,42 @@ foreach ($attribute_groups as $attribute_group) {
             <?php } ?>
 
             <div class="product__content">
-                <div class="product-block product-order" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <div class="product-block product-order">
                     <div class="product-order__top">
                         <button type="button" class="product-order__favorite" data-wishlist-product-id="<?php echo (int)$prod_id; ?>" onclick="wishlist.add('<?php echo (int)$prod_id; ?>');">
                             <span>В&nbsp;избранное</span>
                             <svg aria-hidden="true"><use href="<?php echo $asset; ?>images/icons/icons.svg#favorite"></use></svg>
                         </button>
-                        <div class="product-order__manufacturer">
+                        <div class="product-order__manufacturer" itemprop="brand" itemscope itemtype="https://schema.org/Brand">
                             <div class="product-order__manufacturer-title">Производитель:</div>
-                            <div class="product-order__manufacturer-value"><?php echo $manufacturer ? $manufacturer : 'UvelirMoscow'; ?></div>
+                            <div class="product-order__manufacturer-value" itemprop="name"><?php echo $manufacturer ? $manufacturer : 'UvelirMoscow'; ?></div>
                         </div>
                     </div>
-                    <div class="product-order__meta"><span class="product-order__meta-title">Модель (Артикул):</span> <span class="product-order__meta-value"><?php echo $model; ?></span></div>
-                    <?php if ($price) { ?>
-                    <div class="product-order__price">
-                        <span><?php echo $special ? $special : $price; ?></span>
-                        <div class="tooltip"><div class="tooltip__icon"><svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip"></use></svg><svg class="tooltip__svg-hover" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip-fill"></use></svg></div><div class="tooltip__text">Цена данного изделия с&nbsp;работой и&nbsp;материалами, описанными в&nbsp;карточке.</div></div>
-                    </div>
-                    <div class="product-order__prices">
-                        <?php if ($price_works) { ?><div class="product-order__prices-item"><span>Работа: <?php echo $price_works; ?></span><div class="tooltip"><div class="tooltip__icon"><svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip"></use></svg><svg class="tooltip__svg-hover" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip-fill"></use></svg></div><div class="tooltip__text">Стоимость работы из&nbsp;материалов заказчика.</div></div></div><?php } ?>
-                        <?php if ($price_materials) { ?><div class="product-order__prices-item"><span>Материалы: <?php echo $price_materials; ?></span><div class="tooltip"><div class="tooltip__icon"><svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip"></use></svg><svg class="tooltip__svg-hover" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip-fill"></use></svg></div><div class="tooltip__text">Стоимость драгоценных камней и&nbsp;металлов, использованных для изготовления.</div></div></div><?php } ?>
-                        <div class="product-order__prices-item"><span>Цена зависит от&nbsp;курса</span><div class="tooltip"><div class="tooltip__icon"><svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#price"></use></svg><svg class="tooltip__svg-hover" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#price-fill"></use></svg></div><div class="tooltip__text">Актуальная стоимость может отличаться из-за изменения стоимости металлов и&nbsp;курсов валют.</div></div></div>
-                    </div>
-                    <?php } ?>
-                    <div class="product-order__term">Срок изготовления 18&nbsp;&mdash; 25&nbsp;дней</div>
-                    <div class="product-order__note">
-                        <p>Данная модель изделия изготавливается индивидуально с&nbsp;учетом пожеланий заказчика. На&nbsp;данной странице представлена стоимость и&nbsp;характеристики модели, изображенной на&nbsp;фото.</p>
-                        <p>Цены на&nbsp;сайте указаны для предварительного ознакомления и&nbsp;не&nbsp;являются публичной офертой (ст.&nbsp;437&nbsp;ГК РФ). Окончательная стоимость рассчитывается индивидуально, с&nbsp;учётом текущих рыночных цен на&nbsp;металлы и&nbsp;курсов валют. Для получения точного расчёта обратитесь к&nbsp;нашему менеджеру</p>
-                    </div>
-                    <button type="button" class="btn btn--medium" data-modal="#modal-3" data-modal-title="Рассчитать стоимость">Рассчитать стоимость</button>
-                    <meta itemprop="priceCurrency" content="RUB">
-                    <link itemprop="availability" href="https://schema.org/<?php echo $stock == 'На складе' ? 'InStock' : 'PreOrder'; ?>">
+					<div itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+						<div class="product-order__meta">
+							<span class="product-order__meta-title">Модель (Артикул):</span> <span class="product-order__meta-value" itemprop="sku"><?php echo $model; ?></span>
+						</div>
+						<?php if ($price) { ?>
+						<div class="product-order__price">
+							<span itemprop="price" content="<?php echo $special_raw ? $special_raw : $price_raw; ?>"><?php echo $special ? $special : $price; ?></span>
+							<div class="tooltip"><div class="tooltip__icon"><svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip"></use></svg><svg class="tooltip__svg-hover" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip-fill"></use></svg></div><div class="tooltip__text">Цена данного изделия с&nbsp;работой и&nbsp;материалами, описанными в&nbsp;карточке.</div></div>
+						</div>
+						<div class="product-order__prices">
+							<?php if ($price_works) { ?><div class="product-order__prices-item"><span>Работа: <?php echo $price_works; ?></span><div class="tooltip"><div class="tooltip__icon"><svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip"></use></svg><svg class="tooltip__svg-hover" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip-fill"></use></svg></div><div class="tooltip__text">Стоимость работы из&nbsp;материалов заказчика.</div></div></div><?php } ?>
+							<?php if ($price_materials) { ?><div class="product-order__prices-item"><span>Материалы: <?php echo $price_materials; ?></span><div class="tooltip"><div class="tooltip__icon"><svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip"></use></svg><svg class="tooltip__svg-hover" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#tooltip-fill"></use></svg></div><div class="tooltip__text">Стоимость драгоценных камней и&nbsp;металлов, использованных для изготовления.</div></div></div><?php } ?>
+							<div class="product-order__prices-item"><span>Цена зависит от&nbsp;курса</span><div class="tooltip"><div class="tooltip__icon"><svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#price"></use></svg><svg class="tooltip__svg-hover" role="img" aria-label="Подсказка"><use href="<?php echo $asset; ?>images/icons/icons.svg#price-fill"></use></svg></div><div class="tooltip__text">Актуальная стоимость может отличаться из-за изменения стоимости металлов и&nbsp;курсов валют.</div></div></div>
+						</div>
+						<?php } ?>
+						<div class="product-order__term">Срок изготовления 18&nbsp;&mdash; 25&nbsp;дней</div>
+						<div class="product-order__note">
+							<p>Данная модель изделия изготавливается индивидуально с&nbsp;учетом пожеланий заказчика. На&nbsp;данной странице представлена стоимость и&nbsp;характеристики модели, изображенной на&nbsp;фото.</p>
+							<p>Цены на&nbsp;сайте указаны для предварительного ознакомления и&nbsp;не&nbsp;являются публичной офертой (ст.&nbsp;437&nbsp;ГК РФ). Окончательная стоимость рассчитывается индивидуально, с&nbsp;учётом текущих рыночных цен на&nbsp;металлы и&nbsp;курсов валют. Для получения точного расчёта обратитесь к&nbsp;нашему менеджеру</p>
+						</div>
+						<button type="button" class="btn btn--medium" data-modal="#modal-3" data-modal-title="Рассчитать стоимость">Рассчитать стоимость</button>
+						<meta itemprop="priceCurrency" content="RUB">
+						<link itemprop="availability" href="https://schema.org/MadeToOrder">
+						<link itemprop="itemCondition" href="https://schema.org/NewCondition">
+					</div>
                 </div>
 
                 <?php if ($options) { ?>
@@ -164,10 +170,21 @@ foreach ($attribute_groups as $attribute_group) {
                             <?php if ($spec_attributes) { ?><button type="button" class="product-info__tab js-tabs__btn active" data-tab="specs">Характеристики</button><?php } ?>
                             <?php if ($insert_attributes) { ?><button type="button" class="product-info__tab js-tabs__btn<?php echo !$spec_attributes ? ' active' : ''; ?>" data-tab="inserts">Вставки</button><?php } ?>
                         </div>
-                        <?php if ($spec_attributes) { ?><div class="product-info__content js-tabs__pane active" data-tab="specs"><div class="product-specs"><?php foreach ($spec_attributes as $attribute) { ?><div class="product-specs__item"><div class="product-specs__name"><?php echo $attribute['name']; ?></div><div class="product-specs__value"><?php echo $attribute['text']; ?></div></div><?php } ?></div></div><?php } ?>
+                        <?php if ($spec_attributes) { ?>
+							<div class="product-info__content js-tabs__pane active" data-tab="specs">
+								<div class="product-specs">
+									<?php foreach ($spec_attributes as $attribute) { ?>
+										<div class="product-specs__item">
+											<div class="product-specs__name"><?php echo $attribute['name']; ?></div>
+											<div class="product-specs__value"><?php echo $attribute['text']; ?></div>
+										</div>
+									<?php } ?>
+								</div>
+							</div>
+						<?php } ?>
                         <?php if ($insert_attributes) { ?><div class="product-info__content js-tabs__pane<?php echo !$spec_attributes ? ' active' : ''; ?>" data-tab="inserts"><div class="product-specs"><?php foreach ($insert_attributes as $attribute) { ?><div class="product-specs__item"><div class="product-specs__name"><?php echo $attribute['name']; ?></div><div class="product-specs__value"><?php echo $attribute['text']; ?></div></div><?php } ?></div></div><?php } ?>
                         <?php } ?>
-                        <?php if ($description) { ?><div class="product-info__description" itemprop="description"><div class="product-block__subtitle">Описание</div><div class="product-block__text"><?php echo $description; ?></div></div><?php } ?>
+                        <?php if ($description) { ?><div class="product-info__description"><div class="product-block__subtitle">Описание</div><div class="product-block__text" itemprop="description"><?php echo $description; ?></div></div><?php } ?>
                         <button type="button" class="btn btn--medium" data-modal="#modal-1" data-modal-title="Заказать изделие">Заказать изделие</button>
                     </div>
                 </div>
@@ -220,11 +237,21 @@ foreach ($attribute_groups as $attribute_group) {
                 <div class="product-banner"><span>&laquo;У&nbsp;вас есть свой камень?&raquo;</span><button type="button" class="btn" data-modal="#modal-3" data-modal-title="Обсудить детали">Обсудить детали</button></div>
 
                 <div class="product-block product-metal">
-                    <div class="product-block__title"><span>Металл</span><svg class="product-block__arrow" aria-hidden="true"><use href="<?php echo $asset; ?>images/icons/icons.svg#chevron"></use></svg></div>
-                    <div class="product-block__content"><div class="product-block__text">Выберите металл для изготовления из&nbsp;доступных</div><div class="product-metals">
-                        <?php $metals = array('Желтое золото 585 и 750', 'Белое золото 585 и 750', 'Красное золото 585 и 750', 'Платина 950 пробы', 'Серебро 925 пробы'); ?>
-                        <?php foreach ($metals as $metal_index => $metal) { ?><div class="product-metals__item"><img src="<?php echo $asset; ?>images/content/material-<?php echo $metal_index + 1; ?>.webp" alt="" width="60" height="60"><span><?php echo $metal; ?></span></div><?php } ?>
-                    </div></div>
+                    <div class="product-block__title">
+						<span>Металл</span><svg class="product-block__arrow" aria-hidden="true"><use href="<?php echo $asset; ?>images/icons/icons.svg#chevron"></use></svg>
+					</div>
+                    <div class="product-block__content">
+						<div class="product-block__text">Выберите металл для изготовления из&nbsp;доступных</div>
+						<div class="product-metals">
+							<?php $metals = array('Желтое золото 585 и 750', 'Белое золото 585 и 750', 'Красное золото 585 и 750', 'Платина 950 пробы', 'Серебро 925 пробы'); ?>
+							<?php foreach ($metals as $metal_index => $metal) { ?>
+								<div class="product-metals__item">
+									<img src="<?php echo $asset; ?>images/content/material-<?php echo $metal_index + 1; ?>.webp" alt="" width="60" height="60">
+									<span><?php echo $metal; ?></span>
+								</div>
+							<?php } ?>
+						</div>
+					</div>
                 </div>
 
                 <div class="product-banner"><span>Изготовим изделие из&nbsp;вашего металла</span><button type="button" class="btn" data-modal="#modal-3" data-modal-title="Обсудить детали">Обсудить детали</button></div>
@@ -243,6 +270,14 @@ foreach ($attribute_groups as $attribute_group) {
                     <div class="product-block__title"><span>Гарантии и&nbsp;Сервис</span><svg class="product-block__arrow" aria-hidden="true"><use href="<?php echo $asset; ?>images/icons/icons.svg#chevron"></use></svg></div>
                     <div class="product-block__content"><div class="product-block__text">На&nbsp;украшения нашей студии действует пожизненная гарантия и&nbsp;бесплатное сервисное обслуживание.</div><div class="product-guarantees"><div class="product-guarantees__item"><img src="<?php echo $asset; ?>images/icons/icon-guarantees-1.svg" alt="" width="60" height="60"><div class="product-guarantees__title">Апробирование ювелирных изделий</div><div class="product-guarantees__text">Каждое изделие имеет клеймо пробы и&nbsp;проверяется государственной пробирной инспекцией.</div></div><div class="product-guarantees__item"><img src="<?php echo $asset; ?>images/icons/icon-guarantees-2.svg" alt="" width="60" height="60"><div class="product-guarantees__title">Сертифицированные драгоценные камни</div><div class="product-guarantees__text">Подлинность камней подтверждается сертификатами.</div></div></div></div>
                 </div>
+				
+				<div class="product-block">
+					<div class="product-block__title"><span>Возврат</span></div>
+					<div class="product-block__content">
+						<div class="product-block__text">Изделия изготавливаются индивидуально по&nbsp;вашему заказу, поэтому возврату и&nbsp;обмену не&nbsp;подлежат (ст.&nbsp;26.1 Закона РФ&nbsp;&laquo;О&nbsp;защите прав потребителей&raquo;). Если вы&nbsp;обнаружили производственный брак&nbsp;&mdash; свяжитесь с&nbsp;нами, мы&nbsp;бесплатно устраним недостатки или заменим изделие.</div>
+					</div>
+				</div>
+
             </div>
         </div>
 
@@ -264,7 +299,7 @@ foreach ($attribute_groups as $attribute_group) {
         <?php echo $content_bottom; ?>
     </section>
 
-    <section class="process-section">
+    <? /*<section class="process-section">
         <h2>Как мы&nbsp;изготавливаем ювелирные изделия</h2>
         <div class="text">От&nbsp;эскиза до&nbsp;финишной полировки&nbsp;&mdash; полный цикл производства в&nbsp;нашей студии.</div>
         <div class="process swiper"><div class="swiper-wrapper">
@@ -281,7 +316,7 @@ foreach ($attribute_groups as $attribute_group) {
             ?>
             <?php foreach ($process as $process_index => $process_item) { ?><div class="process-item swiper-slide"><div class="process-item__inner"><picture class="process-item__image"><img src="<?php echo $asset; ?>images/content/process-<?php echo $process_index + 1; ?>.webp" alt="" width="1010" height="595" loading="lazy"></picture><div class="process-item__desription"><h3><?php echo $process_item[0]; ?></h3><p><?php echo $process_item[1]; ?></p></div></div></div><?php } ?>
         </div><div class="swiper-buttons beige"><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div></div>
-    </section>
+    </section>*/ ?>
 
     <?php if ($products) { ?>
     <section class="catalog-slider-section">

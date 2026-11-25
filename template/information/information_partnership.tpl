@@ -126,10 +126,6 @@
                             <ol>
                                 <li><span>Оставьте заявку через форму на&nbsp;сайте или свяжитесь с&nbsp;менеджером по&nbsp;партнёрству.</span></li>
                                 <li><span>Обсудите условия сотрудничества, формат и&nbsp;комиссионные.</span></li>
-                                <li><span>
-                                        <span class="inner-list__title">Берёмся за&nbsp;все работы</span>
-                                        Выполняем все виды работ, и&nbsp;даже&nbsp;те, от&nbsp;которых отказываются другие компании.
-                                    </span></li>
                                 <li><span>Подпишите договор и&nbsp;начните работать&nbsp;&mdash; мы&nbsp;предоставим все необходимые материалы и&nbsp;поддержку.</span></li>
                             </ol>
                             <p>Мы&nbsp;ценим каждого партнёра и&nbsp;готовы адаптировать условия под ваши потребности.</p>
@@ -144,38 +140,18 @@
                         <h2>Заявка на&nbsp;сотрудничество</h2>
                         <div class="text">Заполните форму, и&nbsp;мы&nbsp;свяжемся с&nbsp;вами в&nbsp;ближайшее время</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
-                            </label>
-                            <label class="form__element">
-                                <input type="text" class="inputbox inputbox-phone" placeholder="+7 (___)___-__-__*" required>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Email">
-                            </label>
-                            <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Название компании">
-                            </label>
-                        </div>
-                        <div class="form__row">
-                            <label class="form__element">
-                                <select class="inputbox">
-                                    <option value="" selected disabled>Сфера деятельности</option>
-                                    <option value="1">Золото</option>
-                                    <option value="2">Серебро</option>
-                                    <option value="3">Платина</option>
-                                    <option value="4">Драгоценные камни</option>
-                                    <option value="5">Полудрагоценные камни</option>
-                                </select>
-                            </label>
-                        </div>
-                        <div class="form__row">
-                            <label class="form__element">
-                                <textarea class="inputbox" placeholder="Сообщение"></textarea>
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
@@ -183,22 +159,32 @@
                         </div>
                         <div class="form__row form__checkbox">
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>
 
             <section class="contacts-map-section">
-                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A6f7ce23971ee56e1fa1aef8eda263835efd7cd5166a010141cc41b247884f650&amp;width=100%25&amp;height=100%25&amp;lang=ru_RU&amp;scroll=false"></script>
+                <iframe 
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.123!2d37.624392!3d55.762174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z0JzQvtGB0LrQstCwLCDQmtGD0LfQvdC10YbQutC40Lkg0LzQvtGB0YIsIDfRgTd!5e0!3m2!1sru!2sru!4v1610000000000!5m2!1sru!2sru&z=17" 
+					width="100%" 
+					height="100%" 
+					style="border:0;" 
+					allowfullscreen="" 
+					loading="lazy" 
+					referrerpolicy="no-referrer-when-downgrade">
+				</iframe>
                 <div class="contacts-map">
                     <h3>Контакты менеджера по&nbsp;партнёрству</h3>
                     <div class="contacts-map__item">

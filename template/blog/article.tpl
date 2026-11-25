@@ -26,9 +26,11 @@
                 <h1><?php echo htmlspecialchars($heading_title, ENT_QUOTES, 'UTF-8'); ?></h1>
                 <div class="article-page__text"><?php echo $description; ?></div>
             </div>
-            <picture class="article-page__image">
-                <img src="<?php echo $thumb; ?>" alt="<?php echo htmlspecialchars($heading_title, ENT_QUOTES, 'UTF-8'); ?>" width="560" height="560">
-            </picture>
+            <aside class="article-page__aside">
+				<picture class="article-page__image">
+					<img src="<?php echo $thumb; ?>" alt="<?php echo htmlspecialchars($heading_title, ENT_QUOTES, 'UTF-8'); ?>" width="560" height="560">
+				</picture>
+            </aside>
         </div>
 
         <?php if (!empty($article_links)) { ?>

@@ -87,26 +87,26 @@
         <div class="catalog-showcases">
             <div class="catalog-showcase">
                 <div class="catalog-showcase__description">
-                    <div class="catalog-showcase__title">Хотите такое же?</div>
-                    <div class="catalog-showcase__text">Закажите изготовление</div>
+                    <div class="catalog-showcase__title">Вдохновились?</div>
+                    <div class="catalog-showcase__text">Закажите изготовление по&nbsp;индивидуальному дизайну</div>
                     <a href="<?php echo $manufacturing_href; ?>" class="btn btn--more btn--fill">
                         <svg role="img" aria-label="Подробнее"><use href="<?php echo $asset; ?>images/icons/icons.svg#arrow-long"></use></svg>
                     </a>
                 </div>
                 <picture class="catalog-showcase__image">
-                    <img src="<?php echo $asset; ?>images/content/catalog-showcase-1.webp" alt="" width="125" height="125" loading="lazy">
+                    <img src="<?php echo $asset; ?>images/content/catalog-showcase-4.webp" alt="" width="125" height="125" loading="lazy">
                 </picture>
             </div>
             <div class="catalog-showcase">
                 <div class="catalog-showcase__description">
-                    <div class="catalog-showcase__title">Примеры работ</div>
-                    <div class="catalog-showcase__text">Смотрите реальные фото изготовленных украшений</div>
+                    <div class="catalog-showcase__title">Не&nbsp;нашли, что искали?</div>
+                    <div class="catalog-showcase__text">Смотрите готовые модели в&nbsp;каталоге</div>
                     <a href="<?php echo $catalog_href; ?>" class="btn btn--more btn--fill">
                         <svg role="img" aria-label="Подробнее"><use href="<?php echo $asset; ?>images/icons/icons.svg#arrow-long"></use></svg>
                     </a>
                 </div>
                 <picture class="catalog-showcase__image">
-                    <img src="<?php echo $asset; ?>images/content/catalog-showcase-2.webp" alt="" width="125" height="125" loading="lazy">
+                    <img src="<?php echo $asset; ?>images/content/catalog-showcase-5.webp" alt="" width="125" height="125" loading="lazy">
                 </picture>
             </div>
         </div>

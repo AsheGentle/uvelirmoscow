@@ -1296,7 +1296,7 @@
                     </div>
 
                     <div class="swiper-buttons beige">
-                        <a href="/katalog" class="btn btn--big btn--border">Все изделия</a>
+                        <a href="/katalog/talismany-i-amulety" class="btn btn--big btn--border">Все изделия</a>
                         <div class="swiper-button-prev"></div>
                         <div class="swiper-pagination"></div>
                         <div class="swiper-button-next"></div>

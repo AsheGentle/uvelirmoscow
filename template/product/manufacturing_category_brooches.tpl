@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление броши, чем купить готовую?</h2>
-                <div class="why__title">Готовые броши из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто броши не&nbsp;подходят по&nbsp;размеру, имеют ненадёжную застёжку или слишком тяжёлые, оттягивают ткань. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете брошь с&nbsp;идеальным весом, удобной булавкой и&nbsp;дизайном, который подчеркнёт вашу индивидуальность и&nbsp;будет безопасно фиксироваться на&nbsp;любой одежде.</div>
+                <h2>Почему стоит заказать изготовление броши, а&nbsp;не&nbsp;покупать готовую?</h2>
+                <div class="why__title">Брошь с&nbsp;надёжным замком и&nbsp;выверенным балансом: держится ровно и&nbsp;не&nbsp;тянет ткань</div>
+                <div class="why__text">Многие броши известных брендов и&nbsp;сложные классические модели больше не&nbsp;производятся&nbsp;&mdash; их&nbsp;можно только заказать. Мы&nbsp;изготовим брошь в&nbsp;любом цвете золота или в&nbsp;платине, а&nbsp;при покупке камней отдельно она обойдётся дешевле аналогичной из&nbsp;бутика.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление брошей из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность вашей броши . Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">При изготовлении броши главное&nbsp;&mdash; прочность крепления, чтобы булавка выдерживала вес изделия. Для повседневных моделей отлично подходит красное золото 585. Если вы&nbsp;выбираете тяжёлую брошь с&nbsp;камнями, лучше использовать платину. Для лёгких и&nbsp;винтажных моделей оптимальным материалом является серебро.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки брошей из&nbsp;разных материалов</h3>
-                        <p>Для броши, которую вы&nbsp;носите ежедневно (на&nbsp;пальто, пиджаке или сумке), лучше выбрать износостойкое красное золото или прочное белое золото&nbsp;&mdash; они сохранят безупречный вид на&nbsp;долгие годы. Для эксклюзивного, коллекционного украшения, которое надевается по&nbsp;особым случаям, идеально подойдет благородная платина или утонченное розовое золото, которые подчеркнут изящество дизайна и&nbsp;блеск вставок. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит броши максимальный срок службы.</p>
+                        <p>Красное золото 585 придаёт повседневным брошам тёплый, благородный оттенок. Платина обеспечивает премиальный холодный блеск для массивных украшений с&nbsp;камнями. Серебро идеально подчёркивает винтажную или лёгкую стилистику изделия.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -179,7 +179,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим брошь из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современную брошь, которую вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современную стильную брошь, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;неё вплавлена. Часто из&nbsp;старого золота делают брошь-цветок или брошь-животное&nbsp;&mdash; так семейная реликвия обретает новую жизнь.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -425,7 +425,10 @@
 
             <section class="surfaces-section">
                 <h2>При изготовлении делаем разные виды обработки поверхности для броши</h2>
-                <div class="text">Финишная обработка создает настроение броши&nbsp;&mdash; от&nbsp;зеркального блеска до&nbsp;винтажного состаривания.</div>
+                <div class="text">
+					<p>Финишная обработка создает настроение броши&nbsp;&mdash; от&nbsp;зеркального блеска до&nbsp;винтажного состаривания.</p>
+					<p>Полированная&nbsp;&mdash; для золотых, классика. Матовая&nbsp;&mdash; для современных. Чернение&nbsp;&mdash; для винтажных. Эмаль&nbsp;&mdash; для цветов и&nbsp;животных. Алмазная огранка&nbsp;&mdash; для акцентных. Родированная&nbsp;&mdash; для серебряных. Патинированная&nbsp;&mdash; для винтажных реплик. Комбинированная&nbsp;&mdash; для сложных фигур.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -531,7 +534,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление брошей c&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт броши цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">В&nbsp;броши камень держит композицию и&nbsp;задаёт её&nbsp;характер. Для цветочных мотивов часто используют эмаль в&nbsp;сочетании с&nbsp;мелкими камнями&nbsp;&mdash; это придаёт лепесткам яркость и&nbsp;глубину. В&nbsp;анималистичных брошах глаза инкрустируют рубинами или сапфирами для выразительности, а&nbsp;для винтажных моделей подойдут камеи, жемчуг или марказит.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -604,7 +607,7 @@
                         <div class="swiper-button-next"></div>
                     </div>
                 </div>
-                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивое, но&nbsp;и&nbsp;юридически подтверждённое украшение. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашей броши по-новому.</div>
+                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивую, но&nbsp;и&nbsp;юридически подтверждённую брошь. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашей броши по-новому.</div>
                 <div class="buttons">
                     <button type="button" class="btn btn--big" data-modal="#modal-1" data-modal-title="Получить консультацию">Получить консультацию</button>
                 </div>
@@ -799,6 +802,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -814,7 +821,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/broshi" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -839,7 +846,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-broshi" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

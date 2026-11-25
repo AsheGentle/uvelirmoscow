@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление диадемы, чем купить готовую?</h2>
-                <div class="why__title">Готовые диадемы из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто диадемы не&nbsp;подходят по&nbsp;размеру, имеют ненадёжное крепление или выглядят не&nbsp;так эффектно, как хотелось&nbsp;бы. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете диадему, идеально сидящую на&nbsp;голове, с&nbsp;надёжной фиксацией в&nbsp;причёске и&nbsp;уникальным дизайном, который сделает ваш образ незабываемым.</div>
+                <h2>Почему стоит заказать изготовление диадемы, а&nbsp;не&nbsp;покупать готовую?</h2>
+                <div class="why__title">Диадема, созданная под вашу причёску: лёгкая конструкция, надёжная посадка и&nbsp;вариант-трансформер</div>
+                <div class="why__text">Вы&nbsp;можете заказать реплику королевской тиары или уникальный дизайн. Сложные ювелирные модели редко встречаются в&nbsp;продаже, а&nbsp;в&nbsp;бутиках и&nbsp;на&nbsp;ресейле стоят очень дорого. Мы&nbsp;изготовим диадему в&nbsp;любом цвете золота или в&nbsp;платине, а&nbsp;при покупке камней отдельно и&nbsp;заказе оправы она обойдётся значительно дешевле.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление диадем и&nbsp;тиар из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность вашей диадемы или тиары. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">Для диадемы критически важен вес, так как тяжёлая тиара будет давить на&nbsp;голову. Чтобы сделать изделие прочным, но&nbsp;тонким, используется золото 750. Для лёгких ободков отлично подойдёт серебро. Если вы&nbsp;заказываете королевскую реплику с&nbsp;бриллиантами, лучшим выбором станет платина.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки диадем и&nbsp;тиар из&nbsp;разных материалов</h3>
-                        <p>Для свадебной церемонии или другого торжественного мероприятия, где украшение будет центром внимания, лучше выбрать благородное белое золото или платину&nbsp;&mdash; они идеально подчеркнут чистоту образа и&nbsp;блеск драгоценных камней. Для тематического вечера или создания утонченного образа отлично подойдет элегантное розовое золото, которое добавит нежности, или классическое красное золото, придающее украшению теплоту и&nbsp;глубину. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет красоту вашего дизайна и&nbsp;обеспечит диадеме максимальный срок службы.</p>
+                        <p>Золото 750 позволяет создать тонкую и&nbsp;изящную диадему благородного тёплого оттенка. Серебро делает лёгкие ободки визуально воздушными. Холодный блеск платины придаёт репликам с&nbsp;бриллиантами максимальную торжественность и&nbsp;статус.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -179,7 +179,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим диадему из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современную диадему, которую вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современную стильную диадему, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;неё вплавлена. Свадебная тиара из&nbsp;семейного золота становится настоящей реликвией и&nbsp;передаётся по&nbsp;наследству.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -339,7 +339,10 @@
 
             <section class="surfaces-section">
                 <h2>Виды финишной обработки для диадемы</h2>
-                <div class="text">Для золотых и&nbsp;серебряных диадем важна приятная на&nbsp;ощупь поверхность&nbsp;&mdash; украшение контактирует с&nbsp;кожей.</div>
+                <div class="text">
+					<p>Для золотых и&nbsp;серебряных диадем важна приятная на&nbsp;ощупь поверхность&nbsp;&mdash; украшение контактирует с&nbsp;кожей.</p>
+					<p>Полированная&nbsp;&mdash; для золотых и&nbsp;серебряных. Матовая&nbsp;&mdash; для современных. Родированная&nbsp;&mdash; для серебряных. Эмаль&nbsp;&mdash; для детских и&nbsp;фэнтези. Патинированная&nbsp;&mdash; для винтажных. Комбинированная&nbsp;&mdash; для сложных конструкций.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -423,7 +426,7 @@
 
             <section class="stones-section">
                 <h2>Диадемы и&nbsp;тиары с&nbsp;бриллиантами, жемчугом и&nbsp;драгоценными камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт диадеме цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">Для диадемы или тиары камень должен не&nbsp;только украшать, но&nbsp;и&nbsp;держать форму. Для свадебных моделей чаще всего используют жемчуг и&nbsp;кристаллы Сваровски, которые выглядят благородно и&nbsp;празднично. Для королевских или статусных реплик выбирают бриллианты, сапфиры и&nbsp;изумруды. А&nbsp;для детских диадем&nbsp;&mdash; стразы, эмаль и&nbsp;яркие цветные камни, которые безопасны и&nbsp;красиво переливаются на&nbsp;свету.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -496,7 +499,7 @@
                         <div class="swiper-button-next"></div>
                     </div>
                 </div>
-                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивое, но&nbsp;и&nbsp;юридически подтверждённое украшение. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашей диадеме по-новому.</div>
+                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивую, но&nbsp;и&nbsp;юридически подтверждённую диадему. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашей диадеме по-новому.</div>
                 <div class="buttons">
                     <button type="button" class="btn btn--big" data-modal="#modal-1" data-modal-title="Получить консультацию">Получить консультацию</button>
                 </div>
@@ -701,6 +704,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -716,7 +723,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/diademy-i-tiary" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -741,7 +748,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-diademy-i-tiary" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

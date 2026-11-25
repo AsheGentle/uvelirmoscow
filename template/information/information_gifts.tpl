@@ -134,66 +134,37 @@
                         <h2>Заявка на&nbsp;покупку подарочной карты</h2>
                         <div class="text">Мы&nbsp;свяжемся с&nbsp;вами и&nbsp;поможем выбрать и&nbsp;оформить карту</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
-                            </label>
-                            <label class="form__element">
-                                <input type="text" class="inputbox inputbox-phone" placeholder="+7 (___)___-__-__*" required>
-                            </label>
-                        </div>
-                        <div class="form__row">
-                            <label class="form__element">
-                                <select class="inputbox">
-                                    <option value="" selected disabled>Желаемый номинал</option>
-                                    <option value="1">3000</option>
-                                    <option value="2">5000</option>
-                                    <option value="3">10000</option>
-                                </select>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
-                            <div class="form__label">Именная карта</div>
-                            <div class="form__radios">
-                                <label class="radiobox">
-                                    <input type="radio" name="names" value="yes" checked>
-                                    <span class="radiobox__label">Да</span>
-                                </label>
-                                <label class="radiobox">
-                                    <input type="radio" name="names" value="no">
-                                    <span class="radiobox__label">Нет</span>
-                                </label>
-                            </div>
-                        </div>
-                        <div class="form__row">
-                            <div class="form__label">Способ получения</div>
-                            <div class="form__radios">
-                                <label class="radiobox">
-                                    <input type="radio" name="delivery" value="office" checked>
-                                    <span class="radiobox__label">В&nbsp;студии</span>
-                                </label>
-                                <label class="radiobox">
-                                    <input type="radio" name="delivery" value="delivery">
-                                    <span class="radiobox__label">С&nbsp;доставкой</span>
-                                </label>
-                            </div>
+                            <label class="form__element">
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
+                            </label>
                         </div>
                         <div class="form__row">
                             <button type="submit" class="btn btn--medium">Оставить заявку</button>
                         </div>
                         <div class="form__row form__checkbox">
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>

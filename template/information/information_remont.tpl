@@ -176,7 +176,7 @@
                                     <div class="inner-service__title">&laquo;Первое касание&raquo;</div>
                                     <div class="inner-service__text">Простая пайка, увеличение/уменьшение размера, реставрация покрытия, шлифовка/полировка/мойка, простая закрепка.</div>
                                     <div class="inner-service__price">1&nbsp;500&nbsp;руб.</div>
-                                    <a href="" class="btn">Заказать услугу</a>
+                                    <button type="button" data-modal="#modal-1" data-modal-title="Заказать ремонт" class="btn">Заказать услугу</button>
                                 </div>
                             </div>
                             <div class="inner-service swiper-slide">
@@ -187,7 +187,7 @@
                                     <div class="inner-service__title">&laquo;Уверенность&raquo;</div>
                                     <div class="inner-service__text">Сложные закрепки, 2&ndash;3 пайки одного изделия, сложные гальванические работы, изготовление утраченных деталей, все работы из&nbsp;пакета &laquo;Первое касание&raquo;.</div>
                                     <div class="inner-service__price">2&nbsp;500&nbsp;руб.</div>
-                                    <a href="" class="btn">Заказать услугу</a>
+                                    <button type="button" data-modal="#modal-1" data-modal-title="Заказать ремонт" class="btn">Заказать услугу</button>
                                 </div>
                             </div>
                             <div class="inner-service swiper-slide">
@@ -198,7 +198,7 @@
                                     <div class="inner-service__title">&laquo;Если не&nbsp;мы, то&nbsp;кто?&raquo;</div>
                                     <div class="inner-service__text">Реставрация антиквариата и&nbsp;винтажа, ремонт сложной бижутерии, восстановление крапанов, сложная закрепка.</div>
                                     <div class="inner-service__price">4&nbsp;500&nbsp;руб.</div>
-                                    <a href="" class="btn">Заказать услугу</a>
+                                    <button type="button" data-modal="#modal-1" data-modal-title="Заказать ремонт" class="btn">Заказать услугу</button>
                                 </div>
                             </div>
                             <div class="inner-service swiper-slide">
@@ -209,7 +209,7 @@
                                     <div class="inner-service__title">&laquo;VIP&raquo;</div>
                                     <div class="inner-service__text">Обслуживание дизайнерских и&nbsp;брендовых изделий, сложных реплик, реставрация сложных механических повреждений.</div>
                                     <div class="inner-service__price">6&nbsp;500&nbsp;/ 10&nbsp;000&nbsp;/ 15&nbsp;000&nbsp;руб.</div>
-                                    <a href="" class="btn">Заказать услугу</a>
+                                    <button type="button" data-modal="#modal-1" data-modal-title="Заказать ремонт" class="btn">Заказать услугу</button>
                                 </div>
                             </div>
                         </div>
@@ -378,7 +378,7 @@
                                     </a>
                                 </div>
                                 <div class="swiper-buttons">
-                                    <p>Ремонт подвески: замена утраченной оправы&nbsp;/ реставрация поверхности</p>
+                                    <p>Ремонт и&nbsp;реставрация серег: полировка и&nbsp;замена пружины</p>
                                     <div class="swiper-button-prev"></div>
                                     <div class="swiper-button-next"></div>
                                 </div>
@@ -401,7 +401,7 @@
                                     </a>
                                 </div>
                                 <div class="swiper-buttons">
-                                    <p>Ремонт и&nbsp;реставрация серег: полировка и&nbsp;замена пружины</p>
+                                    <p>Ремонт подвески: замена утраченной оправы&nbsp;/ реставрация поверхности</p>
                                     <div class="swiper-button-prev"></div>
                                     <div class="swiper-button-next"></div>
                                 </div>
@@ -417,15 +417,18 @@
                         <h2>Заявка на&nbsp;консультацию</h2>
                         <div class="text">Мы&nbsp;свяжемся с&nbsp;вами и&nbsp;ответим на&nbsp;все интересующие вопросы</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox inputbox-phone" placeholder="+7 (___)___-__-__*" required>
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
@@ -433,16 +436,18 @@
                         </div>
                         <div class="form__row form__checkbox">
                             <label class="checkbox">
-                                <input type="checkbox">
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox">
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>

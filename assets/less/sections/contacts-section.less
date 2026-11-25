@@ -1,13 +1,18 @@
 .contacts-map-section {
     height: 800px;
     position: relative;
+    
+    iframe {
+        filter: grayscale(100%);
+        -webkit-filter: grayscale(100%); /* Для Safari */
+    }
 }
 
 .contacts-map {
     background-color: @black;
     border-radius: 12px;
     color: @beige;
-    width: 750px;
+    width: 600px;
     padding: 32px;
     position: absolute;
     top: 50%;
@@ -17,19 +22,18 @@
 
     h3, .h3 {
         color: #fff;
-        font-size: 40px;
     }
 }
 
 .contacts-map__item {
     .display-flex();
     .align-items-center();
-    gap: 24px;
-    font-size: 24px;
+    gap: 16px;
+    font-size: 18px;
 
     img {
         .flex(0,0,auto);
-        width: 48px;
+        width: 44px;
         height: auto;
     }
 
@@ -43,7 +47,7 @@
     }
 
     &:not(:last-child) {
-        margin-bottom: 24px;
+        margin-bottom: 20px;
     }
 }
 
@@ -135,9 +139,8 @@
 
 @media all and (max-width: @bp-1590) {
     .contacts-map-section {height: 660px;}
-    .contacts-map {width: 740px;}
-    .contacts-map {h3, .h3 {font-size: 32px;}}
-    .contacts-map__item {font-size: 20px;}
+    .contacts-map {width: 500px;}
+    .contacts-map__item {font-size: 16px;}
 
     .contacts-find {max-width: 630px;}
     .contacts-find::before {width: 190px; height: 147px; top: 82px; right: 330px;}
@@ -147,11 +150,10 @@
 
 @media all and (max-width: @bp-1350) {
     .contacts-map-section {height: 560px;}
-    .contacts-map {width: 456px;}
-    .contacts-map {h3, .h3 {font-size: 20px;}}
-    .contacts-map__item {gap: 16px; font-size: 18px;}
+    .contacts-map {padding: 20px; left: var(--padding-horizontal); top: auto; bottom: 20px; .transform(none); width: auto;}
+    .contacts-map__item {gap: 8px;}
     .contacts-map__item img {width: 32px;}
-    .contacts-map__item:not(:last-child) {margin-bottom: 16px;}
+    .contacts-map__item:not(:last-child) {margin-bottom: 8px;}
 
     .contacts-find {max-width: 542px;}
     .contacts-find::before {width: 116px; height: 90px; top: 62px; right: 272px;}

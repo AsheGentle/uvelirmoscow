@@ -33,7 +33,7 @@
                         <?php if (!$category['material']) { ?>
                         <a href="<?php echo htmlspecialchars($category['href'], ENT_QUOTES, 'UTF-8'); ?>" class="catalog-categories__link">
                             <span><?php echo $category['short_description'] ? $category['short_description'] : htmlspecialchars($category['name'], ENT_QUOTES, 'UTF-8'); ?></span>
-                            <img src="<?php echo htmlspecialchars($category['thumb'], ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($category['name'], ENT_QUOTES, 'UTF-8'); ?>" width="60" height="60" loading="lazy">
+                            <?php if (!empty($category['thumb'])) { ?><img src="<?php echo htmlspecialchars($category['thumb'], ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($category['name'], ENT_QUOTES, 'UTF-8'); ?>" width="60" height="60" loading="lazy"><?php } ?>
                         </a>
                         <?php } ?>
                         <?php } ?>
@@ -89,10 +89,18 @@
                 <?php } ?>
 
                 <?php if ($products) { ?>
-                <div class="catalog-list grid">
+                <div class="catalog-list grid" itemscope itemtype="https://schema.org/OfferCatalog">
+					<meta itemprop="name" content="<?php echo $heading_title; ?>">
+					<?php if (!empty($meta_description)) { ?>
+						<meta itemprop="description" content="<?php echo $meta_description; ?>">
+					<?php } ?>
+					
+					<?php if ($catalog_image) { ?>
+						<meta itemprop="image" content="<?php echo $catalog_image; ?>">
+					<?php } ?>
                     <?php foreach ($products as $product) { ?>
                     <?php $product_name = html_entity_decode($product['name'], ENT_QUOTES, 'UTF-8'); ?>
-                    <div class="item" itemscope itemtype="https://schema.org/Product">
+                    <div class="item" itemprop="itemListElement" itemscope itemtype="https://schema.org/Offer">
                         <div class="item__buttons">
                             <a href="<?php echo htmlspecialchars($product['href'], ENT_QUOTES, 'UTF-8'); ?>" class="btn btn--prices">Рассчитать стоимость</a>
                             <button type="button" class="item__favorite" data-wishlist-product-id="<?php echo (int)$product['product_id']; ?>" onclick="wishlist.add('<?php echo (int)$product['product_id']; ?>');">
@@ -105,12 +113,12 @@
                             <img src="<?php echo htmlspecialchars($product['thumb'], ENT_QUOTES, 'UTF-8'); ?>" alt="<?php echo htmlspecialchars($product_name, ENT_QUOTES, 'UTF-8'); ?>" width="235" height="235" loading="lazy" itemprop="image">
                         </a>
                         <div class="item__description">
-                            <a href="<?php echo htmlspecialchars($product['href'], ENT_QUOTES, 'UTF-8'); ?>" class="item__title" itemprop="name"><?php echo htmlspecialchars($product_name, ENT_QUOTES, 'UTF-8'); ?></a>
+                            <a href="<?php echo htmlspecialchars($product['href'], ENT_QUOTES, 'UTF-8'); ?>" class="item__title"><span itemprop="name"><?php echo htmlspecialchars($product_name, ENT_QUOTES, 'UTF-8'); ?></span></a>
                             <?php if ($product['price']) { ?>
-                            <div class="item__price" itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                                <span><?php echo $product['special'] ? $product['special'] : $product['price']; ?></span>
+                            <div class="item__price">
+                                <span itemprop="price" content="<?php echo $product['special_raw'] ? $product['special_raw'] : $product['price_raw']; ?>"><?php echo $product['special'] ? $product['special'] : $product['price']; ?></span>
                                 <meta itemprop="priceCurrency" content="RUB">
-                                <link itemprop="availability" href="https://schema.org/InStock">
+                                <link itemprop="availability" href="https://schema.org/MadeToOrder">
                                 <div class="tooltip">
                                     <div class="tooltip__icon">
                                         <svg class="tooltip__svg" role="img" aria-label="Подсказка"><use href="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/icons.svg#tooltip" /></svg>
@@ -232,97 +240,6 @@
     </section>
 
     <?php echo $ocd_viewed; ?>
-
-    <section class="process-section">
-        <h2>Как мы&nbsp;изготавливаем ювелирные изделия</h2>
-        <div class="text">От&nbsp;эскиза до&nbsp;финишной полировки&nbsp;&mdash; полный цикл производства в&nbsp;нашей студии.</div>
-        <div class="process swiper">
-            <div class="swiper-wrapper">
-                <div class="process-item swiper-slide">
-                    <div class="process-item__inner">
-                        <picture class="process-item__image">
-                            <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/process-1.webp" alt="" width="1010" height="595" loading="lazy">
-                        </picture>
-                        <div class="process-item__desription">
-                            <h3>Разработка эскиза и&nbsp;3D-модели</h3>
-                            <p>Художник создает эскиз вашей идеи, а&nbsp;затем 3D-дизайнер превращает его в&nbsp;объемную модель, где видны все детали и&nbsp;пропорции.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="process-item swiper-slide">
-                    <div class="process-item__inner">
-                        <picture class="process-item__image">
-                            <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/process-2.webp" alt="" width="1010" height="595" loading="lazy">
-                        </picture>
-                        <div class="process-item__desription">
-                            <h3>Выращивание восковки (3D-печать)</h3>
-                            <p>Восковая модель будущего украшения выращивается на высокоточном 3D-принтере&nbsp;&mdash; точная копия для дальнейшего литья.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="process-item swiper-slide">
-                    <div class="process-item__inner">
-                        <picture class="process-item__image">
-                            <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/process-3.webp" alt="" width="1010" height="595" loading="lazy">
-                        </picture>
-                        <div class="process-item__desription">
-                            <h3>Литье металла</h3>
-                            <p>Воск выжигается, а&nbsp;в&nbsp;пустоту заливается расплавленное золото, платина или серебро, создавая металлическую отливку.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="process-item swiper-slide">
-                    <div class="process-item__inner">
-                        <picture class="process-item__image">
-                            <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/process-4.webp" alt="" width="1010" height="595" loading="lazy">
-                        </picture>
-                        <div class="process-item__desription">
-                            <h3>Ручная работа и&nbsp;шлифовка</h3>
-                            <p>Ювелир вручную обрабатывает отливку: удаляет литники, подгоняет детали и&nbsp;полирует поверхность.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="process-item swiper-slide">
-                    <div class="process-item__inner">
-                        <picture class="process-item__image">
-                            <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/process-5.webp" alt="" width="1010" height="595" loading="lazy">
-                        </picture>
-                        <div class="process-item__desription">
-                            <h3>Пробирование и&nbsp;клеймение</h3>
-                            <p>Каждое изделие проходит контроль в&nbsp;Пробирной палате, где на&nbsp;него ставят государственное клеймо пробы.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="process-item swiper-slide">
-                    <div class="process-item__inner">
-                        <picture class="process-item__image">
-                            <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/process-6.webp" alt="" width="1010" height="595" loading="lazy">
-                        </picture>
-                        <div class="process-item__desription">
-                            <h3>Закрепка камней под микроскопом</h3>
-                            <p>Мастер закрепляет каждый камень в&nbsp;оправе, работая с&nbsp;микроскопом, чтобы крепление было надежным и&nbsp;красивым.</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="process-item swiper-slide">
-                    <div class="process-item__inner">
-                        <picture class="process-item__image">
-                            <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/process-7.webp" alt="" width="1010" height="595" loading="lazy">
-                        </picture>
-                        <div class="process-item__desription">
-                            <h3>Финишная обработка и&nbsp;полировка</h3>
-                            <p>Финальная доводка изделия: придание блеска, матирование или нанесение покрытия. Украшение готово!</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            <div class="swiper-buttons beige">
-                <div class="swiper-button-prev"></div>
-                <div class="swiper-pagination"></div>
-                <div class="swiper-button-next"></div>
-            </div>
-        </div>
-    </section>
 
     <?php if ($description) { ?>
     <section class="text-section"><?php echo $description; ?></section>

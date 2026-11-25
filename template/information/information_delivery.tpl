@@ -38,7 +38,6 @@
                     <h3>Самовывоз из&nbsp;офиса в&nbsp;Москве (м. Кузнецкий мост)</h3>
                     <div class="delivery-method__text">
                         <p>Адрес: г. Москва, ул. Кузнецкий мост, дом&nbsp;7, строение&nbsp;3, этаж&nbsp;2 (менее 5&nbsp;минут от&nbsp;метро Кузнецкий мост).</p>
-                        <p>Часы работы: с&nbsp;11:00 до&nbsp;20:00&nbsp;в рабочие дни.</p>
                     </div>
                 </div>
                 <div class="delivery-method">
@@ -110,9 +109,6 @@
         </div>
         <div class="h3">А&nbsp;также:</div>
         <p>Беларусь (Минск), Казахстан (Алматы, Астана), Армения (Ереван), Киргизия (Бишкек), Узбекистан (Ташкент), и&nbsp;другие страны мира&nbsp;&mdash; от&nbsp;Европы до&nbsp;Азии и&nbsp;Америки.</p>
-        <div class="buttons">
-            <a href="/pokupatelyam/dostavka-i-oplata" class="btn btn--big">Подробнее о&nbsp;доставке и&nbsp;оплате</a>
-        </div>
     </section>
 
     <section class="delivery-individual-section">
@@ -133,7 +129,7 @@
                     <?php $work_time = array_filter(array(trim(strip_tags($header_contacts_work_weekdays)), trim(strip_tags($header_contacts_work_weekend)))); ?>
                     <?php if ($work_time) { ?><p>
 					<span>Время работы:</span>
-					<span><strong><?php echo htmlspecialchars(implode(', ', $work_time), ENT_QUOTES, 'UTF-8'); ?></strong></span>
+					<span><strong><?php echo implode(',<br>', array_map(function($v) { return htmlspecialchars($v, ENT_QUOTES, 'UTF-8'); }, $work_time)); ?></strong></span>
 					</p><?php } ?>
                 </div>
             </div>

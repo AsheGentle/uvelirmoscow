@@ -168,7 +168,7 @@
                     <div class="text fix-width">Мы&nbsp;предлагаем систему скидок в&nbsp;зависимости от&nbsp;объёма заказа.</div>
                     <div class="inner-picture">
                         <picture class="inner-picture__image">
-                            <img src="<?php echo $asset; ?>images/content/static/detail-16.webp" alt="" width="1010" height="640" loading="lazy">
+                            <img src="<?php echo $asset; ?>images/content/static/detail-31.webp" alt="" width="1010" height="640" loading="lazy">
                         </picture>
                         <div class="inner-picture__info">
                             <h3>Цены предоставляются по&nbsp;запросу&nbsp;&mdash; свяжитесь с&nbsp;нашим B2B-менеджером для получения индивидуального коммерческого предложения.</h3>
@@ -220,21 +220,6 @@
                                             <img src="<?php echo $asset; ?>images/content/samples/sample-5-1.webp" alt="" width="750" height="400" loading="lazy">
                                         </picture>
                                     </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-1-2.webp" data-fancybox="ba-1" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-1-2.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-1-3.webp" data-fancybox="ba-1" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-1-3.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-1-4.webp" data-fancybox="ba-1" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-1-4.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
                                 </div>
                                 <div class="swiper-buttons">
                                     <div class="swiper-buttons__description">
@@ -254,19 +239,23 @@
                                             <img src="<?php echo $asset; ?>images/content/samples/sample-6-1.webp" alt="" width="750" height="400" loading="lazy">
                                         </picture>
                                     </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-2-2.webp" data-fancybox="ba-2" class="inner-slider__item swiper-slide">
+                                </div>
+                                <div class="swiper-buttons">
+                                    <div class="swiper-buttons__description">
+                                        <p class="h3">Корпоративные Аксессуары</p>
+                                        <p>Запонки, зажимы для галстука, броши и&nbsp;булавки с&nbsp;фирменной символикой. Статусный элемент для делового стиля сотрудников.</p>
+                                    </div>
+                                    <div class="swiper-button-prev"></div>
+                                    <div class="swiper-button-next"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="inner-slider__wrap">
+                            <div class="inner-slider swiper">
+                                <div class="swiper-wrapper">
+                                    <a href="<?php echo $asset; ?>images/content/samples/sample-7-1.webp" data-fancybox="ba-3" class="inner-slider__item swiper-slide">
                                         <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-2-2.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-2-3.webp" data-fancybox="ba-2" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-2-3.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-2-4.webp" data-fancybox="ba-2" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-2-4.webp" alt="" width="750" height="400" loading="lazy">
+                                            <img src="<?php echo $asset; ?>images/content/samples/sample-7-1.webp" alt="" width="750" height="400" loading="lazy">
                                         </picture>
                                     </a>
                                 </div>
@@ -283,66 +272,16 @@
                         <div class="inner-slider__wrap">
                             <div class="inner-slider swiper">
                                 <div class="swiper-wrapper">
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-7-1.webp" data-fancybox="ba-3" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-7-1.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-3-2.webp" data-fancybox="ba-3" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-3-2.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-3-3.webp" data-fancybox="ba-3" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-3-3.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-3-4.webp" data-fancybox="ba-3" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-3-4.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                </div>
-                                <div class="swiper-buttons">
-                                    <div class="swiper-buttons__description">
-                                        <p class="h3">Эксклюзивные коллекции</p>
-                                        <p>Авторские украшения для ювелирных брендов. <br>
-                                            Каждый проект уникален&nbsp;&mdash; мы&nbsp;подбираем решения под ваши задачи и&nbsp;бюджет.</p>
-                                    </div>
-                                    <div class="swiper-button-prev"></div>
-                                    <div class="swiper-button-next"></div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="inner-slider__wrap">
-                            <div class="inner-slider swiper">
-                                <div class="swiper-wrapper">
                                     <a href="<?php echo $asset; ?>images/content/samples/sample-8-1.webp" data-fancybox="ba-4" class="inner-slider__item swiper-slide">
                                         <picture class="inner-slider__image center">
                                             <img src="<?php echo $asset; ?>images/content/samples/sample-8-1.webp" alt="" width="750" height="400" loading="lazy">
                                         </picture>
                                     </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-4-2.webp" data-fancybox="ba-4" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-4-2.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-4-3.webp" data-fancybox="ba-4" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-4-3.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
-                                    <a href="<?php echo $asset; ?>images/content/samples/sample-4-4.webp" data-fancybox="ba-4" class="inner-slider__item swiper-slide">
-                                        <picture class="inner-slider__image center">
-                                            <img src="<?php echo $asset; ?>images/content/samples/sample-4-4.webp" alt="" width="750" height="400" loading="lazy">
-                                        </picture>
-                                    </a>
                                 </div>
                                 <div class="swiper-buttons">
                                     <div class="swiper-buttons__description">
-                                        <p class="h3">Обручальные кольца</p>
-                                        <p>оптовые поставки для свадебных агентств и&nbsp;салонов.</p>
+                                        <p class="h3">Именные ювелирные подарки</p>
+                                        <p>Подвески с&nbsp;инициалами, браслеты с&nbsp;гравировкой, кольца-печатки с&nbsp;символикой отдела. Отличный вариант для награждения ключевых сотрудников за&nbsp;выслугу лет или юбилей.</p>
                                     </div>
                                     <div class="swiper-button-prev"></div>
                                     <div class="swiper-button-next"></div>
@@ -361,46 +300,18 @@
                         <h2>Заявка на&nbsp;оптовый заказ</h2>
                         <div class="text">Заполните форму, и&nbsp;мы&nbsp;подготовим коммерческое предложение с&nbsp;учётом ваших потребностей</div>
                     </div>
-                    <form class="consultation-section__form form">
+                    <form class="consultation-section__form form" method="post" action="index.php?route=common/modal_form/send" novalidate data-modal-form="callback">
+                        <input type="hidden" name="form_kind" value="callback">
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Ваше имя*" required>
-                            </label>
-                            <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Название компании*" required>
+                                <input type="text" name="name" class="inputbox" placeholder="Ваше имя*" maxlength="64" autocomplete="name">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
                             <label class="form__element">
-                                <input type="text" class="inputbox inputbox-phone" placeholder="+7 (___)___-__-__*" required>
-                            </label>
-                            <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Email*" required>
-                            </label>
-                        </div>
-                        <div class="form__row">
-                            <label class="form__element">
-                                <select class="inputbox">
-                                    <option value="" selected disabled>Тип изделия</option>
-                                    <option value="1">Золото</option>
-                                    <option value="2">Серебро</option>
-                                    <option value="3">Платина</option>
-                                    <option value="4">Драгоценные камни</option>
-                                    <option value="5">Полудрагоценные камни</option>
-                                </select>
-                            </label>
-                        </div>
-                        <div class="form__row">
-                            <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Количество">
-                            </label>
-                            <label class="form__element">
-                                <input type="text" class="inputbox" placeholder="Желаемый бюджет">
-                            </label>
-                        </div>
-                        <div class="form__row">
-                            <label class="form__element">
-                                <textarea class="inputbox" placeholder="Дополнительные пожелания"></textarea>
+                                <input type="tel" name="phone" class="inputbox" placeholder="+7 (___) ___-__-__*" autocomplete="tel" inputmode="tel">
+                                <span class="error__text"></span>
                             </label>
                         </div>
                         <div class="form__row">
@@ -408,22 +319,32 @@
                         </div>
                         <div class="form__row form__checkbox">
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="consent" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
+                                <span class="error__text"></span>
                             </label>
                             <label class="checkbox">
-                                <input type="checkbox" required>
+                                <input type="checkbox" name="newsletter" value="1">
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-rassylku">получение рекламных рассылок</a></span>
                             </label>
                             <div class="checkbox">Оставляя текущую заявку, я&nbsp;соглашаюсь, что сайт носит информационный характер и&nbsp;не&nbsp;является публичной офертой.</div>
                             <div class="checkbox"><a href="/politika-obrabotku-personalnyh-dannyh">Политика обработки персональных данных</a></div>
                         </div>
+                        <div class="form__message" role="status" aria-live="polite"></div>
                     </form>
                 </div>
             </section>
 
             <section class="contacts-map-section">
-                <script type="text/javascript" charset="utf-8" async src="https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A6f7ce23971ee56e1fa1aef8eda263835efd7cd5166a010141cc41b247884f650&amp;width=100%25&amp;height=100%25&amp;lang=ru_RU&amp;scroll=false"></script>
+                <iframe 
+					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2245.123!2d37.624392!3d55.762174!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z0JzQvtGB0LrQstCwLCDQmtGD0LfQvdC10YbQutC40Lkg0LzQvtGB0YIsIDfRgTd!5e0!3m2!1sru!2sru!4v1610000000000!5m2!1sru!2sru&z=17" 
+					width="100%" 
+					height="100%" 
+					style="border:0;" 
+					allowfullscreen="" 
+					loading="lazy" 
+					referrerpolicy="no-referrer-when-downgrade">
+				</iframe>
                 <div class="contacts-map">
                     <h3>Контакты B2B-менеджера</h3>
                     <div class="contacts-map__item">

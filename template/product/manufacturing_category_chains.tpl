@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление цепочки, чем купить готовую?</h2>
-                <div class="why__title">Готовые цепочки из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто цепочки не&nbsp;подходят по&nbsp;длине, имеют непрочные звенья или слабый замок, который быстро выходит из&nbsp;строя. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете цепочку идеальной длины, с&nbsp;надёжным плетением и&nbsp;замком, который выдержит ежедневную носку и&nbsp;вес вашего кулона.</div>
+                <h2>Почему стоит заказать изготовление цепочки, а&nbsp;не&nbsp;покупать готовую?</h2>
+                <div class="why__title">Цепочка, сплетённая вручную: уникальное плетение, прочная пайка и&nbsp;замок под ваш вес</div>
+                <div class="why__text">Тонкие цепочки автоматного плетения выгоднее покупать в&nbsp;магазине&nbsp;&mdash; заказывать их&nbsp;в&nbsp;дизайн-студии нет смысла. Другое дело&nbsp;&mdash; уникальные цепи ручной вязки, цепи из&nbsp;звеньев с&nbsp;заданными параметрами или модели в&nbsp;стиле известных брендов (Carrera, Cartier). Такие цепи в&nbsp;магазинах найти сложно, а&nbsp;в&nbsp;бутиках и&nbsp;на&nbsp;ресейле они стоят очень дорого. Поэтому такую цепь выгоднее заказать в&nbsp;студии.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление цепочек из&nbsp;разных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность вашей цепочки. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">Цепочка должна выдерживать вес подвесок и&nbsp;не&nbsp;растягиваться, поэтому важна прочность каждого звена. Красное золото 585 отличается высокой износостойкостью и&nbsp;отлично держит форму. Для цепочек, на&nbsp;которых будут носиться кулоны с&nbsp;бриллиантами, идеально подойдёт белое золото с&nbsp;родированием. Если вам нужна тяжёлая мужская цепь, надёжнее всего выбрать платину.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки цепочек из&nbsp;разных материалов</h3>
-                        <p>Для цепочки, которую вы&nbsp;планируете носить ежедневно, не&nbsp;снимая, лучше подойдет прочное красное золото или износостойкая платина. Для тонкой, изящной цепочки, которую вы&nbsp;надеваете по&nbsp;особым случаям,&nbsp;&mdash; элегантное белое или розовое золото, которое подчеркнет нежность дизайна. Наши мастера всегда проконсультируют вас, какой металл лучше подчеркнет красоту вашего украшения и&nbsp;обеспечит цепочке максимальный срок службы.</p>
+                        <p>Насыщенный цвет красного золота 585&nbsp;гарантирует, что цепочка не&nbsp;растянется и&nbsp;сохранит вид. Белое золото с&nbsp;родированием создаёт элегантный контраст с&nbsp;бриллиантами. Платина&nbsp;&mdash; это премиальный серебристый оттенок, который идеально смотрится на&nbsp;массивных мужских украшениях.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -179,7 +179,7 @@
 
             <section class="own-materials-section">
                 <h2>Изготовим цепочку из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современную цепочку, которую вы&nbsp;будете носить с&nbsp;гордостью. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <div class="text">Так вы&nbsp;получаете современную стильную цепочку, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;неё вплавлена. Особенно выгодно переплавлять старые цепочки и&nbsp;лом&nbsp;&mdash; металл идёт в&nbsp;дело без потерь.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -460,7 +460,10 @@
 
             <section class="surfaces-section">
                 <h2>Какая обработка подойдет вашей цепочке&nbsp;&mdash; выбираем финиш под стиль и&nbsp;комфорт</h2>
-                <div class="text">Финишная обработка определяет, как браслет будет выглядеть на&nbsp;руке и&nbsp;ощущаться при носке. От&nbsp;зеркального блеска до&nbsp;бархатистой матовости.</div>
+                <div class="text">
+					<p>Финишная обработка определяет, как браслет будет выглядеть на&nbsp;руке и&nbsp;ощущаться при носке. От&nbsp;зеркального блеска до&nbsp;бархатистой матовости.</p>
+					<p>Полированная&nbsp;&mdash; для всех типов, не&nbsp;цепляет волосы. Матовая&nbsp;&mdash; для мужских, брутальных. Алмазная огранка&nbsp;&mdash; для вечерних. Родированная&nbsp;&mdash; для белого золота и&nbsp;серебра. Чернение&nbsp;&mdash; для цепочек с&nbsp;рисунком.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -553,7 +556,7 @@
 
             <section class="stones-section">
                 <h2>Изготовление цепочек с&nbsp;камнями</h2>
-                <div class="text">Драгоценный камень&nbsp;&mdash; это душа украшения. Он&nbsp;придаёт цепочке цвет, смысл и&nbsp;сияние. Мы&nbsp;поможем вам выбрать камень, идеально подходящий под ваш эскиз и&nbsp;бюджет. В&nbsp;нашей базе&nbsp;&mdash; тысячи сертифицированных камней, а&nbsp;также мы&nbsp;работаем с&nbsp;камнями заказчика.</div>
+                <div class="text">Цепочки с&nbsp;камнями требуют особого внимания к&nbsp;надёжности закрепки, ведь они постоянно контактируют с&nbsp;одеждой и&nbsp;кожей. Для мелких бриллиантов в&nbsp;звеньях используют канальную или крапановую закрепку, защищающую кромки камня от&nbsp;ударов. Цветные камни чаще закрепляют глухо, чтобы предохранить их&nbsp;от&nbsp;царапин. При выборе камня для цепочки важно сочетать эстетику с&nbsp;практичностью, чтобы украшение радовало вас долгие годы.</div>
                 <div class="stones stones--seven swiper">
                     <div class="swiper-wrapper">
                         <div class="stone swiper-slide">
@@ -626,7 +629,7 @@
                         <div class="swiper-button-next"></div>
                     </div>
                 </div>
-                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивые, но&nbsp;и&nbsp;юридически подтверждённые серьги. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;ваших серьгах по-новому.</div>
+                <div class="text">Мы&nbsp;работаем с&nbsp;полным спектром камней&nbsp;&mdash; от&nbsp;популярных бриллиантов и&nbsp;сапфиров до&nbsp;редких демантоидов и&nbsp;параиба. Каждый камень в&nbsp;нашей мастерской проходит геммологическую экспертизу, поэтому вы&nbsp;получаете не&nbsp;только красивую, но&nbsp;и&nbsp;юридически подтверждённую цепочку. По&nbsp;вашему желанию мы&nbsp;подберём камень под любой бюджет и&nbsp;предоставим все сертификаты соответствия. Если у&nbsp;вас есть семейный камень, мы&nbsp;готовы создать для него новую, достойную оправу, чтобы он&nbsp;засиял в&nbsp;вашей цепочке по-новому.</div>
                 <div class="buttons">
                     <button type="button" class="btn btn--big" data-modal="#modal-1" data-modal-title="Получить консультацию">Получить консультацию</button>
                 </div>
@@ -830,6 +833,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -845,7 +852,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/cepochki" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -870,7 +877,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-cepochki" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>

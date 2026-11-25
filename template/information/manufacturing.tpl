@@ -528,6 +528,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения всех сегментов: Стандарт, Премиум и&nbsp;Эксклюзив. Вы&nbsp;всегда сможете найти изделие под ваш бюджет&nbsp;— мы&nbsp;работаем с&nbsp;любыми пожеланиями.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -552,10 +556,6 @@
                         </div>
                     </div>
                     <?php } ?>
-                    <div class="prices-info">
-                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
-                        <span>В&nbsp;примерах представлены украшения всех сегментов: Стандарт, Премиум и&nbsp;Эксклюзив. Вы&nbsp;всегда сможете найти изделие под ваш бюджет&nbsp;— мы&nbsp;работаем с&nbsp;любыми пожеланиями.</span>
-                    </div>
                 </div>
                 <?php } ?>
                 <div class="text">Понимание того, из&nbsp;чего складывается цена&nbsp;&mdash; основа доверия. Мы&nbsp;не&nbsp;используем сложных формул. Итоговая стоимость вашего украшения&nbsp;&mdash; это сумма всего трех параметров: работа мастера + материалы (наши или ваши) + камни. Вы&nbsp;можете легко прикинуть бюджет, а&nbsp;точный расчет получите на&nbsp;консультации.</div>

@@ -60,9 +60,9 @@
             </section>
             <?php } ?>
             <section class="why-section">
-                <h2>Почему выгоднее заказать изготовление сувенира, чем купить готовый?</h2>
-                <div class="why__title">Готовые сувениры из&nbsp;магазина&nbsp;&mdash; это всегда компромисс между желанием и&nbsp;реальностью...</div>
-                <div class="why__text">Часто сувениры не&nbsp;подходят по&nbsp;смыслу, имеют некачественное исполнение или не&nbsp;вызывают нужных эмоций. Индивидуальное изготовление решает эти проблемы: вы&nbsp;получаете сувенир с&nbsp;уникальным дизайном, именной гравировкой и&nbsp;безупречным качеством, который станет идеальным подарком для близкого человека или партнёра по&nbsp;бизнесу.</div>
+                <h2>Почему стоит заказать изготовление сувенира, а&nbsp;не&nbsp;покупать готовый?</h2>
+                <div class="why__title">Сувенир в&nbsp;единственном экземпляре: точная детализация, памятная надпись и&nbsp;подарочное оформление</div>
+                <div class="why__text">Готовый сувенир&nbsp;&mdash; это тираж, в&nbsp;котором нет ничего личного. Индивидуальный заказ&nbsp;&mdash; это подарок под конкретного человека: с&nbsp;именем, датой, логотипом компании или гербом. Мы&nbsp;делаем монеты, слитки, фигурки, медали и&nbsp;настольные композиции. Вы&nbsp;можете заказать партию для сотрудников или один эксклюзивный подарок. В&nbsp;итоге сувенир становится памятным, а&nbsp;не&nbsp;формальным.</div>
                 <div class="why swiper">
                     <div class="swiper-wrapper">
                         <div class="why__item swiper-slide">
@@ -96,7 +96,7 @@
 
             <section class="materials-section">
                 <h2>Изготовление сувениров из&nbsp;драгоценных металлов</h2>
-                <div class="text">Выбор металла определяет не&nbsp;только внешний вид, но&nbsp;и&nbsp;долговечность вашему сувениров. Мы&nbsp;работаем со&nbsp;всеми ювелирными сплавами, представленными на&nbsp;рынке. Каждый материал имеет свои особенности, о&nbsp;которых мы&nbsp;вам подробно расскажем перед изготовлением.</div>
+                <div class="text">Сувениры требуют статусности и&nbsp;долговечности. Золото 585&nbsp;&mdash; идеальный выбор для изготовления подарков и&nbsp;наград. Для корпоративных партий практичнее использовать серебро. Если вам нужен эксклюзивный подарок, подчеркивающий особый статус, выбирайте платину.</div>
                 <div class="materials swiper">
                     <div class="swiper-wrapper">
                         <div class="material swiper-slide">
@@ -169,7 +169,7 @@
                 <div class="materials-colors">
                     <div class="materials-colors__description">
                         <h3>Оттенки сувениров из&nbsp;разных материалов</h3>
-                        <p>Для корпоративного сувенира или памятного подарка, который будет храниться долгие годы, лучше выбрать износостойкое красное или классическое белое золото&nbsp;&mdash; они сохранят безупречный вид и&nbsp;подчеркнут статус. Для эксклюзивного, штучного изделия, которое передаётся по&nbsp;наследству, идеально подойдет благородная платина или утончённое розовое золото, придающее теплоту и&nbsp;индивидуальность. Наши мастера всегда проконсультируют вас, какой металл лучше раскроет ваш замысел и&nbsp;обеспечит сувениру долгую жизнь.</p>
+                        <p>Классический тёплый оттенок золота 585 делает сувенир дорогим и&nbsp;статусным. Серебро&nbsp;&mdash; практичный вариант для корпоративных подарков. Платина дарит эксклюзивный холодный блеск, подчёркивающий уникальность презента.</p>
                     </div>
                     <picture class="materials-colors__image">
                         <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/content/material-colors.webp" alt="" width="486" height="175" loading="lazy">
@@ -178,8 +178,8 @@
             </section>
 
             <section class="own-materials-section">
-                <h2>Изготовим золотой сувенир из&nbsp;вашего металла</h2>
-                <div class="text">Ваши семейные реликвии могут засиять по-новому. Мы&nbsp;принимаем золото, платину и&nbsp;серебро любой пробы&nbsp;&mdash; от&nbsp;старых украшений до&nbsp;слитков. Переплавляем ваш металл и&nbsp;создаём из&nbsp;него современный сувенир, который вы&nbsp;сможете с&nbsp;гордостью подарить или хранить как память. Вы&nbsp;оплачиваете только работу мастера.</div>
+                <h2>Изготовим сувенир из&nbsp;вашего металла</h2>
+                <div class="text">Так вы&nbsp;получаете современный стильный сувенир, сохранив при этом ценный ресурс и&nbsp;память, которая в&nbsp;него вплавлена. Часто из&nbsp;старого золота делают корпоративные подарки&nbsp;&mdash; так семейный металл становится частью истории компании.</div>
                 <div class="own-materials swiper">
                     <div class="swiper-wrapper">
                         <div class="own-material swiper-slide">
@@ -552,7 +552,10 @@
 
             <section class="surfaces-section">
                 <h2>Финишная обработка золотых и&nbsp;серебряных сувениров</h2>
-                <div class="text">Для золотых и&nbsp;серебряных диадем важна приятная на&nbsp;ощупь поверхность&nbsp;&mdash; украшение контактирует с&nbsp;кожей.</div>
+                <div class="text">
+					<p>Для золотых и&nbsp;серебряных диадем важна приятная на&nbsp;ощупь поверхность&nbsp;&mdash; украшение контактирует с&nbsp;кожей.</p>
+					<p>Полированная&nbsp;&mdash; для слитков, монет, медалей. Матовая&nbsp;&mdash; для древа жизни и&nbsp;фигурок. Чернение&nbsp;&mdash; для русского стиля. Эмаль&nbsp;&mdash; для пасхальных яиц. Родированная&nbsp;&mdash; для серебряных. Комбинированная&nbsp;&mdash; для драконов и&nbsp;птиц.</p>
+				</div>
                 <div class="surfaces swiper">
                     <div class="swiper-wrapper">
                         <div class="surface swiper-slide">
@@ -668,6 +671,10 @@
                         <?php } ?>
                     </div>
                     <?php } ?>
+                    <div class="prices-info">
+                        <img src="catalog/view/theme/uvelirmoscow_new/assets_new/images/icons/info-square.svg" alt="" width="48" height="48" loading="lazy">
+                        <span>В&nbsp;примерах представлены украшения со&nbsp;средней стоимостью. В&nbsp;каталоге есть модели дешевле и&nbsp;дороже&nbsp;&mdash; мы&nbsp;подберём изделие под ваш бюджет и&nbsp;любые пожелания.</span>
+                    </div>
                     <?php foreach ($visible_cost_segments as $segment => $items) { ?>
                     <div class="tabs__pane js-tabs__pane<?php echo $segment === $first_cost_segment ? ' active' : ''; ?>" data-tab="cost-<?php echo $segment; ?>">
                         <div class="prices-items swiper">
@@ -683,7 +690,7 @@
                                 </div>
                                 <?php } ?>
                             </div>
-                            <div class="swiper-buttons beige"><a href="/katalog" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                            <div class="swiper-buttons beige"><a href="/katalog/yuvelirnye-suveniry" class="btn btn--big btn--border">Все изделия</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                         </div>
                     </div>
                     <?php } ?>
@@ -708,7 +715,7 @@
                         </div>
                         <?php } ?>
                     </div>
-                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
+                    <div class="swiper-buttons"><a href="/o-studii/nashi-raboty/sozdannye-yuvelirnye-suveniry" class="btn btn--big btn--border btn--dark">Смотреть все работы</a><div class="swiper-button-prev"></div><div class="swiper-pagination"></div><div class="swiper-button-next"></div></div>
                 </div>
             </section>
             <?php } ?>
