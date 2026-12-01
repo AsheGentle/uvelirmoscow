@@ -17,6 +17,14 @@ class ControllerProductProduct extends Controller {
 
 		$product_id = isset($this->request->get['product_id']) ? (int)$this->request->get['product_id'] : 0;
 		$data['prod_id'] = $product_id;
+		$data['admin_edit_url'] = '';
+		if (!empty($this->session->data['user_id']) && !empty($this->session->data['token'])) {
+			$admin_user = new User($this->registry);
+			if ($admin_user->isLogged() && $admin_user->hasPermission('access', 'catalog/product') && $admin_user->hasPermission('modify', 'catalog/product')) {
+				$data['admin_edit_url'] = '/admin/index.php?route=catalog/product/edit&token=' . rawurlencode($this->session->data['token']) . '&product_id=' . $product_id;
+				$this->response->addHeader('Cache-Control: private, no-store');
+			}
+		}
 		$this->load->model('catalog/product');
 		$product_info = $this->model_catalog_product->getProduct($product_id);
 		$main_category_query = $this->db->query("SELECT category_id FROM " . DB_PREFIX . "product_to_category WHERE product_id = '" . $product_id . "' AND main_category = '1' LIMIT 1");
@@ -457,7 +465,13 @@ $this->load->model('tool/image');
 
 
 			$this->document->setKeywords($product_info['meta_keyword']);
-			$this->document->addLink($this->url->link('product/product', 'product_id=' . $this->request->get['product_id']), 'canonical');
+			$product_canonical = $this->url->link('product/product', 'product_id=' . $this->request->get['product_id']);
+			$this->document->addLink($product_canonical, 'canonical');
+			$seo_alias = $this->db->query("SELECT url_alias_id FROM " . DB_PREFIX . "url_alias WHERE query = 'product_id=" . $product_id . "' AND keyword <> '' LIMIT 1");
+			$seo_text = trim(strip_tags(html_entity_decode($product_info['description'], ENT_QUOTES, 'UTF-8')));
+			if (empty($product_info['image']) || (!$seo_text && !trim($product_info['meta_description'])) || !$seo_alias->num_rows) {
+				$this->config->set('page_robots', 'noindex, follow');
+			}
 			// $this->document->addScript('catalog/view/javascript/jquery/datetimepicker/moment.js');
 			// $this->document->addScript('catalog/view/javascript/jquery/datetimepicker/locale/'.$this->session->data['language'].'.js');
 			// $this->document->addScript('catalog/view/javascript/jquery/datetimepicker/bootstrap-datetimepicker.min.js');
@@ -566,8 +580,10 @@ $this->load->model('tool/image');
 
 			if (($this->config->get('config_customer_price') && $this->customer->isLogged()) || !$this->config->get('config_customer_price')) {
 				$data['price'] = $this->currency->format($this->tax->calculate($product_info['price'], $product_info['tax_class_id'], $this->config->get('config_tax')));
+				$data['price_raw'] = (float)$product_info['price'];
 			} else {
 				$data['price'] = false;
+				$data['price_raw'] = false;
 			}
 
             if (($this->config->get('config_customer_price') && $this->customer->isLogged()) || !$this->config->get('config_customer_price')) {
@@ -584,8 +600,10 @@ $this->load->model('tool/image');
 
 			if ((float)$product_info['special']) {
 				$data['special'] = $this->currency->format($this->tax->calculate($product_info['special'], $product_info['tax_class_id'], $this->config->get('config_tax')));
+                $data['special_raw'] = (float)$product_info['special'];
 			} else {
 				$data['special'] = false;
+                $data['special_raw'] = false;
 			}
 
 			if ($this->config->get('config_tax')) {

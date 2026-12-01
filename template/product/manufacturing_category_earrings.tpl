@@ -957,6 +957,9 @@
                         </div>
                     </div>
                     <div class="swiper-buttons beige">
+						<div class="swiper-buttons__btn">
+							<a href="/o-studii/stati/etapy-izgotovleniya" class="btn btn--border btn--big">Подробнее о&nbsp;процессе</a>
+						</div>
                         <div class="swiper-button-prev"></div>
                         <div class="swiper-pagination"></div>
                         <div class="swiper-button-next"></div>

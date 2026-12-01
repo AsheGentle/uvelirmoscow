@@ -3600,6 +3600,7 @@ html.with-fancybox body.hide-scrollbar {
 }
 .catalog-pagination .pagination {
   margin-top: 0;
+  margin-left: auto;
 }
 .catalog-showcases {
   display: -webkit-box;
@@ -4073,6 +4074,67 @@ html.with-fancybox body.hide-scrollbar {
     width: 320px;
   }
 }
+@media all and (max-width: 450px) {
+  .catalog-list.list .item {
+    text-align: center;
+  }
+  .catalog-list.list .item:hover .item__price {
+    opacity: 0;
+  }
+  .catalog-list.list .item__buttons {
+    -webkit-box-ordinal-group: 0;
+    -ms-flex-order: -1;
+    order: -1;
+    -ms-flex-flow: row nowrap;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    flex-flow: row nowrap;
+    -webkit-box-pack: end;
+    -ms-flex-pack: end;
+    justify-content: flex-end;
+    margin-top: 0;
+    margin-bottom: 12px;
+    width: 100%;
+  }
+  .catalog-list.list .item__buttons .btn--prices {
+    display: none;
+  }
+  .catalog-list.list .item__buttons .btn--item-more {
+    display: block;
+    position: absolute;
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    width: auto;
+  }
+  .catalog-list.list .item__favorite span {
+    display: none;
+  }
+  .catalog-list.list .item__favorite svg {
+    width: 20px;
+    height: 20px;
+  }
+  .catalog-list.list .item__image {
+    margin-right: 0;
+    margin-bottom: 12px;
+    width: 100%;
+  }
+  .catalog-list.list .item__description {
+    width: 100%;
+  }
+  .catalog-list.list .item__price {
+    -webkit-box-pack: center;
+    -ms-flex-pack: center;
+    justify-content: center;
+  }
+  .catalog-list.list .item__price-sub {
+    display: block;
+    font-size: 12px;
+  }
+  .catalog-list.list .item__prices {
+    display: none;
+  }
+}
 @media all and (max-width: 359px) {
   .catalog-categories {
     margin-left: -12px;
@@ -4082,14 +4144,10 @@ html.with-fancybox body.hide-scrollbar {
   .catalog-categories__list::after {
     width: 4px;
   }
-  .catalog-list.list .item__image {
-    width: 80px;
-  }
-  .catalog-list.list .item__description {
-    width: calc(100% - 96px);
-  }
-  .catalog-list.list .item__buttons {
-    width: calc(100% - 96px);
+  .catalog-list.list .item__buttons .btn--item-more {
+    left: 8px;
+    right: 8px;
+    bottom: 8px;
   }
   .item {
     padding: 8px;
@@ -4227,6 +4285,11 @@ html.with-fancybox body.hide-scrollbar {
   width: 100%;
   height: auto;
   object-fit: cover;
+}
+.product-main__item iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
 }
 .product__content {
   width: calc(50% - 15px);
@@ -6556,6 +6619,7 @@ a.pagination__item:hover {
   font-size: 20px;
   opacity: 1;
   padding: 0 4px;
+  width: auto;
 }
 span.pagination__item {
   opacity: 1;
@@ -10556,13 +10620,11 @@ footer {
   text-align: center;
 }
 .process .swiper-buttons {
+  padding-left: 490px;
   position: absolute;
   bottom: 0;
   right: 130px;
-  z-index: 10;
-}
-.process .swiper-pagination {
-  color: #E4CDA4;
+  left: 130px;
 }
 .process:not(.swiper-initialized) .process-item:not(:first-child) {
   display: none;
@@ -10573,6 +10635,12 @@ footer {
   margin-left: 130px;
   margin-right: 130px;
   text-align: left;
+}
+.swiper-buttons__btn {
+  margin: 0 auto;
+  padding-left: 32px;
+  position: relative;
+  z-index: 10;
 }
 .process-item {
   counter-increment: process-item;
@@ -10624,6 +10692,11 @@ footer {
 @media all and (max-width: 1590px) {
   .process .swiper-buttons {
     right: 110px;
+    left: 110px;
+    padding-left: 410px;
+  }
+  .swiper-buttons__btn {
+    padding-left: 16px;
   }
   .process + .text {
     margin-left: 110px;
@@ -10645,8 +10718,28 @@ footer {
   }
 }
 @media all and (max-width: 1350px) {
+  .process {
+    padding-bottom: 72px;
+  }
   .process .swiper-buttons {
+    -ms-flex-flow: row wrap;
+    -webkit-box-orient: horizontal;
+    -webkit-box-direction: normal;
+    flex-flow: row wrap;
+    gap: 30px 16px;
     right: 60px;
+    left: 60px;
+    padding-left: 0;
+  }
+  .swiper-buttons__btn {
+    -webkit-box-ordinal-group: 3;
+    -ms-flex-order: 2;
+    order: 2;
+    padding-left: 0;
+    width: 100%;
+  }
+  .swiper-buttons__btn .btn {
+    width: 100%;
   }
   .process + .text {
     margin-left: 60px;
@@ -10678,8 +10771,13 @@ footer {
   .process-section {
     background-image: url('../images/design/bg/process-bg-mobile.webp');
   }
+  .process {
+    padding-bottom: 62px;
+  }
   .process .swiper-buttons {
+    gap: 20px 16px;
     right: 0;
+    left: 0;
   }
   .process + .text {
     margin-left: 0;
@@ -10698,6 +10796,9 @@ footer {
   }
 }
 @media all and (max-width: 599px) {
+  .process {
+    padding-bottom: 0;
+  }
   .process .swiper-buttons {
     margin-top: 20px;
     position: static;

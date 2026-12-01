@@ -29,7 +29,7 @@ foreach ($attribute_groups as $attribute_group) {
 
 <main>
     <section class="product-section" itemscope itemtype="https://schema.org/Product">
-        <ul class="breadcrumbs" itemscope itemtype="https://schema.org/BreadcrumbList">
+        <ul class="breadcrumbs<?php echo $admin_edit_url ? ' breadcrumbs--admin' : ''; ?>" itemscope itemtype="https://schema.org/BreadcrumbList">
             <?php $breadcrumb_count = count($breadcrumbs); ?>
             <?php foreach ($breadcrumbs as $index => $breadcrumb) { ?>
             <li class="breadcrumbs__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
@@ -39,6 +39,7 @@ foreach ($attribute_groups as $attribute_group) {
                 </a>
                 <?php } else { ?>
                 <span class="breadcrumbs__link"><span itemprop="name"><?php echo html_entity_decode($breadcrumb['text'], ENT_QUOTES, 'UTF-8'); ?></span></span>
+                <?php if ($admin_edit_url) { ?><span class="admin-edit-control"><span>ID: <?php echo (int)$prod_id; ?></span><a class="admin-edit-control__button" href="<?php echo htmlspecialchars($admin_edit_url, ENT_QUOTES, 'UTF-8'); ?>" title="Редактировать товар" aria-label="Редактировать товар ID <?php echo (int)$prod_id; ?>">&#9881;</a></span><?php } ?>
                 <?php } ?>
                 <meta itemprop="position" content="<?php echo $index + 1; ?>">
             </li>

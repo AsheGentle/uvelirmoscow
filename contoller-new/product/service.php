@@ -5012,4 +5012,20 @@ public function iui()
 
     }
 
+    public function product_urls() {
+        $products = $this->db->query("SELECT product_id FROM " . DB_PREFIX . "product ORDER BY product_id")->rows;
+        $output = '<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>URL товаров</title></head><body><table border="1"><thead><tr><th>ID</th><th>URL без домена</th></tr></thead><tbody>';
+
+        foreach ($products as $product) {
+            $id = (int)$product['product_id'];
+            $url = html_entity_decode($this->url->link('product/product', 'product_id=' . $id), ENT_QUOTES, 'UTF-8');
+            $path = parse_url($url, PHP_URL_PATH);
+            $query = parse_url($url, PHP_URL_QUERY);
+            $output .= '<tr><td>' . $id . '</td><td>' . htmlspecialchars(($path ?: '/') . ($query ? '?' . $query : ''), ENT_QUOTES, 'UTF-8') . '</td></tr>';
+        }
+
+        $output .= '</tbody></table></body></html>';
+        $this->response->addHeader('Content-Type: text/html; charset=utf-8');
+        $this->response->setOutput($output);
+    }
 }

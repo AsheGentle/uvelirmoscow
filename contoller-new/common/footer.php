@@ -97,7 +97,8 @@ class ControllerCommonFooter extends Controller {
 
 				foreach ($analytics as $analytic) {
 					if ($this->config->get($analytic['code'] . '_status')) {
-						$data['analytics'][] = $this->load->controller('analytics/' . $analytic['code']);
+						$code = $this->load->controller('analytics/' . $analytic['code']);
+						$data['analytics'][] = $code;
 					}
 				}
 		$data['text_information'] = $this->language->get('text_information');

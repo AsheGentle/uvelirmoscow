@@ -479,17 +479,6 @@ $(function(){
         });
     }
 
-//    if ($(".inner-service__images").length > 0) {
-//        let swiperServicesImages = new Swiper(".inner-service__images", {
-//            slidesPerView: 1,
-//            navigation: {
-//                enabled: true,
-//                nextEl: '.swiper-button-next',
-//                prevEl: '.swiper-button-prev'
-//            }
-//        });
-//    }
-
     if ($(".inner-slider.swiper").length > 0) {
         let swiperInner = new Swiper(".inner-slider.swiper", {
             slidesPerView: 1,
@@ -1736,14 +1725,13 @@ $(function(){
     });
 
     var $videoContainer = $('.inner-video');
-    var $videoPreview   = $videoContainer.find('.inner-video__preview');
-    var $videoIframe    = $videoContainer.find('.inner-video__frame');
+    var $videoPreview = $videoContainer.find('.inner-video__preview');
+    var $videoIframe = $videoContainer.find('.inner-video__frame');
 
     if ($videoPreview.length && $videoIframe.length) {
-        $videoPreview.on('click', function () {
+        $videoPreview.on('click', function(){
             var videoUrl = $videoIframe.attr('data-src');
 
-            // Добавляем autoplay=1 (и на всякий случай mute=1 для мобильных)
             videoUrl += (videoUrl.indexOf('?') === -1 ? '?' : '&') + 'autoplay=1';
 
             $videoIframe.attr('src', videoUrl);
@@ -1752,3 +1740,58 @@ $(function(){
     }
 
 });
+
+(function(){
+    var PLACEHOLDER = '/catalog/view/theme/uvelirmoscow_new/assets_new/images/content/video-unavailable.webp';
+    var done = false;
+
+    function onBlocked(){
+        if (done)
+            return;
+        done = true;
+
+        // 1. Слайд с видео в главной галерее — меняем на картинку-заглушку
+        document.querySelectorAll('.product-main__item iframe[src*="youtube.com"]').forEach(function(f){
+            var slide = f.closest('.product-main__item');
+            var m = f.src.match(/youtube\.com\/embed\/([\w-]+)/);
+            var watchUrl = m ? 'https://www.youtube.com/watch?v=' + m[1] : f.src;
+
+            slide.innerHTML =
+                    '<a href="' + watchUrl + '" target="_blank" rel="noopener">' +
+                    '<img src="' + PLACEHOLDER + '" alt="Видео на YouTube" width="600" height="600">' +
+                    '</a>';
+        });
+
+        // 2. Превьюшки YouTube в миниатюрах
+        document.querySelectorAll('.product-thumbs__item img[src*="ytimg.com"]').forEach(function(img){
+            img.src = PLACEHOLDER;
+            img.alt = 'Видео временно недоступно';
+        });
+    }
+
+    // Берём ID видео из любого доступного источника (iframe или превью)
+    var id = null;
+    var iframe = document.querySelector('.product-main__item iframe[src*="youtube.com/embed/"]');
+    var ytimg = document.querySelector('img[src*="ytimg.com/vi/"]');
+    if (iframe) {
+        id = (iframe.src.match(/embed\/([\w-]+)/) || [])[1];
+    }
+    if (!id && ytimg) {
+        id = (ytimg.src.match(/\/vi\/([\w-]+)/) || [])[1];
+    }
+
+    if (id) {
+        var probe = new Image();
+        var timer = setTimeout(onBlocked, 2000); // не загрузилась за 2 сек — подменяем
+
+        probe.onload = function(){
+            clearTimeout(timer);
+        }; // всё ок, ничего не делаем
+        probe.onerror = function(){
+            clearTimeout(timer);
+            onBlocked();
+        };
+
+        probe.src = 'https://i.ytimg.com/vi/' + id + '/default.jpg?_=' + Date.now(); // кэшбастер
+    }
+})();

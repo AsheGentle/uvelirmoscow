@@ -1,6 +1,7 @@
 <?php
 class ControllerCommonSeoPro extends Controller {
 	private $cache_data = null;
+	private $article_categories = null;
 
 	public function __construct($registry) {
 		parent::__construct($registry);
@@ -50,12 +51,28 @@ class ControllerCommonSeoPro extends Controller {
 				if ($category_query[0] === 'category_article_id') {
 					$this->request->get['category_article_id'] = (int)$category_query[1];
 					$this->request->get['route'] = 'blog/blog';
+					$this->validate();
 					return new Action($this->request->get['route']);
 				}
 				if ($category_query[0] === 'article_id') {
 					$this->request->get['article_id'] = (int)$category_query[1];
 					$this->request->get['route'] = 'blog/article';
+					$this->validate();
 					return new Action($this->request->get['route']);
+				}
+			}
+			if ($blog_route && preg_match('~^' . preg_quote($blog_route, '~') . '/([^/]+)/([^/]+)$~u', $route, $match)
+				&& isset($this->cache_data['keywords'][$match[1]], $this->cache_data['keywords'][$match[2]])) {
+				$category_query = explode('=', $this->cache_data['keywords'][$match[1]], 2);
+				$article_query = explode('=', $this->cache_data['keywords'][$match[2]], 2);
+				if ($category_query[0] === 'category_article_id' && $article_query[0] === 'article_id') {
+					$belongs = $this->db->query("SELECT 1 FROM " . DB_PREFIX . "article_cats WHERE article_id = '" . (int)$article_query[1] . "' AND category_article_id = '" . (int)$category_query[1] . "' LIMIT 1");
+					if ($belongs->num_rows) {
+						$this->request->get['article_id'] = (int)$article_query[1];
+						$this->request->get['route'] = 'blog/article';
+						$this->validate();
+						return new Action($this->request->get['route']);
+					}
 				}
 			}
 			if (preg_match('~^o-studii/stati/([^/]+)$~u', $route, $match) && isset($this->cache_data['keywords'][$match[1]])) {
@@ -63,6 +80,7 @@ class ControllerCommonSeoPro extends Controller {
 				if ($article_query[0] === 'article_id') {
 					$this->request->get['article_id'] = (int)$article_query[1];
 					$this->request->get['route'] = 'blog/article';
+					$this->validate();
 					return new Action($this->request->get['route']);
 				}
 			}
@@ -206,12 +224,26 @@ class ControllerCommonSeoPro extends Controller {
 		$route = $data['route'];
 		unset($data['route']);
 
-		if ($route === 'blog/article' && !empty($data['article_id'])) {
+		if ($route === 'blog/article' && !empty($data['article_id']) && !empty($this->cache_data['queries']['blog/blog'])) {
 			$article_query = 'article_id=' . (int)$data['article_id'];
 			if (!empty($this->cache_data['queries'][$article_query])) {
+				$category_path = '';
+				if ($this->article_categories === null) {
+					$this->article_categories = array();
+					$categories = $this->db->query("SELECT ac.article_id, MIN(ac.category_article_id) AS category_article_id FROM " . DB_PREFIX . "article_cats ac INNER JOIN " . DB_PREFIX . "article_categories c ON c.id = ac.category_article_id INNER JOIN " . DB_PREFIX . "url_alias ua ON ua.query = CONCAT('category_article_id=', c.id) AND ua.keyword <> '' GROUP BY ac.article_id");
+					foreach ($categories->rows as $category) {
+						$this->article_categories[(int)$category['article_id']] = (int)$category['category_article_id'];
+					}
+				}
+				if (isset($this->article_categories[(int)$data['article_id']])) {
+					$category_query = 'category_article_id=' . $this->article_categories[(int)$data['article_id']];
+					if (!empty($this->cache_data['queries'][$category_query])) {
+						$category_path = rawurlencode($this->cache_data['queries'][$category_query]) . '/';
+					}
+				}
 				unset($data['article_id']);
 				$url = rtrim($component['scheme'] == 'https' ? $this->config->get('config_ssl') : $this->config->get('config_url'), '/')
-					. '/o-studii/stati/' . rawurlencode($this->cache_data['queries'][$article_query]);
+					. '/' . trim($this->cache_data['queries']['blog/blog'], '/') . '/' . $category_path . rawurlencode($this->cache_data['queries'][$article_query]);
 				if ($data) $url .= '?' . urldecode(http_build_query($data, '', '&amp;'));
 				return $url;
 			}

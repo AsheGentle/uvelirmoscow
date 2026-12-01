@@ -2,7 +2,7 @@
 <?php $asset = 'catalog/view/theme/uvelirmoscow_new/assets_new/'; ?>
 <main>
     <section class="inner-section">
-        <ul class="breadcrumbs" itemscope itemtype="https://schema.org/BreadcrumbList">
+        <ul class="breadcrumbs<?php echo $admin_edit_url ? ' breadcrumbs--admin' : ''; ?>" itemscope itemtype="https://schema.org/BreadcrumbList">
 			<?php $breadcrumb_count = count($breadcrumbs); ?>
 			<?php foreach ($breadcrumbs as $position => $breadcrumb) { ?>
             <li class="breadcrumbs__item" itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
@@ -11,6 +11,7 @@
 					<span itemprop="name"><?php echo htmlspecialchars($breadcrumb['text'], ENT_QUOTES, 'UTF-8'); ?></span>
 					<meta itemprop="position" content="<?php echo $position + 1; ?>">
                 </span>
+				<?php if ($admin_edit_url) { ?><span class="admin-edit-control"><span>ID: <?php echo (int)$project_id; ?></span><a class="admin-edit-control__button" href="<?php echo htmlspecialchars($admin_edit_url, ENT_QUOTES, 'UTF-8'); ?>" title="Редактировать пример работы" aria-label="Редактировать пример работы ID <?php echo (int)$project_id; ?>">&#9881;</a></span><?php } ?>
 				<?php } else { ?>
 				<a href="<?php echo htmlspecialchars($breadcrumb['href'], ENT_QUOTES, 'UTF-8'); ?>" class="breadcrumbs__link" itemprop="item"><span itemprop="name"><?php echo htmlspecialchars($breadcrumb['text'], ENT_QUOTES, 'UTF-8'); ?></span><meta itemprop="position" content="<?php echo $position + 1; ?>"></a>
 				<?php } ?>

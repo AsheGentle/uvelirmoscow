@@ -37,6 +37,14 @@ class ControllerProductReviews extends Controller {
 			);
 		}
 
+		$data['reviews_faq_html'] = '';
+		$faq = array_filter((array)$this->config->get('reviews_faq'), function($item) {
+			return is_array($item) && !empty($item['question']) && !empty($item['answer']);
+		});
+		if ($faq) {
+			$data['reviews_faq_html'] = $this->load->view($this->config->get('config_template') . '/template/information/faq.tpl', array('faq' => $faq));
+		}
+
 		$data['page'] = $page;
 		$data['page_count'] = (int)ceil($video_total / $limit);
 		$data['pagination_url'] = html_entity_decode($this->url->link('product/reviews', 'page={page}'), ENT_QUOTES, 'UTF-8');

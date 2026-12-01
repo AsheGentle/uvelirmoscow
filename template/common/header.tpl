@@ -16,7 +16,7 @@
         <link href="catalog/view/theme/uvelirmoscow_new/assets_new/fonts/onest-v9-cyrillic_latin-600.woff2" rel="preload" as="font" crossorigin>
         <link href="catalog/view/theme/uvelirmoscow_new/assets_new/fonts/onest-v9-cyrillic_latin-700.woff2" rel="preload" as="font" crossorigin>
         <link rel="stylesheet" href="catalog/view/theme/uvelirmoscow_new/assets_new/css/styles.css?ver=14">
-        <link rel="stylesheet" href="catalog/view/theme/uvelirmoscow_new/custom/css/custom.css?ver=9">
+        <link rel="stylesheet" href="catalog/view/theme/uvelirmoscow_new/custom/css/custom.css?ver=11">
         <?php foreach ($styles as $style) { ?><link href="<?php echo $style['href']; ?>" rel="<?php echo $style['rel']; ?>" media="<?php echo $style['media']; ?>"><?php } ?>
         <script src="catalog/view/theme/uvelirmoscow_new/assets_new/js/jquery.min.js"></script>
         <?php foreach ($scripts as $script) { ?><script src="<?php echo $script; ?>"></script><?php } ?>
@@ -76,7 +76,9 @@
                         </li>
                         <li class="top-menu__item top-menu__only-icon<?php echo $wishlist_count > 0 ? ' active' : ''; ?>">
                             <a href="/izbrannoe" class="top-menu__link">
-                                <svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12.62 20.81c-.34.12-.9.12-1.24 0C8.48 19.82 2 15.69 2 8.69 2 5.6 4.49 3.1 7.56 3.1c1.82 0 3.43.88 4.44 2.24a5.53 5.53 0 0 1 4.44-2.24C19.51 3.1 22 5.6 22 8.69c0 7-6.48 11.13-9.38 12.12"/></svg>
+								<svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+									<path d="M7.5 4C4.4625 4 2 6.4625 2 9.5C2 15 8.5 20 12 21.163C15.5 20 22 15 22 9.5C22 6.4625 19.5375 4 16.5 4C14.64 4 12.995 4.9235 12 6.337C11.4928 5.61469 10.819 5.0252 10.0357 4.61841C9.25238 4.21162 8.38263 3.9995 7.5 4Z" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke="#E4CDA4"/>
+								</svg>
                                 <span>Избранное</span>
                             </a>
                         </li>
@@ -99,7 +101,9 @@
 					<ul class="header-additional">
                         <li <?php echo $wishlist_count > 0 ? 'class="active"' : ''; ?>>
                             <a href="/izbrannoe">
-                                <svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12.62 20.81c-.34.12-.9.12-1.24 0C8.48 19.82 2 15.69 2 8.69 2 5.6 4.49 3.1 7.56 3.1c1.82 0 3.43.88 4.44 2.24a5.53 5.53 0 0 1 4.44-2.24C19.51 3.1 22 5.6 22 8.69c0 7-6.48 11.13-9.38 12.12"/></svg>
+                                <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+									<path d="M7.5 4C4.4625 4 2 6.4625 2 9.5C2 15 8.5 20 12 21.163C15.5 20 22 15 22 9.5C22 6.4625 19.5375 4 16.5 4C14.64 4 12.995 4.9235 12 6.337C11.4928 5.61469 10.819 5.0252 10.0357 4.61841C9.25238 4.21162 8.38263 3.9995 7.5 4Z" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round" stroke="#E4CDA4"/>
+								</svg>
                                 <span>Избранное</span>
                             </a>
                         </li>

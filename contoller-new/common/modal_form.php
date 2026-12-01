@@ -126,6 +126,7 @@ class ControllerCommonModalForm extends Controller {
             'name' => $name,
             'phone' => $phone,
             'title' => $kinds[$kind],
+            'mail_pending' => (bool)$this->config->get('umemail_email_status'),
             'email' => '',
             'comments_amo' => $amo_comment,
             'tg_message' => ''

@@ -15,6 +15,15 @@ class ControllerProductProject extends Controller {
         if (!$project || isset($this->request->get['page'])) {
             return $this->load->controller('error/not_found');
         }
+		$data['project_id'] = $project_id;
+		$data['admin_edit_url'] = '';
+		if (!empty($this->session->data['user_id']) && !empty($this->session->data['token'])) {
+			$admin_user = new User($this->registry);
+			if ($admin_user->isLogged() && $admin_user->hasPermission('access', 'catalog/our_project') && $admin_user->hasPermission('modify', 'catalog/our_project')) {
+				$data['admin_edit_url'] = '/admin/index.php?route=catalog/our_project/edit&token=' . rawurlencode($this->session->data['token']) . '&id=' . $project_id;
+				$this->response->addHeader('Cache-Control: private, no-store');
+			}
+		}
 
         $data['heading_title'] = html_entity_decode(!empty($project['seo_h1']) ? $project['seo_h1'] : $project['name'], ENT_QUOTES, 'UTF-8');
         $data['description'] = html_entity_decode($project['description'], ENT_QUOTES, 'UTF-8');
@@ -47,6 +56,9 @@ class ControllerProductProject extends Controller {
 		$data['breadcrumbs'][] = array('text' => $data['heading_title'], 'href' => $this->url->link('product/project', 'project_id=' . $project_id));
         $canonical = html_entity_decode($this->url->link('product/project', 'project_id=' . $project_id, true), ENT_QUOTES, 'UTF-8');
         $this->document->addLink($canonical, 'canonical');
+		if (empty($project['photo']) || trim($project['seo_description']) === '' || strpos($canonical, 'index.php?') !== false) {
+			$this->config->set('page_robots', 'noindex, follow');
+		}
 
         $photos = $this->model_catalog_our_project->getProjectPhotos($project_id);
         if (!$photos && !empty($project['photo'])) {
@@ -91,9 +103,13 @@ class ControllerProductProject extends Controller {
             if (!is_file(DIR_IMAGE . $related['photo'])) {
                 continue;
             }
+			$thumb = $this->resizeRelatedProjectImage($related['photo']);
+			if (!$thumb) {
+				continue;
+			}
             $data['related_projects'][] = array(
                 'name' => $related['name'],
-                'thumb' => $this->model_tool_image->resize($related['photo'], 490, 490),
+                'thumb' => $thumb,
                 'href' => html_entity_decode($this->url->link('product/project', 'project_id=' . (int)$related['id'], true), ENT_QUOTES, 'UTF-8')
             );
             if (count($data['related_projects']) >= 10) {
@@ -110,4 +126,33 @@ class ControllerProductProject extends Controller {
         }
         $this->response->setOutput($this->load->view($template, $data));
     }
+
+	private function resizeRelatedProjectImage($filename) {
+		if (strtolower(pathinfo($filename, PATHINFO_EXTENSION)) !== 'webp') {
+			return $this->model_tool_image->resize($filename, 490, 490);
+		}
+
+		$cached = 'cache/' . substr($filename, 0, strrpos($filename, '.')) . '-490x490.webp';
+		$source = DIR_IMAGE . $filename;
+		$target = DIR_IMAGE . $cached;
+		$cache_size = is_file($target) ? @getimagesize($target) : false;
+		if (!$cache_size || filemtime($source) > filemtime($target) || $cache_size[0] != 490 || $cache_size[1] != 490) {
+			$image = @imagecreatefromwebp($source);
+			if (!$image) {
+				return '';
+			}
+			$side = min(imagesx($image), imagesy($image));
+			$cropped = imagecreatetruecolor(490, 490);
+			imagecopyresampled($cropped, $image, 0, 0, (int)((imagesx($image) - $side) / 2), (int)((imagesy($image) - $side) / 2), 490, 490, $side, $side);
+			$directory = dirname($target);
+			if ((!is_dir($directory) && !@mkdir($directory, 0777, true)) || !imagewebp($cropped, $target, 80) || !is_file($target)) {
+				imagedestroy($cropped);
+				imagedestroy($image);
+				return '';
+			}
+			imagedestroy($cropped);
+			imagedestroy($image);
+		}
+		return rtrim($this->config->get('config_ssl'), '/') . '/image/' . implode('/', array_map('rawurlencode', explode('/', $cached)));
+	}
 }

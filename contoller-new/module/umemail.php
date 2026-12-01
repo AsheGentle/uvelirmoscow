@@ -153,6 +153,8 @@ $headers .= 'Reply-To: '.$this->config->get('umemail_email_from'). "\r\n";
 	$message .= '</tr>';
 
 	$message .= '</table>';
+	$message = quoted_printable_encode($message);
+	$headers .= "Content-Transfer-Encoding: quoted-printable\r\n";
 
 	if (!empty($this->request->files['file']['tmp_name'])){
       $path = 'image/mail-img/'.$this->request->files['file']['name'];
@@ -242,7 +244,7 @@ $headers .= 'Reply-To: '.$this->config->get('umemail_email_from'). "\r\n";
   $multipart .= "Content-Type: text/html; charset=$kod\n";
   $headers .= 'From: Заказы uvelirmoscow.ru <no-reply@uvelirmoscow.ru>' . "\r\n";
   $headers .= 'Reply-To: '.$this->config->get('umemail_email_from'). "\r\n";
-  $multipart .= "Content-Transfer-Encoding: Quot-Printed\n\n";
+  $multipart .= "Content-Transfer-Encoding: quoted-printable\n\n";
   $multipart .= "$html\n\n";
   $message_part = "--$boundary\n";
   $message_part .= "Content-Type: application/octet-stream\n";

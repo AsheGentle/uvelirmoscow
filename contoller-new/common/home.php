@@ -145,19 +145,9 @@ class ControllerCommonHome extends Controller {
 
 	private function groupProjectSlides($projects) {
 		$slides = array();
-
-		foreach (array_chunk($projects, 9) as $page) {
-			for ($column = 0; $column < 3; $column++) {
-				$slide = array();
-
-				for ($index = $column; $index < count($page); $index += 3) {
-					$slide[] = $page[$index];
-				}
-
-				if ($slide) {
-					$slides[] = $slide;
-				}
-			}
+		
+		foreach (array_chunk($projects, 2) as $slide) {
+			$slides[] = $slide;
 		}
 
 		return $slides;

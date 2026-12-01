@@ -487,6 +487,22 @@ if($name and $name!='') {
                     continue;
                 }
 
+                if (!empty($data['mail_pending']) && empty($data['mail_sent'])) {
+                    if ($this->sendRequestMail($data)) {
+                        $data['mail_sent'] = true;
+                        $this->db->query("UPDATE cron_data SET data = '" . $this->db->escape(json_encode($data, JSON_UNESCAPED_UNICODE)) . "' WHERE id = " . (int)$data_id);
+                    } else {
+                        $this->log->write('Mail: sending failed for queue item #' . $data_id);
+                    }
+                }
+
+                if (!empty($data['amo_done'])) {
+                    if (empty($data['mail_pending']) || !empty($data['mail_sent'])) {
+                        $this->db->query('DELETE FROM cron_data WHERE id = ' . (int)$data_id);
+                    }
+                    continue;
+                }
+
                 if (empty($data['lead_id'])) {
                     $fields = array(array('field_code' => 'PHONE', 'values' => array(array('value' => $data['phone']))));
                     if (!empty($data['email'])) {
@@ -567,7 +583,12 @@ if($name and $name!='') {
                     }
                 }
 
-                $this->db->query('DELETE FROM cron_data WHERE id = ' . (int)$data_id);
+                if (!empty($data['mail_pending']) && empty($data['mail_sent'])) {
+                    $data['amo_done'] = true;
+                    $this->db->query("UPDATE cron_data SET data = '" . $this->db->escape(json_encode($data, JSON_UNESCAPED_UNICODE)) . "' WHERE id = " . (int)$data_id);
+                } else {
+                    $this->db->query('DELETE FROM cron_data WHERE id = ' . (int)$data_id);
+                }
 
             }
 
@@ -575,6 +596,67 @@ if($name and $name!='') {
 
 
 
+    }
+    private function sendRequestMail($data)
+    {
+        $to = $this->config->get('umemail_email_to');
+        if (!filter_var($to, FILTER_VALIDATE_EMAIL) || empty($data['request_id'])) {
+            return false;
+        }
+
+        $query = $this->db->query('SELECT name, phone, url, comments, photo, date_added FROM ' . DB_PREFIX . 'callback WHERE id = ' . (int)$data['request_id']);
+        if (!$query->num_rows) {
+            return false;
+        }
+
+        $request = $query->row;
+        $escape = function ($value) {
+            return htmlspecialchars((string)$value, ENT_QUOTES, 'UTF-8');
+        };
+        $row = function ($label, $value) use ($escape) {
+            return '<tr><td width="25%" style="padding:8px;border:1px solid #ddd;vertical-align:top"><b>' . $label . '</b></td><td style="padding:8px;border:1px solid #ddd">' . $escape($value) . '</td></tr>';
+        };
+        $date = strtotime($request['date_added']);
+        $body = '<table width="100%" cellpadding="0" cellspacing="0" style="border-collapse:collapse">';
+        $body .= $row('Заявка', date('d.m.y', $date) . ' — ' . (int)$data['request_id']);
+        $body .= $row('Время заявки', date('H:i:s', $date));
+        $body .= $row('Форма', isset($data['title']) ? $data['title'] : '');
+        $body .= $row('Имя', $request['name']);
+        $body .= '<tr><td width="25%" style="padding:8px;border:1px solid #ddd"><b>Телефон</b></td><td style="padding:8px;border:1px solid #ddd"><a href="tel:+' . preg_replace('/\D+/', '', $request['phone']) . '">' . $escape($request['phone']) . '</a></td></tr>';
+        $body .= '<tr><td width="25%" style="padding:8px;border:1px solid #ddd;vertical-align:top"><b>Комментарий</b></td><td style="padding:8px;border:1px solid #ddd">' . nl2br($escape($request['comments'])) . '</td></tr>';
+        if ($request['photo']) {
+            $body .= '<tr><td width="25%" style="padding:8px;border:1px solid #ddd"><b>Фото</b></td><td style="padding:8px;border:1px solid #ddd"><a href="' . $escape($request['photo']) . '">Открыть фото</a></td></tr>';
+        }
+        $body .= $row('Страница', $request['url']) . '</table>';
+
+        $subject = 'Заявка с сайта uvelirmoscow.ru. Форма: ' . (isset($data['title']) ? $data['title'] : '');
+        $headers = "MIME-Version: 1.0\r\nFrom: no-reply@uvelirmoscow.ru\r\n";
+        $reply_to = $this->config->get('umemail_email_from');
+        if (filter_var($reply_to, FILTER_VALIDATE_EMAIL)) {
+            $headers .= 'Reply-To: ' . $reply_to . "\r\n";
+        }
+        $body = quoted_printable_encode($body);
+
+        if ($request['photo']) {
+            $filename = basename(parse_url($request['photo'], PHP_URL_PATH) ?: '');
+            if (!preg_match('/^[a-f0-9]{32}\.(jpg|png|webp)$/', $filename) || !is_file(DIR_UPLOAD . $filename)) {
+                return false;
+            }
+            $mime = array('jpg' => 'image/jpeg', 'png' => 'image/png', 'webp' => 'image/webp');
+            $extension = pathinfo($filename, PATHINFO_EXTENSION);
+            $content = file_get_contents(DIR_UPLOAD . $filename);
+            if ($content === false) {
+                return false;
+            }
+            $boundary = bin2hex(random_bytes(16));
+            $headers .= 'Content-Type: multipart/mixed; boundary="' . $boundary . '"' . "\r\n";
+            $body = '--' . $boundary . "\r\nContent-Type: text/html; charset=utf-8\r\nContent-Transfer-Encoding: quoted-printable\r\n\r\n" . $body . "\r\n";
+            $body .= '--' . $boundary . "\r\nContent-Type: " . $mime[$extension] . '; name="' . $filename . "\"\r\nContent-Transfer-Encoding: base64\r\nContent-Disposition: attachment; filename=\"" . $filename . "\"\r\n\r\n" . chunk_split(base64_encode($content)) . "\r\n--" . $boundary . "--\r\n";
+        } else {
+            $headers .= "Content-Type: text/html; charset=utf-8\r\nContent-Transfer-Encoding: quoted-printable\r\n";
+        }
+
+        return mail($to, '=?UTF-8?B?' . base64_encode($subject) . '?=', $body, $headers, '-fno-reply@uvelirmoscow.ru');
     }
     private function amoUploadFile($path, $filename)
     {
@@ -1190,7 +1272,7 @@ if($name and $name!='') {
         $headers .= "MIME-Version: 1.0\n";
         $headers .= "Content-Type: text/html; charset=utf-8\n";
         $headers .= "Content-Transfer-Encoding: quoted-printable\n";
-        mail($to, $subject, $body, $headers) or
+        mail($to, $subject, quoted_printable_encode($body), $headers, '-fno-reply@uvelirmoscow.ru') or
         die('$die');
     }
 	

@@ -8,26 +8,30 @@
 class ControllerModuleArtRedirectManager extends Controller {
     
     public function index() {
+        static $checked = false;
+        if ($checked) return;
+        $checked = true;
+
         $this->load->model('module/art_redirect_manager');
 
         $url = $this->getUrl();
 
         if ($url) {  
 
-            $redirects = $this->cache->get('art_redirect_manager');
+            $redirects = $this->cache->get('art_redirect_manager_v2');
 
-            if (!$redirects) {
+            if ($redirects === false) {
                 $query = $this->model_module_art_redirect_manager->getRedirects();
                 $redirects = array();
-                foreach ($query as $row) {
-                    $key = $row['domain'] . $row['path'];
+                foreach ((array)$query as $row) {
+                    $key = strtolower($row['domain']) . $this->normalizePath($row['path']);
                     $redirects[$key] = array(
                         'redirect_id'   => $row['redirect_id'],
                         'target'        => $row['target'],
                         'response_code' => (int)$row['response_code']
                     );
                 }
-                $this->cache->set('art_redirect_manager', $redirects);
+                $this->cache->set('art_redirect_manager_v2', $redirects);
             }
 
             $domain = $url['domain'];
@@ -60,6 +64,11 @@ class ControllerModuleArtRedirectManager extends Controller {
                 exit;
             }
         }
+    }
+
+    private function normalizePath($path) {
+        $path = '/' . ltrim(urldecode(trim($path)), '/');
+        return $path === '/' ? $path : rtrim($path, '/');
     }
         
     private function getUrl() {

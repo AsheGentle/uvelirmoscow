@@ -71,6 +71,13 @@ class ControllerBlogArticle extends Controller {
 		$links = $this->model_blog_article->getArticleLinks($article_id);
 
 		if ($article_info) {
+			$article_category = $this->model_blog_article->getArticleCategoryForUrl($article_id);
+			if ($article_category) {
+				$data['breadcrumbs'][] = array(
+					'text' => html_entity_decode($article_category['name'], ENT_QUOTES, 'UTF-8'),
+					'href' => $this->url->link('blog/blog', 'category_article_id=' . (int)$article_category['id'], true)
+				);
+			}
 			$url = '';
 
 			if (isset($this->request->get['path'])) {

@@ -17,14 +17,11 @@
 
 .process {
     .swiper-buttons {
+        padding-left: 490px;
         position: absolute;
         bottom: 0;
         right: 130px;
-        z-index: 10;
-    }
-
-    .swiper-pagination {
-        color: @dark-beige;
+        left: 130px;
     }
 
     &:not(.swiper-initialized) .process-item:not(:first-child) {
@@ -38,6 +35,13 @@
         margin-right: 130px;
         text-align: left;
     }
+}
+
+.swiper-buttons__btn {
+    margin: 0 auto;
+    padding-left: 32px;
+    position: relative;
+    z-index: 10;
 }
 
 .process-item {
@@ -95,7 +99,8 @@
 }
 
 @media all and (max-width: @bp-1590) {
-    .process .swiper-buttons {right: 110px;}
+    .process .swiper-buttons {right: 110px; left: 110px; padding-left: 410px;}
+    .swiper-buttons__btn {padding-left: 16px;}
     .process + .text {margin-left: 110px; margin-right: 110px;}
     .process-item__inner {padding: 0 110px 110px;}
     .process-item__image {max-width: 850px;}
@@ -104,7 +109,10 @@
 }
 
 @media all and (max-width: @bp-1350) {
-    .process .swiper-buttons {right: 60px;}
+    .process {padding-bottom: 72px;}
+    .process .swiper-buttons {.row-wrap(); gap: 30px 16px; right: 60px; left: 60px; padding-left: 0;}
+    .swiper-buttons__btn {.flex-order(2); padding-left: 0; width: 100%;}
+    .swiper-buttons__btn .btn {width: 100%;}
     .process + .text {margin-left: 60px; margin-right: 60px;}
     .process-item__inner {padding: 0 60px 96px;}
     .process-item__image {max-width: 524px;}
@@ -115,7 +123,8 @@
 
 @media all and (max-width: @bp-836) {
     .process-section {background-image: url('../images/design/bg/process-bg-mobile.webp');}
-    .process .swiper-buttons {right: 0;}
+    .process {padding-bottom: 62px;}
+    .process .swiper-buttons {gap: 20px 16px; right: 0; left: 0;}
     .process + .text {margin-left: 0; margin-right: 0;}
     .process-item__inner {padding: 0 0 126px;}
     .process-item__desription {left: 0; min-width: 270px; width: 60%;}
@@ -123,6 +132,7 @@
 }
 
 @media all and (max-width: @bp-599) {
+    .process {padding-bottom: 0;}
     .process .swiper-buttons {margin-top: 20px; position: static;}
     .process-item__inner {padding: 0 0 50px;}
     .process-item__desription {left: 0; width: 75%; min-width: 234px; padding: 16px;}

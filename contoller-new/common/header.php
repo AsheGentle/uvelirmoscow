@@ -29,7 +29,7 @@ class ControllerCommonHeader extends Controller {
 		$analytics = $this->model_extension_extension->getExtensions('analytics');
 
 		foreach ($analytics as $analytic) {
-			if ($this->config->get($analytic['code'] . '_status')) {
+			if (($analytic['code'] !== 'google_analytics' || $this->config->get('config_template') !== 'uvelirmoscow_new') && $this->config->get($analytic['code'] . '_status')) {
 				$data['analytics'][] = $this->load->controller('analytics/' . $analytic['code']);
 			}
 		}
@@ -106,6 +106,7 @@ class ControllerCommonHeader extends Controller {
 		$data['robots'] = $is_login ? 'noindex, nofollow' :
 			(array_intersect($noindex_params, array_keys(array_change_key_case($request_query, CASE_LOWER))) || in_array($route, array('account/wishlist', 'product/ocd_viewed'), true) ? 'noindex, follow' :
 			(isset($request_query['page']) || preg_grep('/^utm_/i', array_keys($request_query)) ? 'index, follow' : ''));
+		if ($this->config->get('page_robots') && !$is_login) $data['robots'] = $this->config->get('page_robots');
 		if ($data['robots'] && is_string($data['keywords']) && strpos($data['keywords'], '<meta name="robots"') !== false) {
 			$data['keywords'] = '';
 		}
@@ -178,8 +179,13 @@ class ControllerCommonHeader extends Controller {
 			$data['text_wishlist'] = sprintf($this->language->get('text_wishlist'), $this->model_account_wishlist->getTotalWishlist());
 			$data['wishlist_count'] = $this->model_account_wishlist->getTotalWishlist();
 		} else {
-			$data['text_wishlist'] = sprintf($this->language->get('text_wishlist'), (isset($this->session->data['wishlist']) ? count($this->session->data['wishlist']) : 0));
-			$data['wishlist_count'] = count($this->session->data['wishlist']);
+			$data['wishlist_count'] = isset($this->session->data['wishlist']) ? count($this->session->data['wishlist']) : 0;
+			$data['text_wishlist'] = sprintf($this->language->get('text_wishlist'), $data['wishlist_count']);
+		}
+		$data['viewed_count'] = 0;
+		if ($this->customer->isLogged() || !empty($this->request->cookie['viewed_product'])) {
+			$this->load->model('catalog/ocd_viewed');
+			$data['viewed_count'] = (int)$this->model_catalog_ocd_viewed->getTotalViewedProduct(isset($this->request->cookie['viewed_product']) ? $this->request->cookie['viewed_product'] : false);
 		}
 
 

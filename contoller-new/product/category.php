@@ -314,10 +314,17 @@ class ControllerProductCategory extends Controller {
             } else {
                 $data['thumb'] = '';
             }
+			
+			if (!empty($category_info['catalog_image']) && is_file(DIR_IMAGE . $category_info['catalog_image'])) {
+				$data['catalog_image'] = $this->model_tool_image->resize($category_info['catalog_image'], $this->config->get('config_image_category_width'), $this->config->get('config_image_category_height'));
+			} else {
+				$data['catalog_image'] = '';
+			}
 
             if($page==1) {
-            $data['description'] = html_entity_decode($category_info['description'], ENT_QUOTES, 'UTF-8');
+				$data['description'] = html_entity_decode($category_info['description'], ENT_QUOTES, 'UTF-8');
             }
+			$data['meta_description'] = html_entity_decode($category_info['meta_description'], ENT_QUOTES, 'UTF-8');
             $data['compare'] = $this->url->link('product/compare');
 
             $url = '';
@@ -397,12 +404,10 @@ class ControllerProductCategory extends Controller {
                     'filter_category_id'  => $result['category_id'],
                     'filter_sub_category' => true
                 );
-                if ($result['image']) {
-                    $image = $this->model_tool_image->resize($result['image'], 150, 150);
-                }
-                else {
-                    $image = $this->model_tool_image->resize('no_image.jpg', 150,150);
-                }
+                $category_image = !empty($result['image']) && is_file(DIR_IMAGE . $result['image'])
+                    ? $result['image']
+                    : (!empty($result['catalog_image']) && is_file(DIR_IMAGE . $result['catalog_image']) ? $result['catalog_image'] : '');
+                $image = $category_image ? $this->model_tool_image->resize($category_image, 60, 60) : '';
 
 
                 $data['categories'][] = array(
@@ -514,8 +519,10 @@ class ControllerProductCategory extends Controller {
 
                 if (($this->config->get('config_customer_price') && $this->customer->isLogged()) || !$this->config->get('config_customer_price')) {
                     $price = $this->currency->format($this->tax->calculate($result['price'], $result['tax_class_id'], $this->config->get('config_tax')));
+					$price_raw = (float)$this->tax->calculate($result['price'], $result['tax_class_id'], $this->config->get('config_tax'));
                 } else {
                     $price = false;
+					$price_raw = false;
                 }
                 if (($this->config->get('config_customer_price') && $this->customer->isLogged()) || !$this->config->get('config_customer_price')) {
                     $price_works = $this->currency->format($this->tax->calculate($result['price_works'], $result['tax_class_id'], $this->config->get('config_tax')));
@@ -528,8 +535,10 @@ class ControllerProductCategory extends Controller {
                 }
                 if ((float)$result['special']) {
                     $special = $this->currency->format($this->tax->calculate($result['special'], $result['tax_class_id'], $this->config->get('config_tax')));
+					$special_raw = (float)$this->tax->calculate($result['special'], $result['tax_class_id'], $this->config->get('config_tax'));
                 } else {
                     $special = false;
+					$special_raw = false;
                 }
 
                 if ($this->config->get('config_tax')) {
@@ -656,7 +665,9 @@ class ControllerProductCategory extends Controller {
                         'minimum'     => $result['minimum'] > 0 ? $result['minimum'] : 1,
                         'rating'      => $result['rating'],
                         'href'        => $this->url->link('product/product', 'path=' . $this->request->get['path'] . '&product_id=' . $result['product_id'] . $url),
-                        'options'     => $data['options']
+                        'options'     => $data['options'],
+						'price_raw'   => $price_raw,
+						'special_raw' => $special_raw
                     );
 
                 if(!empty($alternatives[$result['product_id']]) && empty($products_id[$result['product_id']])) {

@@ -19,6 +19,10 @@ class ControllerExtensionModuleJivoChat extends Controller
 
     public function header(&$route, &$args, &$output)
     {
+        if ($this->config->get('config_template') === 'uvelirmoscow_new') {
+            return;
+        }
+
         if ($this->config->get(self::JIVOCHAT_STATUS)) {
             $jivoName = '';
             $jivoEmail = '';
@@ -47,6 +51,10 @@ class ControllerExtensionModuleJivoChat extends Controller
 
     public function footer(&$route, &$args, &$output)
     {
+        if ($this->config->get('config_template') === 'uvelirmoscow_new') {
+            return;
+        }
+
         if ($this->config->get(self::JIVOCHAT_STATUS)) {
             $args['scripts'][] = 'catalog/view/javascript/jivochat/JivoChat.js';
         }
