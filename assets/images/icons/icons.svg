@@ -43,9 +43,8 @@
         <path stroke="#fff" stroke-linecap="round" stroke-width="1.5" d="M9.734 12.226a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Z"/>
         <path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-miterlimit="10" stroke-width="1.5" d="m13.234 17.226 4-4"/>
     </symbol>
-    <symbol id="filter" viewBox="0 0 20 20">
-        <path fill="#321e11" d="M14 6.173a1.817 1.817 0 1 1-1.39-3.357A1.817 1.817 0 0 1 14 6.173M6.88 11.285a1.817 1.817 0 1 1-2.568-2.57 1.817 1.817 0 0 1 2.569 2.57M12.387 16.791a1.817 1.817 0 1 1-2.57-2.57 1.817 1.817 0 0 1 2.57 2.57"/>
-        <path stroke="#321e11" stroke-linecap="round" stroke-miterlimit="10" stroke-width="1.25" d="M17.71 10H7.414M3.78 10H2.293m1.487 0a1.817 1.817 0 1 1 3.633 0 1.817 1.817 0 0 1-3.633 0Zm13.93 5.506h-4.79m0 0a1.818 1.818 0 0 1-3.102 1.285 1.82 1.82 0 0 1-.533-1.285m3.635 0a1.817 1.817 0 0 0-3.635 0m0 0H2.293M17.71 4.494h-2.588m-3.634 0H2.293m9.195 0a1.817 1.817 0 1 1 3.633 0 1.817 1.817 0 0 1-3.633 0Z"/>
+    <symbol id="filter" viewBox="0 0 24 24">
+        <path stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 4h7a1 1 0 0 1 1 1c0 .64-.36 1.36-1 2l-4 4c-.64.64-1 1.36-1 2v4c0 .613-.774 1.387-2 2-.919.46-2-.081-2-1v-5c0-.64-.36-1.36-1-2L5 7c-.64-.64-1-1.36-1-2a1 1 0 0 1 1-1z"/>
     </symbol>
     <symbol id="chevron" viewBox="0 0 32 32">
         <path stroke="#694f3f" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M11.828 16a2 2 0 0 1 .586-1.413L20 7m0 18-7.586-7.587A2 2 0 0 1 11.829 16"/>
@@ -62,8 +61,17 @@
     <symbol id="arrow-right" viewBox="0 0 32 32">
         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M5.495 16H26.5a2 2 0 0 0-.585-1.413L18.328 7m0 18 7.587-7.587A2 2 0 0 0 26.499 16"/>
     </symbol>
+    <symbol id="arrow-corner" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.125" d="m6.428 17.57 11.14-11.14a1.5 1.5 0 0 0-1.06-.439H8.46m9.546 9.546V7.49a1.5 1.5 0 0 0-.44-1.06"/>
+    </symbol>
     <symbol id="view" viewBox="0 0 24 24">
         <path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.257 13.038a1.69 1.69 0 0 0 0-2.076C19.764 9.013 16.182 5 12 5s-7.764 4.013-9.257 5.962a1.69 1.69 0 0 0 0 2.076C4.236 14.987 7.818 19 12 19s7.764-4.013 9.257-5.962"/>
         <path fill="#ffffff" stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6"/>
+    </symbol>
+    <symbol id="search" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="m21 21-4.343-4.343m0 0A8 8 0 1 0 5.345 5.344a8 8 0 0 0 11.312 11.313"/>
+    </symbol>
+    <symbol id="folder" viewBox="0 0 24 24">
+        <path d="M20 4h-8.59L10 2.59C9.63 2.22 9.11 2 8.59 2H4c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2"/>
     </symbol>
 </svg>

@@ -21,6 +21,9 @@
                 <a href="/" class="logo">
                     <img src="assets/images/design/logo.svg" alt="Логотип UvelirMoscow Jewellery." width="214" height="58">
                 </a>
+                <button type="button" class="search-toggle">
+                    <svg aria-hidden="true"><use href="assets/images/icons/icons.svg#search" /></svg>
+                </button>
                 <button type="button" class="header-toggle">
                     <span>Меню</span>
                 </button>
@@ -65,10 +68,69 @@
                     </ul>
                     <button type="button" class="btn btn--small" data-modal="#modal-1">Заказать звонок</button>
                 </div>
+                <div class="search">
+                    <div class="search__wrap">
+                        <input type="text" class="search__input" placeholder="Поиск">
+                        <button type="button" class="search__btn search__btn-submit" aria-label="Найти">
+                            <svg aria-hidden="true"><use href="assets/images/icons/icons.svg#search" /></svg>
+                        </button>
+                        <button type="button" class="search__btn search__btn-reset" aria-label="Найти">
+                            <svg aria-hidden="true"><use href="assets/images/icons/icons.svg#close" /></svg>
+                        </button>
+                    </div>
+
+                    <div class="search-dropdown">
+                        <a href="" class="search-dropdown__link">
+                            <svg aria-hidden="true"><use href="assets/images/icons/icons.svg#folder" /></svg>
+                            <span class="search-dropdown__name">Каталог товаров</span>
+                            <svg class="search-dropdown__icon" aria-hidden="true"><use href="assets/images/icons/icons.svg#arrow-corner" /></svg>
+                        </a>
+                        <a href="" class="search-dropdown__link">
+                            <img src="assets/images/sample/item-1.webp" alt="">
+                            <span class="search-dropdown__name">Кольцо Бриллиантовое Женское «Хало»</span>
+                            <span class="search-dropdown__price">258 020 руб. (₽)</span>
+                            <svg class="search-dropdown__icon" aria-hidden="true"><use href="assets/images/icons/icons.svg#arrow-corner" /></svg>
+                        </a>
+                        <a href="" class="search-dropdown__link">
+                            <img src="assets/images/sample/item-1.webp" alt="">
+                            <span class="search-dropdown__name">Кольцо Бриллиантовое Женское «Хало» Кольцо Бриллиантовое Женское «Хало»</span>
+                            <span class="search-dropdown__price">258 020 руб. (₽)</span>
+                            <svg class="search-dropdown__icon" aria-hidden="true"><use href="assets/images/icons/icons.svg#arrow-corner" /></svg>
+                        </a>
+                        <a href="" class="search-dropdown__link">
+                            <img src="assets/images/sample/item-1.webp" alt="">
+                            <span class="search-dropdown__name">Кольцо Женское «Хало»</span>
+                            <span class="search-dropdown__price">58 020 руб. (₽)</span>
+                            <svg class="search-dropdown__icon" aria-hidden="true"><use href="assets/images/icons/icons.svg#arrow-corner" /></svg>
+                        </a>
+
+                        <a href="" class="search-dropdown__all">Все предложения</a>
+                    </div>
+                </div>
+
                 <a href="/" class="logo">
                     <img src="assets/images/design/logo.svg" alt="Логотип UvelirMoscow Jewellery." width="214" height="58">
                 </a>
                 <div class="header-contacts">
+                    <ul class="header-additional">
+                        <li class="search-toggle">
+                            <svg aria-hidden="true"><use href="assets/images/icons/icons.svg#search" /></svg>
+                            <span>Поиск</span>
+                        </li>
+                        <li>
+                            <a href="">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12.62 20.81c-.34.12-.9.12-1.24 0C8.48 19.82 2 15.69 2 8.69 2 5.6 4.49 3.1 7.56 3.1c1.82 0 3.43.88 4.44 2.24a5.53 5.53 0 0 1 4.44-2.24C19.51 3.1 22 5.6 22 8.69c0 7-6.48 11.13-9.38 12.12"></path></svg>
+                                <span>Избранное</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="">
+                                <svg aria-hidden="true" viewBox="0 0 24 24"><path stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M21.257 13.038a1.69 1.69 0 0 0 0-2.076C19.764 9.013 16.182 5 12 5s-7.764 4.013-9.257 5.962a1.69 1.69 0 0 0 0 2.076C4.236 14.987 7.818 19 12 19s7.764-4.013 9.257-5.962"></path>
+                                <path class="eye" stroke="#e4cda4" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6"></path></svg>
+                                <span>Недавно смотрели</span>
+                            </a>
+                        </li>
+                    </ul>
                     <a href="tel:84957418614" class="header-phone">
                         <svg aria-hidden="true"><use href="assets/images/icons/icons.svg#phone" /></svg>
                         <span>8 (495) 741-86-14</span>
@@ -2286,7 +2348,7 @@
                             <button type="submit" class="btn btn--medium">Оставить заявку</button>
                         </div>
                         <div class="form__row form__checkbox">
-                             <label class="checkbox error">
+                            <label class="checkbox error">
                                 <input type="checkbox" required>
                                 <span class="checkbox__label">Я&nbsp;даю согласие на&nbsp;<a href="/soglasie-na-obrabotku-dannyh">обработку персональных данных</a></span>
 

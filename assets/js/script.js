@@ -5,6 +5,50 @@ $(function(){
         $(".inputbox-phone").mask("+7 (999) 999-99-99");
     }
 
+    // search
+    $(".search-toggle").on("click", function(){
+        $(".search").toggleClass("show");
+    });
+
+    $(".search__btn-reset").on("click", function(){
+        $(".search").removeClass("show");
+    });
+
+    let mq = window.matchMedia("(max-width: 836px)");
+    let $search = $(".search");
+
+    if (!$search.length) {
+        return;
+    }
+
+    let $originalParent = $search.parent();
+    let moved = false;
+
+    function moveSearch(){
+        let mobile = mq.matches;
+
+        if (mobile && !moved) {
+            $(".header-nav").append($search.detach());
+            moved = true;
+        } else if (!mobile && moved) {
+            $originalParent.append($search.detach());
+            moved = false;
+        }
+    }
+
+    moveSearch();
+
+    if (mq.addEventListener) {
+        mq.addEventListener("change", moveSearch);
+    } else {
+        $(window).on("resize", moveSearch);
+    }
+
+    $(document).on("focus", ".search__input", function(){
+        $(this).closest(".search").addClass("show");
+    });
+    // end search
+
     if ($(".about").length > 0) {
         let swiperAbout = new Swiper(".about", {
             slidesPerView: 'auto',
