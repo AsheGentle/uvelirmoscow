@@ -356,10 +356,11 @@
 .header-additional {
     .align-items-center();
     gap: 16px;
+    border-right: 1px solid #E2D5CE;
     display: none;
     list-style: none;
     margin: 0;
-    padding: 0;
+    padding: 0 16px 0 0;
 
     li {
         font-size: 0;
@@ -372,14 +373,14 @@
     svg {
         display: block;
         fill: none;
-        stroke: #e4cda4;
+        stroke: #B84A27;
         width: 24px;
         height: 24px;
     }
 
     .active {
         svg {
-            fill: @dark-beige;
+            fill: #B84A27;
 
             .eye {
                 stroke: #fff;
@@ -481,7 +482,7 @@
     .menu__link > img {display: none;}
     .has-submenu .menu__link {padding-right: 22px;}
     .has-submenu .menu__link::after {width: 14px; height: 14px; top: ~'calc(50% - 7px)';}
-    .header-additional {gap: 12px;}
+    .header-additional {gap: 10px; padding-right: 12px;}
     .header-additional svg {width: 16px; height: 16px;}
 }
 

@@ -5035,26 +5035,6 @@ html.with-fancybox body.hide-scrollbar {
   width: 24px;
   height: 24px;
 }
-.fv-head_mobile_close {
-  display: block;
-  position: absolute;
-  top: 21px;
-  right: 21px;
-  z-index: 20;
-}
-.fv-head_mobile_close .fv-icon_close {
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' fill='none' viewBox='0 0 32 32'%3E%3Cpath stroke='%23694f3f' stroke-linecap='round' stroke-width='2' d='m6.667 6.667 18.667 18.666M25.333 6.667 6.666 25.333'/%3E%3C/svg%3E");
-  display: block;
-  width: 32px;
-  height: 32px;
-  opacity: 1;
-}
-.fv-head_mobile_close .fv-icon_close::before {
-  display: none;
-}
-.fv-mobile_close_name {
-  display: none;
-}
 .catalog-aside {
   background-color: rgba(0, 0, 0, 0.8);
   -webkit-backdrop-filter: blur(10px);
@@ -5071,17 +5051,67 @@ html.with-fancybox body.hide-scrollbar {
   z-index: 800;
 }
 .catalog-aside .fv-container {
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-orient: vertical;
+  -webkit-box-direction: normal;
+  -ms-flex-direction: column;
+  flex-direction: column;
   background-color: #fff;
   box-shadow: 0 4px 8px 30px rgba(0, 0, 0, 0.15);
   color: #321E11;
   font-size: 16px;
-  overflow: auto;
-  padding: 24px 0 0;
   position: fixed;
   left: 0;
   top: 0;
-  height: 100%;
+  height: 100dvh;
   width: 555px;
+}
+.catalog-aside .fv-head {
+  -webkit-box-flex: 0;
+  -ms-flex: 0 0 auto;
+  flex: 0 0 auto;
+  border-radius: 0;
+  margin-bottom: 0;
+  padding-top: 24px;
+}
+.catalog-aside .fv-head_mobile_close {
+  background-image: url("data:image/svg+xml,%3Csvg width='32' height='64' viewBox='0 0 32 64' fill='none' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M0 8H8C21.2548 8 32 18.7452 32 32V32C32 45.2548 21.2548 56 8 56H0V8Z' fill='white'/%3E%3Cpath d='M0 0C0 4.41828 3.58172 8 8 8H0V0Z' fill='white'/%3E%3Cpath d='M0 64C0 59.5817 3.58172 56 8 56H0V64Z' fill='white'/%3E%3C/svg%3E%0A");
+  cursor: pointer;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: flex;
+  -webkit-box-align: center;
+  -webkit-align-items: center;
+  -ms-flex-align: center;
+  -ms-grid-row-align: center;
+  align-items: center;
+  position: absolute;
+  top: calc(50% - 32px);
+  left: 100%;
+  width: 32px;
+  height: 64px;
+  z-index: 20;
+}
+.catalog-aside .fv-head_mobile_close .fv-icon_close {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' fill='none' viewBox='0 0 32 32'%3E%3Cpath stroke='%23694f3f' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M11.828 16a2 2 0 0 1 .585-1.413L20 7m0 18-7.587-7.587A2 2 0 0 1 11.83 16'/%3E%3C/svg%3E");
+  display: block;
+  width: 32px;
+  height: 32px;
+  opacity: 1;
+}
+.catalog-aside .fv-head_mobile_close .fv-icon_close::before {
+  display: none;
+}
+.catalog-aside .fv-mobile_close_name {
+  display: none;
+}
+.catalog-aside .fv-wrapper {
+  -webkit-box-flex: 1;
+  -ms-flex: 1 1 auto;
+  flex: 1 1 auto;
+  overflow: auto;
 }
 .catalog-aside .fv-body {
   padding-bottom: 24px;
@@ -5089,10 +5119,6 @@ html.with-fancybox body.hide-scrollbar {
 .catalog-aside .fv-footer {
   position: sticky;
   bottom: 0;
-}
-.catalog-aside .fv-head {
-  border-radius: 0;
-  margin-bottom: 0;
 }
 .catalog-aside .fv-head_name_filter {
   color: #321E11;
@@ -6216,20 +6242,13 @@ span.pagination__item {
   position: relative;
   width: 350px;
 }
-.search.show {
-  display: block;
-}
-.search.show .search__btn-submit {
+.search.filled .search__btn-submit {
   display: none;
 }
-.search.show .search__btn-reset {
-  display: block;
-}
-.search.show .search-dropdown {
+.search.filled .search__btn-reset {
   display: block;
 }
 .search__wrap {
-  background-color: #fff;
   position: relative;
 }
 .search__input {
@@ -6386,9 +6405,6 @@ span.pagination__item {
   top: 0;
   width: 100%;
 }
-.header-nav .search.show {
-  display: block;
-}
 .header-nav .search__wrap {
   padding: 17px 20px;
 }
@@ -6402,21 +6418,30 @@ span.pagination__item {
   top: 100%;
   width: 100%;
 }
-@media all and (min-width: 837px) {
-  header.fixed .search {
-    display: none;
-  }
-  header.fixed .search-dropdown {
-    left: auto;
-    right: 0;
-  }
-  header.fixed .search.show {
-    display: block;
-    width: 430px;
-    position: absolute;
-    right: var(--padding-horizontal);
-    z-index: 100;
-  }
+header.fixed .search {
+  display: none;
+}
+header.fixed .search-dropdown {
+  left: auto;
+  right: 0;
+}
+header.fixed .search {
+  width: 430px;
+  position: absolute;
+  right: var(--padding-horizontal);
+  z-index: 100;
+}
+.open-search header.fixed .header-contacts {
+  opacity: 0;
+}
+.open-search header.fixed .search {
+  display: block;
+}
+.open-search header.fixed .search__btn-submit {
+  display: none;
+}
+.open-search header.fixed .search__btn-reset {
+  display: block;
 }
 @media all and (max-width: 1590px) and (min-width: 1351px) {
   .search {
@@ -6443,7 +6468,7 @@ span.pagination__item {
     width: 12px;
     height: 12px;
   }
-  header.fixed .search.show {
+  header.fixed .search {
     width: 380px;
   }
 }
@@ -6475,12 +6500,33 @@ span.pagination__item {
     height: 10px;
   }
   .search-dropdown {
-    padding: 12px;
-    width: 400px;
+    padding: 8px 12px;
+    width: 360px;
   }
   .search-dropdown__link {
-    font-size: 12px;
     padding: 4px;
+  }
+  header.fixed .search {
+    width: 300px;
+  }
+}
+@media all and (max-width: 836px) {
+  .open-search .search {
+    display: block;
+  }
+  .open-search .search__btn-submit {
+    display: none;
+  }
+  .open-search .search__btn-reset {
+    display: block;
+  }
+  .open-search .search__wrap {
+    background-color: #fff;
+  }
+}
+@media all and (max-width: 599px) {
+  .open-search .search__wrap {
+    padding: 7px 20px;
   }
 }
 .overflow {
@@ -7399,10 +7445,11 @@ footer {
   -ms-grid-row-align: center;
   align-items: center;
   gap: 16px;
+  border-right: 1px solid #E2D5CE;
   display: none;
   list-style: none;
   margin: 0;
-  padding: 0;
+  padding: 0 16px 0 0;
 }
 .header-additional li {
   font-size: 0;
@@ -7413,12 +7460,12 @@ footer {
 .header-additional svg {
   display: block;
   fill: none;
-  stroke: #e4cda4;
+  stroke: #B84A27;
   width: 24px;
   height: 24px;
 }
 .header-additional .active svg {
-  fill: #E4CDA4;
+  fill: #B84A27;
 }
 .header-additional .active svg .eye {
   stroke: #fff;
@@ -7666,7 +7713,8 @@ footer {
     top: calc(50% - 7px);
   }
   .header-additional {
-    gap: 12px;
+    gap: 10px;
+    padding-right: 12px;
   }
   .header-additional svg {
     width: 16px;

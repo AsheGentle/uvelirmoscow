@@ -18,25 +18,18 @@
     position: relative;
     width: 350px;
 
-    &.show {
-        display: block;
-
+    &.filled {
         .search__btn-submit {
             display: none;
         }
-        
-        .search__btn-reset {
-            display: block;
-        }
 
-        .search-dropdown {
+        .search__btn-reset {
             display: block;
         }
     }
 }
 
 .search__wrap {
-    background-color: #fff;
     position: relative;
 }
 
@@ -199,10 +192,6 @@
         right: 0;
         top: 0;
         width: 100%;
-
-        &.show {
-            display: block;
-        }
     }
 
     .search__wrap {
@@ -222,17 +211,42 @@
     }
 }
 
-@media all and (min-width: @bp-837) {
-    header.fixed {
-        .search {display: none;}
-        .search-dropdown {left: auto; right: 0;}
-        .search.show {display: block; width: 430px; position: absolute; right: var(--padding-horizontal); z-index: 100;}
+header.fixed {
+    .search {
+        display: none;
+    }
+
+    .search-dropdown {
+        left: auto;
+        right: 0;
+    }
+
+    .search {
+        width: 430px;
+        position: absolute;
+        right: var(--padding-horizontal);
+        z-index: 100;
     }
 }
 
-@media all and (max-width: @bp-1590) {
-    .search__wrap {}
+.open-search {
+    header.fixed {
+        .header-contacts {
+            opacity: 0;
+        }
 
+        .search {
+            display: block;
+        }
+
+        .search__btn-submit {
+            display: none;
+        }
+
+        .search__btn-reset {
+            display: block;
+        }
+    }
 }
 
 @media all and (max-width: @bp-1590) and (min-width: @bp-1351) {
@@ -243,12 +257,7 @@
     .search__btn-reset {padding: 2px;}
     .search__btn-reset svg {width: 12px; height: 12px;}
 
-    header.fixed {
-        .search.show {width: 380px;}
-    }
-}
-
-@media all and (max-width: @bp-1350) {
+    header.fixed .search {width: 380px;}
 
 }
 
@@ -260,10 +269,23 @@
     .search__btn-reset {padding: 2px;}
     .search__btn-reset svg {width: 10px; height: 10px;}
 
-    .search-dropdown {padding: 12px; width: 400px;}
-    .search-dropdown__link {font-size: 12px; padding: 4px;}
+    .search-dropdown {padding: 8px 12px; width: 360px;}
+    .search-dropdown__link {padding: 4px;}
+
+    header.fixed .search {width: 300px;}
 }
 
 @media all and (max-width: @bp-836) {
+    .open-search {
+        .search {display: block;}
+        .search__btn-submit {display: none;}
+        .search__btn-reset {display: block;}
+        .search__wrap {background-color: #fff;}
+    }
+}
 
+@media all and (max-width: @bp-599) {
+    .open-search {
+        .search__wrap {padding: 7px 20px;}
+    }
 }

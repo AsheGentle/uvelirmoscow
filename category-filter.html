@@ -14,7 +14,7 @@
         <link rel="stylesheet" href="assets/css/styles.css?ver=12">
         <script src="assets/js/jquery.min.js" defer></script>
     </head>
-    <body class="open-filter">
+    <body>
 
         <header>
             <div class="header-nav">
@@ -1193,31 +1193,7 @@
                                         <span class="fv-mobile_btn_mini_name">Фильтр</span>
                                         <span class="fv-mobile_btn_footer"></span>
                                     </span>
-                                </div><script class="fv-script">
-                                    /*setting*/
-                                    var setFV = {"ajax_get_route":{"_route":"product\/category", "_path":"59_538_557"}, "layout":"left", "items_scroll":true, "over_scroll":true, "rollup_horizontal":false, "set_load_filter":false, "meta_tags":true, "fixed_scroll":false, "data_choice":{"status":true, "choice_mini":false, "choice_separate":false, "cls_btn_choice":false, "legend_delete_value":"\u0423\u0434\u0430\u043b\u0438\u0442\u044c \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440", "legend_goto_params":"\u041f\u0435\u0440\u0435\u0439\u0442\u0438 \u043a \u043f\u0430\u0440\u0430\u043c\u0435\u0442\u0440\u0430\u043c"}, "width_mobil":"767", "mobile_btm_location":"left", "mobile_btn_template":"mobile_btn_mini", "time_delay_slider":700, "versi_put":"module\/filter_vier\/", "aj_route_id":{"tec_category_id":557, "manufacturer_id":0, "prs_spec":"", "mult_store":false}, "updata_page_ajax":false, "auto_updata_page_ajax":false, "elements_updata":{"el_content":"", "el_h1":"", "el_description":"", "el_breadcrumb":"", "el_pagination":"", "el_sort":"", "el_limit":""}, "goto_view":"", "goto_view_correct":"", "updata_common_js":"", "img_loading":"", "ajax_mobile":true, "item_null_hide":false, "separators":["_", "~", "\/"], "seo_separ":"~", "decimal_tec":0, "tec_curs_tax":1, "sep_param":",", "cent_seo_url":"-", "sep_input_value":"~", "thousands_sep":"`", "between_price":"-", "prs_symbol":"\u0440\u0443\u0431", "search_placeholder":"\u041d\u0430\u0439\u0442\u0438...", "no_opis_page":true, "legend_clears":"\u041e\u0447\u0438\u0441\u0442\u0438\u0442\u044c", "href_start":"https:\/\/uvelirmoscow.ru\/katalog\/kolca\/obruchalnye-kolca", "get_action_filter":false, "ajax_btn_modal":{"add_btn_modal":"1", "time_hide_ajax_btn":0, "corect_gorizont":"", "corect_vertical":""}, "is_mobile_detect":0, "ajax_filter":0, "count_params":{"manufs":0, "attrb":1, "optv":0, "qnts":0, "nows":0, "psp":0, "prs":1}, "input_slider":{"attrb":0, "prs":1}, "init_slider":{"prs":{"1":{"min":41615, "max":4063083, "from":41615, "to":4063083, "disable":false, "grid":true, "step":"1", "action":0, "action_one_get":0, "type_single":0, "type_slider":"double"}}}, "include_slider":true, "code_server":200, "attrtool":{"init_attrtool":false, "attrtool_style":"qtip-tipped", "attrtool_maxwidth":280}};
-                                    $(function() {
-                                    var initJsFilterVier = function() {
-                                    $.getScript('catalog/view/javascript/filter_vier/filtervier.js', function() {
-                                    FilterVier.initFilter();
-                                    if (setFV.include_slider) {
-                                    $.getScript('catalog/view/javascript/filter_vier/ion.rangeslider.min.js', function() {
-                                    FilterVier.initSliders();
-                                    });
-                                    }
-                                    if (setFV.attrtool.init_attrtool) {
-                                    var $el_head = $('head'), css_link = 'catalog/view/javascript/jquery/jquery.qtip.min.css', fv_attrtool_css = $el_head.find('link[href*="' + css_link + '"]').attr('href');
-                                    if (!fv_attrtool_css) {$el_head.append('<link href="' + css_link + '" type="text/css" rel="stylesheet" />'); }
-                                    FilterVier.initAttrtool();
-                                    }
-                                    }).fail(function(err) {
-                                    var text_error = 'Error fun: initJsFilterVier; readyState code: ' + err.readyState; text_error += (err.status) ? ', status: ' + err.status : '';
-                                    text_error += (err.statusText) ? ', statusText: ' + err.statusText : '';
-                                    console.log(text_error);
-                                    });
-                                    }
-                                    initJsFilterVier();
-                                    });</script>
+                                </div>
                             </div><!-- end fv_module -->
                             <!--/noindex--></aside>
                     </div>

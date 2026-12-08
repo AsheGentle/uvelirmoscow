@@ -7,46 +7,57 @@ $(function(){
 
     // search
     $(".search-toggle").on("click", function(){
-        $(".search").toggleClass("show");
+        $("body").toggleClass("open-search");
     });
 
     $(".search__btn-reset").on("click", function(){
-        $(".search").removeClass("show");
+        var $search = $(this).closest(".search");
+        $search.removeClass("filled");
+        $("body").removeClass("open-search");
+        $search.find(".search__input").val("");
     });
 
-    let mq = window.matchMedia("(max-width: 836px)");
-    let $search = $(".search");
+    $(document).on("input focus", ".search__input", function(){
+        var $search = $(this).closest(".search");
 
-    if (!$search.length) {
-        return;
-    }
-
-    let $originalParent = $search.parent();
-    let moved = false;
-
-    function moveSearch(){
-        let mobile = mq.matches;
-
-        if (mobile && !moved) {
-            $(".header-nav").append($search.detach());
-            moved = true;
-        } else if (!mobile && moved) {
-            $originalParent.append($search.detach());
-            moved = false;
+        if ($(this).val().trim() !== "") {
+            $search.addClass("filled");
+        } else {
+            $search.removeClass("filled");
         }
-    }
-
-    moveSearch();
-
-    if (mq.addEventListener) {
-        mq.addEventListener("change", moveSearch);
-    } else {
-        $(window).on("resize", moveSearch);
-    }
-
-    $(document).on("focus", ".search__input", function(){
-        $(this).closest(".search").addClass("show");
     });
+
+    (function(){
+        let mq = window.matchMedia("(max-width: 836px)");
+        let $search = $(".search");
+
+        if (!$search.length) {
+            return;
+        }
+
+        let $originalParent = $search.parent();
+        let moved = false;
+
+        function moveSearch(){
+            let mobile = mq.matches;
+
+            if (mobile && !moved) {
+                $(".header-nav").append($search.detach());
+                moved = true;
+            } else if (!mobile && moved) {
+                $originalParent.append($search.detach());
+                moved = false;
+            }
+        }
+
+        moveSearch();
+
+        if (mq.addEventListener) {
+            mq.addEventListener("change", moveSearch);
+        } else {
+            $(window).on("resize", moveSearch);
+        }
+    })();
     // end search
 
     if ($(".about").length > 0) {
