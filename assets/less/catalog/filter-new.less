@@ -1,6 +1,5 @@
 .filter-toggle {
     .display-flex();
-    display: none !important;
     .align-items-center();
     gap: 8px;
     background-color: #B84A27;
@@ -22,7 +21,6 @@
     background-color: fade(#000, 80%);
     .blur(10px);
     display: block;
-    display: none !important;
     position: fixed;
     top: 0;
     left: 0;
@@ -30,7 +28,7 @@
     width: 100dvw;
     opacity: 0;
     pointer-events: none;
-    z-index: 800;
+    z-index: 10000;
 
     .fv-container {
         .display-flex();
@@ -39,7 +37,6 @@
         box-shadow: 0 4px 8px 30px fade(#000, 15%);
         color: @black;
         font-size: 16px;
-        //overflow: auto;
         position: fixed;
         left: 0;
         top: 0;
@@ -83,9 +80,14 @@
         display: none;
     }
 
+    .fv-head_name_filter:not(.fv-hiden) {
+        padding-block: 0;
+    }
+
     .fv-wrapper {
         .flex(1,1,auto);
         overflow: auto;
+        .scroll-thin();
     }
 
     .fv-body {
@@ -209,9 +211,22 @@
         margin-bottom: 0;
     }
 
+    .fv-items_scroll {
+        scrollbar-color: @dark-beige transparent ;
+    }
+
     .fv-item_label {
         color: @black;
         font-size: 16px;
+        height: 20px;
+        overflow: hidden;
+        .transition(color);
+    }
+
+    .fv-box_item:not(.fv-item_ignore) {
+        .fv-item_label:hover {
+            color: @dark-beige;
+        }
     }
 
     .fv-item_total_css {
@@ -230,6 +245,8 @@
     .fv-item_label .fv-checkbox::before {
         border-color: #E4CDA4;
         border-radius: 4px;
+        width: 20px;
+        height: 20px;
     }
 
     .fv-item_label .fv-checkbox::after {
@@ -243,6 +260,10 @@
         position: absolute;
         transform: scale(0);
         .transition();
+    }
+
+    .fv-item_label .fv-item_text {
+        line-height: 20px;
     }
 
     .fv-item_label.fv-item_action .fv-checkbox::before,
@@ -278,14 +299,45 @@
         padding: 8px 12px;
     }
 
-    .fv-ajax_block_fixed {
-        box-shadow: none;
+    .fv-box_btn_load {
+        text-align: left;
     }
 
-    .fv-ajax_block_wrapper {
-        background-color: @beige;
-        color: @black;
-        padding: 32px;
+    .fv-load_block {
+        padding: 0 32px;
+    }
+
+    .fv-btn_load {
+        background-color: transparent;
+        border: none;
+        color: @gray;
+        font-size: 16px;
+        font-weight: 300;
+        padding: 0;
+        text-decoration: underline;
+
+        &:hover {
+            text-decoration: none;
+        }
+    }
+
+    .fv-ajax_block_fixed {
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+
+        .fv-ajax_block_wrapper {
+            .justify-content-start();
+            background-color: @beige;
+            border: none;
+            border-radius: 12px 12px 0 0;
+            color: @black;
+            padding: 32px;
+        }
+    }
+
+    .fv-ajax_txt, .fv-ajax_total_prod {
+        font-size: 20px;
     }
 
     .fv-ajax_item {
@@ -295,13 +347,32 @@
 
     .fv-ajax_btn_apply {
         font-weight: 400;
-        margin-left: auto;
+        margin-top: 16px;
+        width: 100%;
+        .btn();
     }
 
     .fv-ajax_btn.fv-ajax_btn_disabled {
         opacity: 0.3;
+
+        &:hover {
+            &::before {
+                transform: scaleX(0);
+            }
+        }
     }
 
+    .fv_clear_all_filter {
+        position: absolute;
+        top: 32px;
+        right: 32px;
+        width: 24px;
+        height: 24px;
+    }
+
+    .fv-ajax_block_modal {
+        display: none !important;
+    }
 }
 
 
@@ -316,63 +387,43 @@
 
 @media all and (max-width: @bp-1590) {
     .catalog-aside {
-        .fv-head_name_filter {
-            font-size: 20px;
-            padding: 0 24px;
-        }
-        .fv-items {
-            padding: 16px 24px 12px;
-        }
-        .fv-items_title {
-            font-size: 18px;
-        }
-        .fv-item_label {
-            font-size: 14px;
-        }
+        .fv-container {font-size: 14px; width: 400px;}
+        .fv-head_name_filter {font-size: 20px; padding: 0 24px;}
+        .fv-items {padding: 16px 24px 12px;}
+        .fv-items_title {font-size: 16px; margin-bottom: 8px;}
+        .fv-item_label {font-size: 14px;}
+        .fv-item_total_css {font-size: 14px;}
+        .fv-ajax_block_fixed .fv-ajax_block_wrapper {padding: 24px;}
+        .fv_clear_all_filter {top: 24px; right: 24px;}
+        .fv-items_checkbox .fv-items_list_body .fv-box_item,
+        .fv-items_image.fv-checkbox .fv-box_item,
+        .fv-items_image.fv-radiobox .fv-box_item {margin-bottom: 8px;}
+        .fv-load_block {padding: 0 24px;}
+        .fv-btn_load {font-size: 14px;}
+        .fv-ajax_txt, .fv-ajax_total_prod {font-size: 16px;}
+        .fv-ajax_btn_apply {margin-top: 12px;}
     }
 }
 
 @media all and (max-width: @bp-836) {
-    .filter-toggle {
-        gap: 4px;
-        padding: 3px 8px;
-    }
-    .filter-toggle__icon {
-        width: 14px;
-        height: 14px;
-    }
+    .filter-toggle {gap: 4px; padding: 3px 8px;}
+    .filter-toggle__icon {width: 14px; height: 14px;}
 
-    .open-filter .catalog-aside {
-        .fv-container {
-            max-width: none;
-            width: 100%;
-        }
-        .fv-ajax_mobile .fv-ajax_block {
-            display: block;
-        }
+    .catalog-aside {
+        .fv-container {width: 100%;}
+        .fv-head_mobile_close {left: auto; right: 24px; top: 24px; width: 32px; height: 32px;}
+        .fv-head_mobile_close .fv-icon_close {background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' fill='none' viewBox='0 0 32 32'%3E%3Cpath stroke='%23694f3f' stroke-linecap='round' stroke-width='2' d='m6.667 6.667 18.667 18.666M25.333 6.667 6.666 25.333'/%3E%3C/svg%3E");}
+        .fv-ajax_block_fixed .fv-ajax_block_wrapper {background-color: #fff; border-radius: 0; border-top: 1px solid #E2D5CE;}
     }
 }
 
 @media (max-width: 767px) {
     .catalog-aside {
-        #fv_container {
-            padding-top: 24px;
-        }
-        #fv_container.fv-mobile-left {
-            .transform(none);
-        }
-        .fv-container {
-            position: fixed;
-        }
-        .fv-head_name_filter {
-            box-shadow: none;
-        }
-        .fv-head {
-            padding-bottom: 0;
-            position: static;
-        }
-        .fv-head_mobile_box {
-            padding: 0;
-        }
+        #fv_container.fv-mobile-left {position: fixed; .transform(none);}
+        .fv-container {max-width: none;}
+        .fv-head_name_filter {box-shadow: none;}
+        .fv-head {padding-bottom: 0; position: static;}
+        .fv-head_mobile_box {padding: 0;}
+        .fv-ajax .fv-footer {box-shadow: none; margin-top: 0;}
     }
 }
