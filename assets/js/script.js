@@ -87,7 +87,7 @@ $(function(){
 
     if ($(".about-videos.swiper").length > 0) {
         let swiperVideos = new Swiper(".about-videos.swiper", {
-            slidesPerView: 2,
+            slidesPerView: 1,
             spaceBetween: 20,
             navigation: {
                 enabled: true,
@@ -100,15 +100,15 @@ $(function(){
             },
             breakpoints: {
                 600: {
-                    slidesPerView: 3,
+                    slidesPerView: 2,
                     spaceBetween: 20
                 },
                 837: {
-                    slidesPerView: 5,
+                    slidesPerView: 3,
                     spaceBetween: 20
                 },
                 1351: {
-                    slidesPerView: 5,
+                    slidesPerView: 3,
                     spaceBetween: 30
                 }
             }
